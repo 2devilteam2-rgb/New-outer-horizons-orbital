@@ -16,9 +16,9 @@
   id: OH14_Baseline
   equipment:
     # jumpsuit: OH14_ClothingShirtBasic
-    # pants: OH14_ClothingPantsBasic
+    # pants: OH14_ClothingPantsBase
     back: OH14_ClothingBackpackBasic
-    shoes: OH14_ClothingShoesBasic
+    shoes: OH14_ClothingShoesBase
     pocket1: OH14_IDCardBasic
   storage:
     back:

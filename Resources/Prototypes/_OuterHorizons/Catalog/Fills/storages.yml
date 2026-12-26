@@ -73,7 +73,7 @@
         children:
         - id: OH14_ClothingTopic
         # - id: OH14_ClothingShirtBasic
-        # - id: OH14_ClothingPantsBasic
+        # - id: OH14_ClothingPantsBase
         - id: OH14_ClothingJumpsuitRealXimura
           prob: 0.8
 

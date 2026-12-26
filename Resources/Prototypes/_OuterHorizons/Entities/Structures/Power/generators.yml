@@ -20,6 +20,8 @@
   id: OH14_GeneratorTEF
   suffix: Fuel, 20 kW
   components:
+    - type: Transform
+      noRot: false
     - type: NodeContainer
       examinable: true
       nodes:

@@ -24,7 +24,7 @@
     belt: OH14_ClothingBeltWaistbag
     # outerClothing: OH14_ClothingOuterCoatUco
     jumpsuit: OH14_ClothingJumpsuitUco
-    # pants: OH14_ClothingPantsBasic
+    # pants: OH14_ClothingPantsBase
     back: ClothingBackpackSatchelUco
     shoes: OH14_ClothingBoots
     id: OH14_PDAUCO
@@ -60,7 +60,7 @@
     belt: OH14_ClothingBeltWaistbag
     # outerClothing: OH14_ClothingOuterCoatUco
     jumpsuit: OH14_ClothingJumpsuitUCOCommander
-    # pants: OH14_ClothingPantsBasic
+    # pants: OH14_ClothingPantsBase
     back: ClothingBackpackSatchelUco
     shoes: OH14_ClothingBoots
     id: OH14_PDAUCOCommander

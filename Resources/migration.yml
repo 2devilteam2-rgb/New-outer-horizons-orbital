@@ -1179,3 +1179,26 @@ AirlockStandardGlass: AirlockGlass
 
 # 2026-10-30
 PlushieArachind: PlushieArachnid
+
+# OH-Changes
+
+OH14_APC_Basic: OH14_BaseAPC
+OH14_APC_Open: OH14_OpenAPC
+OH14_BatteryArrayEmpty: OH14_BatteryArray
+
+OH14_ClothingPantsBasic: null
+OH14_ClothingShoesBasic: null
+
+OH14_FoodPotato: null
+OH14_PlantPot: null
+OH14_PlantPotDirtEmpty: null
+OH14_PlantPotEmpty: null
+LootSpawnerHydropot: null
+
+OH14_PlumbingDuctStraight: null
+OH14_PlumbingInput: null
+OH14_PlumbingTankFuel: null
+
+OH14_WrenchBasic: OH14_Wrench
+
+OH14_ThrusterPressureRed: OH14_ThrusterGeneric

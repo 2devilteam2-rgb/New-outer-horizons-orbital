@@ -24,9 +24,9 @@
     belt: OH14_ClothingBeltWaistbag
     # outerClothing: OH14_ClothingOuterCoatRre
     jumpsuit: OH14_ClothingJumpsuitXimura
-    # pants: OH14_ClothingPantsBasic
+    # pants: OH14_ClothingPantsBase
     back: ClothingBackpackSatchelBasic
-    shoes: OH14_ClothingShoesBasic
+    shoes: OH14_ClothingShoesBase
     id: OH14_PDARRE
     pocket2: OH14_ClothingMaskGas
   storage:
@@ -60,9 +60,9 @@
     belt: OH14_ClothingBeltWaistbag
     # outerClothing: OH14_ClothingOuterCoatRre
     jumpsuit: OH14_ClothingJumpsuitRRECommander
-    # pants: OH14_ClothingPantsBasic
+    # pants: OH14_ClothingPantsBase
     back: ClothingBackpackSatchelBasic
-    shoes: OH14_ClothingShoesBasic
+    shoes: OH14_ClothingShoesBase
     id: OH14_PDARRECommander
     pocket2: OH14_ClothingMaskGas
   storage:
