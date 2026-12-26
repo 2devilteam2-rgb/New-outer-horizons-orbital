@@ -80,7 +80,7 @@
               name: construction-graph-tag-motor
               doAfter: 1
     - node: OH14_ThrusterR
-      entity: OH14_ThrusterPressureRed
+      entity: OH14_ThrusterGeneric
       edges:
         - to: frame3
           completed:

@@ -48,6 +48,7 @@
 
 - type: entity
   id: Thruster
+  categories: [ ForkFiltered ]
   name: thruster
   parent: [ BaseThruster, ConstructibleMachine, BaseConstructibleMachineDestructible ]
   components:
