@@ -6,7 +6,7 @@ namespace Content.Shared.Atmos.Components;
 public sealed partial class PipeAppearanceComponent : Component
 {
     [DataField]
-    public SpriteSpecifier.Rsi[] Sprite = [new(new("Structures/Piping/Atmospherics/pipe.rsi"), "pipeConnector"),
-        new(new("Structures/Piping/Atmospherics/pipe_alt1.rsi"), "pipeConnector"),
-        new(new("Structures/Piping/Atmospherics/pipe_alt2.rsi"), "pipeConnector")];
+    public SpriteSpecifier.Rsi[] Sprite = [new(new("_OuterHorizons/Structures/Misc/Atmospherics/pipe.rsi"), "pipeConnector"), // OH-Changes, Structures/Piping > _OuterHorizons/Structures/Misc
+        new(new("_OuterHorizons/Structures/Misc/Atmospherics/pipe_alt1.rsi"), "pipeConnector"), // OH-Changes, Structures/Piping > _OuterHorizons/Structures/Misc
+        new(new("_OuterHorizons/Structures/Misc/Atmospherics/pipe_alt2.rsi"), "pipeConnector")]; // OH-Changes, Structures/Piping > _OuterHorizons/Structures/Misc
 }
