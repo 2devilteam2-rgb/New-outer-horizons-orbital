@@ -1,0 +1,111 @@
+# =============================================================================
+# База
+# =============================================================================
+
+- type: entity
+  abstract: true
+  parent: [ DrinkBaseMaterialPlastic, SolutionNormal, DrinkBase, DrinkBaseOpenable ]
+  id: OH14_BottlePlasticBase
+  categories: [ ForkFiltered ]
+  suffix:
+  components:
+  - type: Appearance
+  - type: InworldSprite
+  - type: Item
+    size: Normal
+  - type: Openable
+    sound:
+      collection: bottleOpenSounds
+    closeable: true
+    closeSound:
+      collection: bottleCloseSounds
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Consumable/Drinks/canister.rsi
+  - type: TrashOnSolutionEmpty
+    solution: drink
+  - type: Tag
+    tags:
+    - DrinkBottle # Needed to fit in the soda dispenser, needs a better name
+
+# =============================================================================
+# Пластиковая бутылка
+# =============================================================================
+
+- type: entity
+  parent: [SolutionSmall, DrinkBottlePlasticBaseFull]
+  id: OH14_BottlePlasticWater
+  suffix:
+  name: plastic bottle
+  description: Water. In spaaace!
+  categories: [ ForkFiltered ]
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Consumable/Drinks/waterbottle_inworld.rsi
+
+- type: entity
+  parent: [DrinkVisualsAllFilled, OH14_BottlePlasticWater]
+  id: OH14_BottlePlasticWaterFilled
+  suffix: Filled
+  categories: [ ForkFiltered ]
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Water
+        Quantity: 60
+  - type: Label
+    localizedLabel: reagent-name-water
+
+- type: entity
+  parent: [SolutionSmall, DrinkBottlePlasticBaseFull]
+  id: OH14_BottlePlasticKvas
+  suffix:
+  name: plastic bottle
+  description: Kvass. In spaaace!
+  categories: [ ForkFiltered ]
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Consumable/Drinks/kvas_inworld.rsi
+
+- type: entity
+  parent: [DrinkVisualsAllFilled, OH14_BottlePlasticKvas]
+  id: OH14_BottlePlasticKvasFilled
+  suffix: Filled
+  categories: [ ForkFiltered ]
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Kvass
+        Quantity: 60
+  - type: Label
+    localizedLabel: reagent-name-kvass
+
+# =============================================================================
+# Канистры
+# =============================================================================
+
+- type: entity
+  parent: [SolutionNormal, DrinkBottlePlasticBaseFull]
+  id: OH14_BottleCanisterFuel
+  suffix:
+  name: canister
+  description: Fuel. In spaaace!
+  categories: [ ForkFiltered ]
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Consumable/Drinks/canister_inworld.rsi
+
+- type: entity
+  parent: [DrinkVisualsAllFilled, OH14_BottleCanisterFuel]
+  id: OH14_BottleCanisterFuelFilled
+  suffix: Filled
+  categories: [ ForkFiltered ]
+  components:
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: WeldingFuel
+        Quantity: 120
+  - type: Label
+    localizedLabel: reagent-name-welding-fuel

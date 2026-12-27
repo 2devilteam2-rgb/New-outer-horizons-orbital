@@ -1197,6 +1197,7 @@ OH14_PlantPot: null
 OH14_PlantPotDirtEmpty: null
 OH14_PlantPotEmpty: null
 LootSpawnerHydropot: null
+LootSpawnerBottles: null
 
 OH14_PlumbingDuctStraight: null
 OH14_PlumbingInput: null
@@ -1214,4 +1215,17 @@ OH14_SheetIngot: null
 OH14_SheetMaterials: null
 OH14_SheetOre: null
 
+OH14_CabinetBasicFillHeals: OH14_CabinetMedical
+OH14_DrinkGlassBottleDexalin: null
+OH14_DrinkGlassBottleBicaridine: null
+OH14_DrinkGlassBottleOculine: null
+OH14_DrinkGlassBottleNutri: null
+
 OH14_ThrusterPressureRed: OH14_ThrusterGeneric
+
+OH14_DrinkBottleKvas: OH14_BottlePlasticKvas
+OH14_DrinkBottleKvasFull: OH14_BottlePlasticKvasFilled
+OH14_DrinkCanister: OH14_BottleCanisterFuel
+OH14_DrinkCanisterFullFuel: OH14_BottleCanisterFuelFilled
+OH14_DrinkBottleWater: OH14_BottlePlasticWater
+OH14_DrinkBottleWaterFull: OH14_BottlePlasticWaterFilled
