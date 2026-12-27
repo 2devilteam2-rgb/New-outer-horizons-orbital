@@ -9,6 +9,8 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: IconSmooth
+    key: walls
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/r_thruster.rsi
     layers:
