@@ -1188,6 +1188,9 @@ OH14_BatteryArrayEmpty: OH14_BatteryArray
 
 OH14_ClothingPantsBasic: null
 OH14_ClothingShoesBasic: null
+OH14_ClothingHeadHelmetEVABasic: null
+OH14_ClothingOuterHardsuitEVABasic: null
+OH14_ClothingShirtBasic: null
 
 OH14_FoodPotato: null
 OH14_PlantPot: null
@@ -1200,5 +1203,15 @@ OH14_PlumbingInput: null
 OH14_PlumbingTankFuel: null
 
 OH14_WrenchBasic: OH14_Wrench
+OH14_CrowbarBasic: OH14_BaseCrowbar
+OH14_ScrewdriverBasic: OH14_Screwdriver
+OH14_WirecutterBasic: OH14_Wirecutter
+OH14_WelderBasic: OH14_WelderFilled
+
+OH14_SheetComponents: null
+OH14_SheetElectronics: null
+OH14_SheetIngot: null
+OH14_SheetMaterials: null
+OH14_SheetOre: null
 
 OH14_ThrusterPressureRed: OH14_ThrusterGeneric

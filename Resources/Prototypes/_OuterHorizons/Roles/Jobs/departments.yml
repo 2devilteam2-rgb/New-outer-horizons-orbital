@@ -3,7 +3,7 @@
   name: baseline-department
   description: baseline-department-description
   color: "#A46106"
-  editorHidden: true
+  editorHidden: false
   roles:
   - BaselineRole
 

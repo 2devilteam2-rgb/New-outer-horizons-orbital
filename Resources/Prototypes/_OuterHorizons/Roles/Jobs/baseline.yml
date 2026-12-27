@@ -15,9 +15,9 @@
 - type: startingGear
   id: OH14_Baseline
   equipment:
-    # jumpsuit: OH14_ClothingShirtBasic
+    jumpsuit: OH14_ClothingPants
     # pants: OH14_ClothingPantsBase
-    back: OH14_ClothingBackpackBasic
+    back: OH14_ClothingBackpackBase
     shoes: OH14_ClothingShoesBase
     pocket1: OH14_IDCardBasic
   storage:
