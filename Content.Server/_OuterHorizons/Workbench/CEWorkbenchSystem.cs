@@ -152,6 +152,7 @@ public sealed partial class CEWorkbenchSystem : CESharedWorkbenchSystem
 
         _doAfter.TryStartDoAfter(doAfterArgs);
         _audio.PlayPvs(recipe.OverrideCraftSound ?? workbench.Comp.CraftSound, workbench);
+        UpdateUIRecipes(workbench);
     }
 
     private bool CanCraftRecipe(CEWorkbenchRecipePrototype recipe, HashSet<EntityUid> entities, EntityUid user)
