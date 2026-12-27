@@ -5,6 +5,7 @@ using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Serialization.Markdown.Validation;
 using Robust.Shared.Serialization.Markdown.Value;
 using Robust.Shared.Serialization.TypeSerializers.Interfaces;
+using System.Globalization; // OH-Changes, bugfix
 
 namespace Content.Shared.DeviceNetwork.Serializers;
 
@@ -25,7 +26,7 @@ public sealed partial class DeviceFrequencyTypeSerializer : ITypeReader<DeviceFr
             return new DeviceFrequency(value);
 
         // A double value with a decimal, serialized as being without it and cast back to ushort
-        if (double.TryParse(node.Value, out var dec))
+        if (double.TryParse(node.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var dec)) // OH-Changes, bugfix
             return new DeviceFrequency((ushort) FixedPoint2.New(dec).Value);
 
         if (_protoMan.TryIndex<DeviceFrequencyPrototype>(node.Value, out var proto))
@@ -40,7 +41,7 @@ public sealed partial class DeviceFrequencyTypeSerializer : ITypeReader<DeviceFr
         ISerializationContext? context = null)
     {
         if (ushort.TryParse(node.Value, out _)
-            || double.TryParse(node.Value, out var dec)
+            || double.TryParse(node.Value, NumberStyles.Float, CultureInfo.InvariantCulture, out var dec) // OH-Changes, bugfix
             && dec < ushort.MaxValue
             || _protoMan.HasIndex<DeviceFrequencyPrototype>(node.Value))
             return new ValidatedValueNode(node);
