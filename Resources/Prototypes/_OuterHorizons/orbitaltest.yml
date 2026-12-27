@@ -2,6 +2,25 @@
   id: TestStationShuttles
   abstract: true
   components:
+    - type: OrbitalRingSpawn
+      center: 500,500
+      groups:
+        ruins:
+          innerRadius: 750
+          outerRadius: 1000
+          minCount: 50
+          maxCount: 100
+          nameGrid: true
+          paths:
+          - /Maps/Shuttles/cargo.yml
+          weights:
+            /Maps/Shuttles/cargo.yml: 1
+          addComponents:
+          - type: OrbitalBody
+            initCircular: true
+          - type: IFF
+            flags: HideLabel
+            color: "#88b0d1"
     - type: StationCargoShuttle
       path: /Maps/Shuttles/cargo.yml
     - type: GridSpawn
@@ -12,8 +31,8 @@
           nameGrid: true
           minimumDistance: 150
           maximumDistance: 900
-          minCount: 90
-          maxCount: 100
+          minCount: 1
+          maxCount: 2
           stationGrid: false
           addComponents:
           - type: OrbitalBody
@@ -63,3 +82,10 @@
   parent: GasAnalyzer
   id: OH14_GasAnalyzer
   categories: [ ForkFiltered ]
+
+- type: entity
+  id: MyRadarTriangle
+  components:
+  - type: ShuttleRadarTriangle
+    color: "#ff4040"
+    size: 5
