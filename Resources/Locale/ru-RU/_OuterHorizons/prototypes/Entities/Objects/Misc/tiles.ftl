@@ -1,0 +1,10 @@
+ent-OH14_BasicTileItem = плитка
+    .desc = { "" }
+ent-OH14_TileItemSteel = плитка
+    .desc = { "" }
+ent-OH14_TileItemSteelWhite = плитка
+    .desc = { "" }
+ent-OH14_TileItemSteelDark = плитка
+    .desc = { "" }
+ent-OH14_TileItemGlass = плитка
+    .desc = { "" }

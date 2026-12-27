@@ -1,15 +1,15 @@
 - type: entity
   id: OH14_BasicShutter
   parent: OH14_BaseStructure
-  name: ставни
+  name: shutters
   abstract: true
-  description: Тяжелые металлические ставни, позволят закрыть ваши окна от намеренной разгерметизации.
+  description: Shutters description.
   placement:
     mode: SnapgridCenter
   components:
   - type: IconSmooth
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # mode: NoSprite
   - type: Anchorable
     flags:
@@ -76,7 +76,7 @@
   - type: RadiationBlocker
     resistance: 2
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StructuralMetallic
   - type: Injurable
@@ -126,7 +126,7 @@
 - type: entity
   id: OH14_ShuttersOpen
   parent: OH14_Shutters
-  suffix: Открыто
+  suffix: Open
   components:
   - type: Door
     state: Open

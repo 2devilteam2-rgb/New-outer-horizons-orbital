@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_StairsBasic
   categories: [ ForkFiltered ]
-  name: ступеньки
-  description: Ты видишь потолок? Нет. А он есть.
+  name: stairs
+  description: Stairs description.
   placement:
     mode: SnapgridCenter
   components:

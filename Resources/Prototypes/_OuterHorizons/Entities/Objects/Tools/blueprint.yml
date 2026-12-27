@@ -1,8 +1,8 @@
 - type: entity
   parent: [ OH14_ItemSFXPaper, OH14_BaseItem ]
   id: OH14_BaseBlueprint
-  name: чертеж
-  description: Старый-синий чертеж, возможно в нем есть что-нибудь полезное.
+  name: blueprint
+  description: Blueprint description.
   abstract: true
   components:
   - type: Appearance
@@ -36,7 +36,7 @@
 - type: entity
   parent: OH14_BaseBlueprint
   id: OH14_BlueprintTest
-  name: чертеж
+  name: blueprint
   components:
   - type: Blueprint
     providedRecipes:
@@ -45,11 +45,11 @@
 - type: entity
   parent: OH14_BaseBlueprint
   id: OH14_BlueprintShuttleWalls
-  name: чертеж
-  suffix: Стена шаттла
+  name: blueprint
+  suffix: Shuttle wall
   components:
   - type: Label
-    currentLabel: стена шаттла
+    currentLabel: shuttle wall
   - type: Blueprint
     providedRecipes:
     - SeismicCharge # TODO

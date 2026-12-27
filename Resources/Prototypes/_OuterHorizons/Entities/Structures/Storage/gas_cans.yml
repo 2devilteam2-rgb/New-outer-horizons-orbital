@@ -2,9 +2,9 @@
   parent: GasCanister
   categories: [ ForkFiltered ]
   id: OH14_StorageCanister
-  name: газовая канистра
-  description: Футуристичная бочка газа, с навороченными ручками, дисплеем и клапанами. Крайне не практичная хрень, но у тебя не особо есть выбор.
-  suffix: Пустая
+  name: gas canister
+  description: Gas canister description.
+  suffix: Empty
   components:
     - type: Construction
       graph: OH14_GasCanister
@@ -68,7 +68,7 @@
 - type: entity
   parent: OH14_StorageCanister
   id: OH14_AirCanister
-  suffix: Воздух
+  suffix: Air
   components:
   - type: Sprite
     layers:
@@ -107,7 +107,7 @@
 - type: entity
   parent: OH14_StorageCanister
   id: OH14_OxygenCanister
-  suffix: Кислород
+  suffix: Oxygen
   components:
   - type: Sprite
     layers:
@@ -145,7 +145,7 @@
 - type: entity
   parent: OH14_StorageCanister
   id: OH14_NitrogenCanister
-  suffix: Азот
+  suffix: Nitrogen
   components:
     - type: Sprite
       layers:
@@ -184,7 +184,7 @@
 - type: entity
   parent: OH14_StorageCanister
   id: OH14_PlasmaCanister
-  suffix: Плазма
+  suffix: Plasma
   components:
     - type: Sprite
       layers:
@@ -227,8 +227,8 @@
 - type: entity
   parent: OH14_BaseStructureDynamic
   id: OH14_GasCanisterBrokenBase
-  name: лопнувшая газовая канистра
-  description: Лопнувшая под воздействием давления или деформации, футуристичная и не практичная, в прошлом, бочка для газа.
+  name: ruptured gas canister
+  description: Ruptured gas canister description.
   components:
     - type: Destructible
       thresholds:
@@ -253,7 +253,7 @@
         - !type:DoActsBehavior
           acts: [ "Destruction" ]
     - type: Damageable
-      # [апстрим] damageContainer переехал в Injurable
+      # [upstream] damageContainer moved to Injurable
       # damageContainer: Inorganic
       damageModifierSet: Metallic
     - type: Injurable
@@ -319,8 +319,8 @@
 - type: entity
   id: OH14_GasCanisterFrame
   parent: OH14_FrameBasic
-  name: каркас канистры
-  description: Каркас вашего газового хранилища, ветхий и не надежный.
+  name: canister frame
+  description: Canister frame description.
   components:
   - type: Transform
     anchored: false
@@ -328,7 +328,7 @@
     sprite: _OuterHorizons/Structures/Storage/canister.rsi
     state: frame
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable

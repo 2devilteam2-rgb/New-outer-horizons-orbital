@@ -1,6 +1,6 @@
-# [апстрим] тип прототипа seed удалён (ботаника переписана)
+# [upstream] the seed prototype type was removed (botany rewritten)
 # - type: seed
-#   id: OH14_Potato #кртшка
+#   id: OH14_Potato #potato
 #   name: seeds-potato-name
 #   noun: seeds-noun-seeds
 #   displayName: seeds-potato-display-name
@@ -9,7 +9,7 @@
 #   productPrototypes:
 #     - OH14_FoodPotato
 #   lifespan: 140
-#   maturation: 15 # было 10, потом поменяй
+#   maturation: 15 # was 10, change later
 #   production: 3
 #   yield: 4
 #   potency: 10
@@ -26,9 +26,9 @@
 #       Max: 4
 #       PotencyDivisor: 25
 
-# [апстрим] тип прототипа seed удалён (ботаника переписана)
+# [upstream] the seed prototype type was removed (botany rewritten)
 # - type: seed
-#   id: OH14_Marblemelon #дыня
+#   id: OH14_Marblemelon #melon
 #   name: seeds-marblemelon-name
 #   noun: seeds-noun-seeds
 #   displayName: seeds-marblemelon-display-name
@@ -59,9 +59,9 @@
 #       Max: 5
 #       PotencyDivisor: 20
 
-# [апстрим] тип прототипа seed удалён (ботаника переписана)
+# [upstream] the seed prototype type was removed (botany rewritten)
 # - type: seed
-#   id: OH14_VoxelFlower #цветок
+#   id: OH14_VoxelFlower #flower
 #   name: seeds-voxelflower-name
 #   noun: seeds-voxelflower-seeds
 #   displayName: seeds-voxelflower-display-name

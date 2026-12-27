@@ -1,4 +1,4 @@
-# [апстрим] worldgen удалён из апстрима
+# [upstream] worldgen removed from upstream
 # - type: spaceBiome
 #   id: OH14_AsteroidsStandard
 #   priority: 0 # This probably shouldn't get selected.
@@ -8,7 +8,7 @@
 #       densityNoiseChannel: Density
 #     - type: SimpleDebrisSelector
 #       debrisTable:
-#         # Простые ебучие камушки
+#         # Plain damn pebbles
 #         # - id: OH14_IceDebrisSmall
 #         #   prob: 0.1
 #         # - id: OH14_IceDebrisMedium
@@ -25,41 +25,41 @@
 #           prob: 0.3
 #         - id: OH14_AsteroidDebrisLarger
 #           prob: 0.1
-#         ######################### Обломки
-#         # Кура
+#         ######################### Debris
+#         # Kura
 #         - id: OH14_BaseDirelictKutlum1
 #           prob: 0.001
 #         - id: OH14_BaseDirelictKutlum2
 #           prob: 0.001
-#         # Диска
+#         # Disk
 #         - id: OH14_BaseDirelictDiscovery1
 #           prob: 0.001
 #         - id: OH14_BaseDirelictDiscovery2
 #           prob: 0.001
 #         - id: OH14_BaseDirelictDiscovery3
 #           prob: 0.001
-#         # Консерва
+#         # Tin can
 #         - id: OH14_BaseDirelictTinCan1
 #           prob: 0.001
 #         - id: OH14_BaseDirelictTinCan2
 #           prob: 0.001
 #         - id: OH14_BaseDirelictTinCan3
 #           prob: 0.001
-#         # Хаулер
+#         # Hauler
 #         - id: OH14_BaseDirelictHauler1
 #           prob: 0.0005
 #         - id: OH14_BaseDirelictHauler2
 #           prob: 0.0005
 #         - id: OH14_BaseDirelictHauler3
 #           prob: 0.0005
-#         # Мика
+#         # Mika
 #         - id: OH14_BaseDirelictMika1
 #           prob: 0.001
 #         - id: OH14_BaseDirelictMika2
 #           prob: 0.001
 #         - id: OH14_BaseDirelictMika3
 #           prob: 0.001
-#         # 20б
+#         # 20b
 #         - id: OH14_BaseDirelictTS_20b1
 #           prob: 0.0005
 #         - id: OH14_BaseDirelictTS_20b2

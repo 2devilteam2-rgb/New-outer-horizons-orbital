@@ -2,8 +2,8 @@
   id: OH14_TableMetal
   categories: [ ForkFiltered ]
   parent: TableBase
-  name: стол
-  description: 9 мая в Анталии трое русских в течение восьми часов держали оборону шведского стола от немцев.
+  name: table
+  description: Table description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Decoration/Tables/generic.rsi
@@ -11,7 +11,7 @@
     sprite: _OuterHorizons/Structures/Decoration/Tables/generic.rsi
     state: full
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -46,7 +46,7 @@
       mask: [ metaltable ]
       base: state_
     key: metaltable
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: state_
   - type: Construction
     graph: OH14_Table
@@ -55,9 +55,9 @@
 - type: entity
   id: OH14_TableMetalAlt
   parent: OH14_TableMetal
-  name: стол
-  suffix: Альтернативный
-  description: Металлический стол на четырех металлических ножках.
+  name: table
+  suffix: Alternative
+  description: Table description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Decoration/Tables/generic_alt.rsi
@@ -72,8 +72,8 @@
   id: OH14_TableFrame
   categories: [ ForkFiltered ]
   parent: OH14_BaseStructure
-  name: каркас стола
-  description: Металлический каркас стола, у меня нет идеи для этого описания.
+  name: table frame
+  description: Table frame description.
   components:
   - type: Sprite
     noRot: true
@@ -91,7 +91,7 @@
         layer:
         - TableLayer
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable

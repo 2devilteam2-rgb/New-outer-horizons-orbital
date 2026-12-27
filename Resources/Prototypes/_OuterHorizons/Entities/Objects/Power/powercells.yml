@@ -46,13 +46,13 @@
           True: {sprite: _OuterHorizons/Objects/Power/power_cells.rsi}
           False: {sprite: _OuterHorizons/Objects/Power/power_cells_inworld.rsi}
 
-# Маленькая
+# Small
 
 - type: entity
   id: OH14_PowerCellMedium
   parent: [ OH14_ItemSFXSmall, OH14_BasicPowerCell ]
-  name: батарейка
-  description: Не поджигать, не мочить и не вскрывать, на вкус как смерть в отравлении тяжелыми металлами. До вас уже все проверяли.
+  name: small battery
+  description: Small battery description.
   suffix: Full
   components:
   - type: Construction
@@ -107,8 +107,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_PowerCellMediumFrame
-  name: каркас батарейки
-  description: В иной ситуации это был бы патрон.
+  name: small battery frame
+  description: Small battery frame description.
   components:
   - type: Construction
     graph: OH14_PowerCellMedium
@@ -117,13 +117,13 @@
     sprite: _OuterHorizons/Objects/Power/power_cells.rsi
     state: small_frame
 
-# Большая
+# Large
 
 - type: entity
   id: OH14_PowerCellBig
   parent: [ OH14_ItemSFXAlt, OH14_BasicPowerCell ]
-  name: аккумулятор
-  description: Огромная батарейка, большая батарейка, хорошая батарейка.
+  name: battery
+  description: Battery description.
   suffix: Full
   components:
   - type: Construction
@@ -184,8 +184,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_PowerCellBigFrame
-  name: каркас аккумулятора
-  description: В иной ситуации это был бы ящик.
+  name: battery frame
+  description: Battery frame description.
   components:
   - type: Construction
     graph: OH14_PowerCellBig

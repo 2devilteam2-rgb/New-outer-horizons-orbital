@@ -1,9 +1,9 @@
 - type: entity
   id: OH14_MagneticFieldGenerator
-  name: генератор магнитных полей
+  name: magnetic field generator
   parent: BaseMachinePowered
   categories: [ ForkFiltered ]
-  description: Держитесь на расстоянии не более 2х метров от него, чтобы радиация вас не убила. Большое потребление энергии, НЕ ДЕРЖИТЕ ВО ВКЛЮЧЕНОМ СОСТОЯНИИ ПРОСТО ТАК.
+  description: Magnetic field generator description.
   components:
   - type: Construction
     graph: OH14_MagneticFieldGenerator

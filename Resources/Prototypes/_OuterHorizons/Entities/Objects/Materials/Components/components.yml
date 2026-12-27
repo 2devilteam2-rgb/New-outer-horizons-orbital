@@ -1,12 +1,12 @@
-# База
+# Base
 
 - type: entity
   parent: [ OH14_ItemSFXSmall, OH14_BaseItem ]
   id: OH14_BasicComponents
   abstract: true
-  name: компонент
-  suffix: "Компоненты"
-  description: Бесполезная хрень, которая почему то требуется для ваших кустарных изысканий.
+  name: component
+  suffix: "Components"
+  description: Component description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -21,14 +21,14 @@
     # sprite: _OuterHorizons/Objects/Materials/components.rsi
   - type: Appearance
 
-### Рукоятка
-# Обычная и длинная. Ну и приклад
+### Grip
+# Regular and long. And the buttstock
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_Handle
-  name: рукоятка
-  description: Ну не держать ведь тебе инструменты за корпус?
+  name: grip
+  description: Grip description.
   components:
   - type: Tag
     tags:
@@ -43,8 +43,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_MediumHandle
-  name: длинная рукоятка
-  description: Ну не держать ведь тебе инструменты за корпус?
+  name: long grip
+  description: Long grip description.
   components:
   - type: Tag
     tags:
@@ -59,8 +59,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_Buttstock
-  name: приклад
-  description: Уверяю вас, это не для огнестрельного оружия.
+  name: buttstock
+  description: Buttstock description.
   components:
   - type: Tag
     tags:
@@ -72,14 +72,14 @@
     - state: buttstock
       map: ["base"]
 
-### Камеры сгорания
-# Медная и теплоустойчивая
+### Combustion chambers
+# Copper and heat-resistant
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_CopperChamber
-  name: медная камера
-  description: Горячая штучка, если приложить достаточно сил.
+  name: copper chamber
+  description: Copper chamber description.
   components:
   - type: Tag
     tags:
@@ -92,8 +92,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_HeatChamber
-  name: теплоустойчивая камера
-  description: Горячая штучка, если приложить достаточно сил.
+  name: heat-resistant chamber
+  description: Heat-resistant chamber description.
   components:
   - type: Tag
     tags:
@@ -103,14 +103,14 @@
     - state: p_chamber
       map: ["base"]
 
-### Электроника
-# Экран
+### Electronics
+# Screen
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_CrtScreen
-  name: ЭЛТ трубка
-  description: Основная причина громозкости консолей, если не считать их все остальные компоненты.
+  name: CRT tube
+  description: CRT tube description.
   components:
   - type: Tag
     tags:
@@ -120,13 +120,13 @@
     - state: crt_screen
       map: ["base"]
 
-# Плата
+# Board
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_AnalogBoard
-  name: каркас анал. платы
-  description: Простейшее вычислительное устройство. К сожалению не потянет крафтмайн. И тебе бы припаять сюда пару деталек.
+  name: analog board frame
+  description: Analog board frame description.
   components:
   - type: Construction
     graph: OH14_AnalogBoard
@@ -150,8 +150,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_AnalogBoardComplete
-  name: аналоговая плата
-  description: Простейшее вычислительное устройство. К сожалению не потянет крафтмайн.
+  name: analog board
+  description: Analog board description.
   components:
   - type: Tag
     tags:
@@ -164,14 +164,14 @@
     - state: analog_board_3
       map: ["base"]
 
-### Моторы и их компоненты
-# Медное
+### Motors and their components
+# Copper
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_CopperStator
-  name: медная катушка
-  description: Статор от слова.. Статичный?
+  name: copper coil
+  description: Copper coil description.
   components:
   - type: Tag
     tags:
@@ -184,8 +184,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_CopperRotor
-  name: медный ротор
-  description: Он вертится вместо белки в колесе.
+  name: copper rotor
+  description: Copper rotor description.
   components:
   - type: Tag
     tags:
@@ -195,13 +195,13 @@
     - state: c_rotor
       map: ["base"]
 
-# Золотое
+# Gold
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_GoldStator
-  name: золотая катушка
-  description: Статор от слова.. Статичный?
+  name: gold coil
+  description: Gold coil description.
   components:
   - type: Tag
     tags:
@@ -214,8 +214,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_GoldRotor
-  name: золотой ротор
-  description: Он вертится вместо белки в колесе.
+  name: gold rotor
+  description: Gold rotor description.
   components:
   - type: Tag
     tags:
@@ -225,13 +225,13 @@
     - state: g_rotor
       map: ["base"]
 
-# Мотор
+# Motor
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_Motor
-  name: мотор
-  description: Бжжжжж. Что говоришь? ДжжжЖж. Не слышу.
+  name: motor
+  description: Motor description.
   components:
   - type: Tag
     tags:
@@ -241,14 +241,14 @@
     - state: motor
       map: ["base"]
 
-### Корпуса
-# Питания
+### Casings
+# Power
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_PowerUnit
-  name: каркас БП
-  description: Нужен чтобы подать адекватое напряжение в устройство. И тебе бы припаять сюда пару деталек.
+  name: PSU frame
+  description: PSU frame description.
   components:
   - type: Construction
     graph: OH14_PowerUnit
@@ -272,8 +272,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_PowerUnitComplete
-  name: блок питания
-  description: Нужен чтобы подать адекватое напряжение в устройство.
+  name: power supply unit
+  description: Power supply unit description.
   components:
   - type: Tag
     tags:
@@ -286,13 +286,13 @@
     - state: power_unit_3
       map: ["base"]
 
-# Контроля
+# Control
 
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_ControlUnit
-  name: каркас БУ
-  description: Нужен чтобы подать команду сложнее чем вкл/выкл. И тебе бы припаять сюда пару деталек.
+  name: control unit frame
+  description: Control unit frame description.
   components:
   - type: Construction
     graph: OH14_ControlUnit
@@ -316,8 +316,8 @@
 - type: entity
   parent: OH14_BasicComponents
   id: OH14_ControlUnitComplete
-  name: блок управления
-  description: Нужен чтобы подать команду сложнее чем вкл/выкл.
+  name: control unit
+  description: Control unit description.
   components:
   - type: Tag
     tags:

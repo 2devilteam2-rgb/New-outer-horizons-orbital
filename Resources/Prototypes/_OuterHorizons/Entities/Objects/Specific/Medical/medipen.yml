@@ -2,8 +2,8 @@
   parent: [ OH14_BaseItem, BaseHypospray ]
   id: OH14_BasicMedipen
   abstract: true
-  name: медипен
-  description: Одноразовый автоинъектор дозы лекарств, что в критической ситуации могут спасти жизнь. ПРЕДУПРЕЖДЕНИЕ! Производитель не несет ответственности за случайные передозировки.
+  name: medipen
+  description: Medipen description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -51,7 +51,7 @@
 - type: entity
   parent: OH14_BasicMedipen
   id: OH14_MedipenEmergency
-  name: экстренный медипен
+  name: emergency medipen
   components:
   - type: Sprite
     layers:
@@ -74,7 +74,7 @@
 - type: entity
   parent: OH14_BasicMedipen
   id: OH14_MedipenPuncturase
-  name: кровоостанавливающий медипен
+  name: hemostatic medipen
   components:
   - type: Sprite
     layers:

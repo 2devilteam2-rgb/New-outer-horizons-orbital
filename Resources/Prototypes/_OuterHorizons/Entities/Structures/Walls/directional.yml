@@ -36,7 +36,7 @@
         - WallLayer
   - type: Repairable
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StructuralMetallic
   - type: Injurable
@@ -80,15 +80,15 @@
 - type: entity
   id: OH14_WallDirectional
   parent: [ BaseDeltaPressureReinforcedGlassQuarter, OH14_BasicDirectionalStructure ]
-  name: направленная стена
-  description: Крайне восприимчима к повреждениям, не протыкать отверткой!
+  name: directional wall
+  description: Directional wall description.
   placement:
     mode: SnapgridCenter
     snap:
     - Wall
   components:
   - type: Occluder
-    polygon: # [апстрим] вместо boundingBox: -0.5,-0.5,0.5,-0.3
+    polygon: # [upstream] instead of boundingBox: -0.5,-0.5,0.5,-0.3
     - "-0.5,-0.5"
     - "0.5,-0.5"
     - "0.5,-0.3"
@@ -103,8 +103,8 @@
 - type: entity
   id: OH14_ShuttleWallDirectional
   parent: OH14_BasicDirectionalStructure
-  name: направленная стена шаттла
-  description: Крайне восприимчима к повреждениям, однако, красивая.
+  name: directional shuttle wall
+  description: Directional shuttle wall description.
   placement:
     mode: SnapgridCenter
     snap:
@@ -114,7 +114,7 @@
     graph: OH14_WallDirectional
     node: OH14_ShuttleWallDirectional
   - type: Occluder
-    polygon: # [апстрим] вместо boundingBox: -0.5,-0.5,0.5,-0.3
+    polygon: # [upstream] instead of boundingBox: -0.5,-0.5,0.5,-0.3
     - "-0.5,-0.5"
     - "0.5,-0.5"
     - "0.5,-0.3"
@@ -129,8 +129,8 @@
 - type: entity
   id: OH14_HeatWallDirectional
   parent: OH14_BasicDirectionalStructure
-  name: теплоустойчивая направленная стена
-  description: Крайне восприимчима к повреждениям, однако, термостойкая.
+  name: heat-resistant directional wall
+  description: Heat-resistant directional wall description.
   placement:
     mode: SnapgridCenter
     snap:
@@ -140,7 +140,7 @@
     graph: OH14_WallDirectional
     node: OH14_HeatWallDirectional
   - type: Occluder
-    polygon: # [апстрим] вместо boundingBox: -0.5,-0.5,0.5,-0.3
+    polygon: # [upstream] instead of boundingBox: -0.5,-0.5,0.5,-0.3
     - "-0.5,-0.5"
     - "0.5,-0.5"
     - "0.5,-0.3"
@@ -154,7 +154,7 @@
 
 - type: entity
   id: OH14_WallDirectionalFrame
-  name: каркас направленной стены
+  name: directional wall frame
   parent: OH14_BaseStructure
   placement:
     mode: SnapgridCenter
@@ -189,7 +189,7 @@
         layer:
         - WallLayer
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StructuralMetallic
   - type: Injurable

@@ -1,7 +1,7 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_BasicTileItem
-  name: плитка
+  name: tile
   abstract: true
   components:
   - type: Sprite
@@ -16,7 +16,7 @@
   - type: Stack
     count: 1
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
   - type: Injurable
     damageContainer: Inorganic
@@ -47,7 +47,7 @@
     guides:
     - ExpandingRepairingStation
 
-# Обычное
+# Regular
 
 - type: entity
   parent: OH14_BasicTileItem
@@ -85,7 +85,7 @@
   - type: Stack
     stackType: OH14_TileSteelDark
 
-# Стекло
+# Glass
 
 - type: entity
   parent: OH14_BasicTileItem

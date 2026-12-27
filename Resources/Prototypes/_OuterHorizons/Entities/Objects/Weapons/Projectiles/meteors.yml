@@ -1,7 +1,7 @@
 - type: entity
   id: OH14_BasicMeteor
-  name: астероид
-  description: МОЖЕТ БЫТЬ УЖЕ НАЧНЕШЬ УВОРАЧИВАТЬСЯ?!
+  name: asteroid
+  description: Asteroid description.
   abstract: true
   components:
   - type: Sprite
@@ -34,7 +34,7 @@
         - Impassable
         - BulletImpassable
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
   - type: Injurable
     damageContainer: Inorganic
@@ -51,8 +51,8 @@
 - type: entity
   parent: OH14_BasicMeteor
   id: OH14_SpaceDust
-  name: мусор
-  description: Маленький мусор на огромной скорости, превращающий вашу станцию в сыр.
+  name: debris
+  description: Debris description.
   components:
   - type: Sprite
     state: space_dust

@@ -1,6 +1,6 @@
 - type: entity
-  name: рация
-  description: Без понятия КАК вы используете это в ваккуме и на больших расстояниях, но окей.
+  name: radio
+  description: Radio description.
   parent: OH14_BaseItem
   id: OH14_Radio
   components:

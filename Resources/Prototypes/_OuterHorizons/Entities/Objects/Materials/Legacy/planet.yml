@@ -1,7 +1,7 @@
 # - type: entity
 #   parent: OH14_BasicMaterialStack
 #   id: OH14_SheetOre
-#   name: руда
+#   name: ore
 #   suffix: Full
 #   components:
 #   - type: Material
@@ -39,12 +39,12 @@
 #     stackType: OH14_Ore
 #     count: 1
 
-# Земля
+# Dirt
 
 - type: entity
   parent: OH14_BasicMaterialStack
   id: OH14_Dirt
-  name: земля
+  name: dirt
   suffix: Full
   components:
   - type: EmitSoundOnCollide
@@ -109,12 +109,12 @@
     stackType: OH14_Dirt
     count: 1
 
-# Булыжник
+# Cobblestone
 
 - type: entity
   parent: OH14_BasicMaterialStack
   id: OH14_Rock
-  name: булыжник
+  name: cobblestone
   suffix: Full
   components:
   - type: GenericVisualizer
@@ -163,13 +163,13 @@
     stackType: OH14_Rock
     count: 1
 
-# Ледышка
+# Ice chunk
 
 - type: entity
   parent: OH14_BaseItem
   id: OH14_Ice
   # abstract: true
-  name: лед
+  name: ice
   # suffix: Full
   components:
   - type: RandomSprite

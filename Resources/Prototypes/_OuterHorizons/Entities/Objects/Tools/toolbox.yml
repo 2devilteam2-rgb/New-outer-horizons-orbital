@@ -45,10 +45,10 @@
           False: {sprite: _OuterHorizons/Objects/Tools/toolbox_red_inworld.rsi}
 
 - type: entity
-  name: ящик для инструментов
+  name: toolbox
   parent: OH14_ToolboxBase
   id: OH14_ToolboxRed
-  description: Большой красный ящик для инструментов. Возможно за этим стоят робастики.
+  description: Toolbox description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Objects/Tools/toolbox_red_inworld.rsi
@@ -67,10 +67,10 @@
           False: {sprite: _OuterHorizons/Objects/Tools/toolbox_red_inworld.rsi}
 
 - type: entity
-  name: ящик для инструментов
+  name: toolbox
   parent: OH14_ToolboxBase
   id: OH14_ToolboxBlue
-  description: Большой синий ящик для инструментов. Возможно за этим стоят робастики.
+  description: Toolbox description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Objects/Tools/toolbox_blue_inworld.rsi
@@ -89,10 +89,10 @@
           False: {sprite: _OuterHorizons/Objects/Tools/toolbox_blue_inworld.rsi}
 
 - type: entity
-  name: ящик для инструментов
+  name: toolbox
   parent: OH14_ToolboxBase
   id: OH14_ToolboxYellow
-  description: Большой желтый ящик для инструментов. Возможно за этим стоят робастики.
+  description: Toolbox description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Objects/Tools/toolbox_yellow_inworld.rsi

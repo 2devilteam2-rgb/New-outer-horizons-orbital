@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_StorageTank
   parent: OH14_BaseStructureDynamic
-  name: резервуар
-  description: Было бы не плохо сделать из этого кегу.
+  name: storage tank
+  description: Storage tank description.
   abstract: true
   components:
   - type: Climbable
@@ -24,7 +24,7 @@
         - MachineLayer
         - InteractImpassable
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -72,14 +72,14 @@
   - type: Transform
     noRot: true
 
-# Основное
+# Main
 
 - type: entity
   id: OH14_StorageTankFuel
   parent: [OH14_StorageTank, OH14_StructureWheeled]
-  name: резервуар топлива
-  description: Ничего плохого ведь не произойдет, если заправить из него включенную сварку?)))0)0)0)))
-  suffix: Пустая
+  name: fuel tank
+  description: Fuel tank description.
+  suffix: Empty
   components:
   - type: StaticPrice
     price: 750
@@ -111,23 +111,23 @@
 - type: entity
   id: OH14_StorageTankFuelFull
   parent: OH14_StorageTankFuel
-  suffix: Полная
+  suffix: Full
   components:
   - type: SolutionContainerManager
     solutions:
       tank:
         reagents:
-        - ReagentId: Hydrogen # TODO, доработать заглушку в виде водорода
+        - ReagentId: Hydrogen # TODO, finish the hydrogen placeholder
           Quantity: 1500
 
-# Водичк
+# Water
 
 - type: entity
   id: OH14_StorageTankWater
   parent: [OH14_StorageTank, OH14_StructureWheeled]
-  name: резервуар воды
-  description: Цистерна для воды, выглядит как прототип корпуса ТЭТа.
-  suffix: Пустая
+  name: water tank
+  description: Water tank description.
+  suffix: Empty
   components:
   - type: StaticPrice
     price: 500
@@ -148,7 +148,7 @@
 - type: entity
   parent: OH14_StorageTankWater
   id: OH14_StorageTankWaterFull
-  suffix: Полная
+  suffix: Full
   components:
   - type: SolutionContainerManager
     solutions:

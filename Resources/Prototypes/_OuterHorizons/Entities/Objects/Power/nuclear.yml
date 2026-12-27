@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_NuclearRod
-  name: стержень ядерного реактора
-  description: Стержень для КМП-ЯР Мк1. Гарантия снимается после получения на руки.
+  name: nuclear reactor rod
+  description: Nuclear reactor rod description.
   categories: [ ForkFiltered ]
   components:
   - type: Appearance

@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseWallRock
   id: OH14_BaseWallConcrete
-  name: бетонная стена
-  description: Защищает экипаж внутри от шахты снаружи.
+  name: concrete wall
+  description: Concrete wall description.
   components:
   - type: Destructible
     thresholds:

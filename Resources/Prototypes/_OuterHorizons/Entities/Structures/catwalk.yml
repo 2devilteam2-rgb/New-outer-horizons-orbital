@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Catwalk
   categories: [ ForkFiltered ]
-  name: мостик
-  description: Мостик, да, это мостик, для пола, для техов, для пропастей.
+  name: catwalk
+  description: Catwalk description.
   placement:
     mode: SnapgridCenter
   components:

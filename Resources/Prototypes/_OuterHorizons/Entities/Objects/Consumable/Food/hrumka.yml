@@ -1,9 +1,9 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_FoodHrumka
-  name: сухой перекус
-  suffix: Еда
-  description: Питательный батончик неизвестного происхождения, ешьте на свой страх и риск.
+  name: dry snack
+  suffix: Food
+  description: Dry snack description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -35,9 +35,9 @@
   parent: FoodSnackBase
   id: OH14_FoodHrumkaBar
   categories: [ ForkFiltered ]
-  name: сухой перекус Hrumka
-  suffix: Еда
-  description: Питательный батончик неизвестного происхождения, ешьте на свой страх и риск.
+  name: Hrumka dry snack
+  suffix: Food
+  description: Hrumka dry snack description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -77,7 +77,7 @@
   categories: [ HideSpawnMenu ]
   parent: FoodPacketTrash
   id: OH14_FoodHrumkaTrash
-  name: обертка
+  name: wrapper
   components:
   - type: Sprite
     sprite: _OuterHorizons/Objects/Consumable/Food/hrumka.rsi

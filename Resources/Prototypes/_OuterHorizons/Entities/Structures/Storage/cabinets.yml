@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_CabinetBasic
   parent: OH14_BaseStructureDynamic
-  name: шкаф
-  description: Большой вертикальный шкаф для рабочих иструментов. Не предназначен для спаривания внутри.
+  name: cabinet
+  description: Cabinet description.
   components:
   - type: Appearance
   - type: GenericVisualizer
@@ -24,7 +24,7 @@
       map: [ top ]
       visible: false
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -56,7 +56,7 @@
   - type: Storage
     storageOpenSound: /Audio/_OuterHorizons/Storage/cabinet_open.ogg
     storageCloseSound: /Audio/_OuterHorizons/Storage/cabinet_close.ogg
-    storageInsertSound: /Audio/_OuterHorizons/Items/drop.ogg # TODO, звуки предметов под замену
+    storageInsertSound: /Audio/_OuterHorizons/Items/drop.ogg # TODO, item sounds to be replaced
     storageRemoveSound: /Audio/_OuterHorizons/Items/pickup.ogg
     grid:
     - 0,0,3,7
@@ -90,8 +90,8 @@
 - type: entity
   id: OH14_CabinetBig
   parent: OH14_CabinetBasic
-  name: шкаф
-  description: Большой вертикальный шкаф для рабочих иструментов. Не предназначен для спаривания внутри.
+  name: cabinet
+  description: Cabinet description.
   components:
   - type: Construction
     graph: OH14_CabinetBig
@@ -121,8 +121,8 @@
 - type: entity
   id: OH14_CabinetFreezer
   parent: OH14_CabinetBasic
-  name: холодильник
-  description: Я должен тебе пиво.
+  name: fridge
+  description: Fridge description.
   components:
   - type: ExplosionResistance
     damageCoefficient: 0.50
@@ -141,8 +141,8 @@
 - type: entity
   id: OH14_CabinetSpacesuits
   parent: OH14_CabinetBasic
-  name: хранилище скафандров
-  description: Я должен тебе баллон с О2.
+  name: spacesuit storage
+  description: Spacesuit storage description.
   components:
   - type: Storage
     storageOpenSound: /Audio/_OuterHorizons/Storage/spacesuit_open.ogg
@@ -158,8 +158,8 @@
 - type: entity
   id: OH14_CabinetMedical
   parent: OH14_CabinetBasic
-  description: Я должен тебе апчечку.
-  suffix: Мед
+  description: Cabinet description.
+  suffix: Medical
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Storage/cabinet.rsi
@@ -172,8 +172,8 @@
 - type: entity
   id: OH14_CabinetEngi
   parent: OH14_CabinetBasic
-  description: Я должен тебе тулбокс.
-  suffix: Инженерный
+  description: Cabinet description.
+  suffix: Engineering
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Storage/cabinet.rsi
@@ -186,8 +186,8 @@
 - type: entity
   id: OH14_CabinetHydro
   parent: OH14_CabinetBasic
-  description: Я должен тебе EZ-Нутриенты.
-  suffix: Гидропоника
+  description: Cabinet description.
+  suffix: Hydroponics
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Storage/cabinet.rsi

@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseItem
-  name: швабра
+  name: mop
   id: OH14_Mop
-  description: Пока одни делают дубинки с гвоздями, другие изобретают палку с тряпкой.
+  description: Mop description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer

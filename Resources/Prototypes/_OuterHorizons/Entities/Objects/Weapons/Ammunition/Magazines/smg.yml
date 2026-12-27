@@ -1,8 +1,8 @@
 - type: entity
   parent: [ BaseMagazinePistolSubMachineGun, OH14_BaseItem ]
   id: OH14_MagazineSMGAtarch
-  name: магазин ПП (.35)
-  description: Нет, это зарядают в оружие, а не бьют по голове.
+  name: SMG magazine (.35)
+  description: SMG magazine (.35) description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer

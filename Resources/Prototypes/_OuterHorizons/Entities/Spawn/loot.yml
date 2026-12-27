@@ -1,8 +1,8 @@
-# ЕВА
+# EVA
 
 - type: entity
   id: LootSpawnerEVA75
-  name: спавнер ЕВА
+  name: EVA spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   suffix: 75%
@@ -21,7 +21,7 @@
 
 - type: entity
   id: LootSpawnerEVAHelmet75
-  name: спавнер шлем ЕВА
+  name: EVA helmet spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   suffix: 75%
@@ -38,11 +38,11 @@
     chance: 0.75
     offset: 0
 
-# Инструменты
+# Tools
 
 - type: entity
   id: LootSpawnerToolbox
-  name: спавнер ящик инструментов
+  name: toolbox spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -65,7 +65,7 @@
 
 - type: entity
   id: LootSpawnerToolbox50
-  name: спавнер ящик инструментов
+  name: toolbox spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   suffix: 50%
@@ -89,7 +89,7 @@
 
 - type: entity
   id: LootSpawnerTools
-  name: спавнер инструмента
+  name: tool spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -110,7 +110,7 @@
 
 - type: entity
   id: LootSpawnerAdvTools75
-  name: спавнер продвинутого инструмента
+  name: advanced tool spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   suffix: 50%
@@ -133,7 +133,7 @@
 
 - type: entity
   id: LootSpawnerMiningTools
-  name: спавнер кирка или бур
+  name: pickaxe or drill spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -151,11 +151,11 @@
     - OH14_Pickaxe
     offset: 0.1
 
-# Меды
+# Medical
 
 - type: entity
   id: LootSpawnerMedical
-  name: спавнер медикаментов
+  name: medical supplies spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -182,7 +182,7 @@
 
 # - type: entity
 #   id: LootSpawnerBottles
-#   name: спавнер бутылочек
+#   name: small bottle spawner
 #   categories: [ ForkFiltered ]
 #   parent: MarkerBase
 #   suffix: 75%
@@ -195,7 +195,7 @@
 #         state: icon
 #   - type: RandomSpawner
 #     rarePrototypes:
-#     - OH14_DrinkGlassBottleNutri # У меня пока что не особо идей куда еще это запихнуть
+#     - OH14_DrinkGlassBottleNutri # No particular idea yet where else to put this
 #     rareChance: 0.1
 #     prototypes:
 #     - OH14_DrinkGlassBottle
@@ -204,11 +204,11 @@
 #     - OH14_DrinkGlassBottleOculine
 #     offset: 0.2
 
-# Ресурсы
+# Resources
 
 - type: entity
   id: LootSpawnerResources75
-  name: спавнер ресурсов
+  name: resource spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   suffix: 75%
@@ -233,7 +233,7 @@
 
 - type: entity
   id: LootSpawnerCables75
-  name: спавнер кабелей
+  name: cable spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   suffix: 75%
@@ -252,11 +252,11 @@
     chance: 0.75
     offset: 0.1
 
-# Провиант
+# Provisions
 
 - type: entity
   id: LootSpawnerFoodDrinks
-  name: спавнер напитки
+  name: drink spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:

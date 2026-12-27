@@ -1,8 +1,8 @@
 - type: entity
   # parent: [ OH14_DrinkBase, OH14_DrinkVisualsFill ]
   id: OH14_Bucket
-  name: ведро
-  description: Это - ведро. Да неужели. Я хочу ведро!
+  name: bucket
+  description: Bucket description.
   components:
   - type: GenericVisualizer
     visuals:

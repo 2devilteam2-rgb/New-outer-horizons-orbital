@@ -50,11 +50,11 @@
   - type: Pullable
   - type: DamageExaminable
 
-# SFX типы
-# Металл
+# SFX types
+# Metal
 
 - type: entity
-  id: OH14_ItemSFXMetallic # Металл
+  id: OH14_ItemSFXMetallic # Metal
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -71,7 +71,7 @@
       path: /Audio/_OuterHorizons/Items/metal_drop.ogg
 
 - type: entity
-  id: OH14_ItemSFXLowMetallic # Трубки
+  id: OH14_ItemSFXLowMetallic # Tubes
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -87,10 +87,10 @@
     sound:
       path: /Audio/_OuterHorizons/Items/pipe_drop.ogg
 
-# Стекло
+# Glass
 
 - type: entity
-  id: OH14_ItemSFXGlass # Стакан
+  id: OH14_ItemSFXGlass # Drinking glass
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -107,7 +107,7 @@
       path: /Audio/_OuterHorizons/Items/glass_drop.ogg
 
 - type: entity
-  id: OH14_ItemSFXHightGlass # Стопка стекла
+  id: OH14_ItemSFXHightGlass # Glass stack
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -123,10 +123,10 @@
     sound:
       path: /Audio/_OuterHorizons/Items/hight_glass_drop.ogg
 
-# Предметы
+# Items
 
 - type: entity
-  id: OH14_ItemSFXAlt # Альтернативное
+  id: OH14_ItemSFXAlt # Alternative
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -143,7 +143,7 @@
       path: /Audio/_OuterHorizons/Items/alt_drop.ogg
 
 - type: entity
-  id: OH14_ItemSFXSmall # Маленькость
+  id: OH14_ItemSFXSmall # Small size
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -160,7 +160,7 @@
       path: /Audio/_OuterHorizons/Items/smoll_drop.ogg
 
 - type: entity
-  id: OH14_ItemSFXTool # Инструменты
+  id: OH14_ItemSFXTool # Tools
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -176,10 +176,10 @@
     sound:
       path: /Audio/_OuterHorizons/Items/tool_drop.ogg
 
-# Бумага
+# Paper
 
 - type: entity
-  id: OH14_ItemSFXPaper # Лист
+  id: OH14_ItemSFXPaper # Sheet
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -195,10 +195,10 @@
     sound:
       path: /Audio/_OuterHorizons/Items/paper_drop.ogg
 
-# Руда
+# Ore
 
 - type: entity
-  id: OH14_ItemSFXStone # Камень
+  id: OH14_ItemSFXStone # Stone
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -215,7 +215,7 @@
       path: /Audio/_OuterHorizons/Items/stone_drop.ogg
 
 - type: entity
-  id: OH14_ItemSFXHOre # Тяжелая руда
+  id: OH14_ItemSFXHOre # Heavy ore
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -232,7 +232,7 @@
       path: /Audio/_OuterHorizons/Items/h_ore_drop.ogg
 
 - type: entity
-  id: OH14_ItemSFXLOre # Легкая руда
+  id: OH14_ItemSFXLOre # Light ore
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -248,10 +248,10 @@
     sound:
       path: /Audio/_OuterHorizons/Items/l_ore_drop.ogg
 
-# Ткань
+# Fabric
 
 - type: entity
-  id: OH14_ItemSFXFabric # Ткань
+  id: OH14_ItemSFXFabric # Fabric
   abstract: true
   components:
   - type: EmitSoundOnCollide
@@ -267,7 +267,7 @@
     sound:
       path: /Audio/_OuterHorizons/Items/fabric_un.ogg
 
-# Хранилища
+# Storages
 
 - type: entity
   name: "storage item"

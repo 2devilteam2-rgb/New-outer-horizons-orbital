@@ -2,8 +2,8 @@
   parent: BaseWallmountMachine
   id: OH14_AirAlarm
   categories: [ ForkFiltered ]
-  name: атмос терминал
-  description: Терминал для работы с вентиляцией и датчиками газа, не вайбовостью.
+  name: atmos terminal
+  description: Atmos terminal description.
   components:
   - type: PointLight
     radius: 1.5
@@ -98,7 +98,7 @@
     graph: OH14_AirControl
     node: OH14_AirControl
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -136,8 +136,8 @@
   parent: BaseWallmountMetallic
   id: OH14_AirAlarmAssembly
   categories: [ ForkFiltered ]
-  name: каркас атмос терминала
-  description: Вайбик не засчитан.
+  name: atmos terminal frame
+  description: Atmos terminal frame description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Wallmounts/air_monitors.rsi

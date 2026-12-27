@@ -2,8 +2,8 @@
   id: OH14_FrameBasic
   parent: OH14_BaseStructureDynamic
   abstract: true
-  name: каркас
-  description: Каркас вашего оборудования, ветхий и не надежный.
+  name: frame
+  description: Frame description.
   components:
   - type: Transform
     anchored: false
@@ -21,7 +21,7 @@
     sprite: _OuterHorizons/Structures/Machines/autolathe.rsi
     state: frame0
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -55,13 +55,13 @@
   - type: Anchorable
 
 # =============================================================================
-# Латы
+# Lathes
 # =============================================================================
 
 - type: entity
   id: OH14_FrameAutolathe
   parent: OH14_FrameBasic
-  name: каркас автолата
+  name: autolathe frame
   components:
   - type: Construction
     graph: OH14_AutolatheFrame
@@ -75,7 +75,7 @@
 - type: entity
   id: OH14_FrameProtolathe
   parent: OH14_FrameBasic
-  name: каркас протолата
+  name: protolathe frame
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/protolathe.rsi
@@ -89,7 +89,7 @@
 - type: entity
   id: OH14_FrameArcFurnance
   parent: OH14_FrameBasic
-  name: каркас дуговой печи
+  name: arc furnace frame
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/arcfurnace.rsi
@@ -103,7 +103,7 @@
 - type: entity
   id: OH14_FrameOreProcessor
   parent: OH14_FrameBasic
-  name: каркас очистителя руды
+  name: ore processor frame
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/ore_processor.rsi
@@ -115,13 +115,13 @@
     node: frame1
 
 # =============================================================================
-# Подстанции
+# Substations
 # =============================================================================
 
 - type: entity
   id: OH14_SubstationFrame
   parent: OH14_FrameBasic
-  name: каркас подстанции
+  name: substation frame
   components:
   - type: GenericVisualizer
     visuals:
@@ -141,8 +141,8 @@
 - type: entity
   id: OH14_SubstationWallFrame
   categories: [ ForkFiltered ]
-  name: каркас настенной подстанции
-  description: Каркас подстанции, да.
+  name: wallmount substation frame
+  description: Wallmount substation frame description.
   placement:
     mode: SnapgridCenter
   components:
@@ -172,13 +172,13 @@
   - type: WallMount
 
 # =============================================================================
-# Аккумы
+# Batteries
 # =============================================================================
 
 - type: entity
   id: OH14_BatteryArrayFrame
   parent: OH14_FrameBasic
-  name: каркас массива аккумуляторов
+  name: battery array frame
   components:
   - type: ContainerContainer
     containers:
@@ -204,7 +204,7 @@
 - type: entity
   id: OH14_GeneratorTEFFrame
   parent: OH14_FrameBasic
-  name: каркас ТЭТ Генератора
+  name: FTE generator frame
   components:
   - type: GenericVisualizer
     visuals:
@@ -222,13 +222,13 @@
     node: frame
 
 # =============================================================================
-# Бытовуха
+# Household
 # =============================================================================
 
 - type: entity
   id: OH14_MicrowaveFrame
   parent: OH14_FrameBasic
-  name: каркас микроволновки
+  name: microwave frame
   components:
   - type: Fixtures
     fixtures:
@@ -259,7 +259,7 @@
 - type: entity
   id: OH14_GrinderFrame
   parent: OH14_FrameBasic
-  name: каркас измельчителя
+  name: grinder frame
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/grinder.rsi
@@ -273,7 +273,7 @@
 - type: entity
   id: OH14_FrameElectrolyzer
   parent: OH14_FrameBasic
-  name: каркас электролизера
+  name: electrolyzer frame
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/electrolyzer.rsi
@@ -284,12 +284,12 @@
     graph: OH14_ElectrolyzerFrame
     node: frame1
 
-## Геник
+## Generator
 
 - type: entity
   id: OH14_MagneticFieldGeneratorFrame
   parent: OH14_FrameBasic
-  name: каркас генератора магнитных полей
+  name: magnetic field generator frame
   components:
   - type: Sprite
     offset: "0, 0.3"
@@ -299,12 +299,12 @@
     graph: OH14_MagneticFieldGenerator
     node: frame1
 
-## Конденс
+## Condenser
 
 - type: entity
   id: OH14_GasCondenserFrame
   parent: OH14_FrameBasic
-  name: каркас конденсатора
+  name: condenser frame
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Misc/Atmospherics/condenser.rsi

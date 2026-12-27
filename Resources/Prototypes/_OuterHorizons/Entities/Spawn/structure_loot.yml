@@ -1,11 +1,11 @@
-# Канистры
+# Canisters
 
 - type: entity
   id: LootSpawnerGasCans
-  name: спавнер канистры
+  name: canister spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
-  suffix: Любая
+  suffix: Any
   components:
   - type: Sprite
     sprite: _OuterHorizons/spawn.rsi
@@ -31,10 +31,10 @@
 
 - type: entity
   id: LootSpawnerGasCansOxy
-  name: спавнер канистры
+  name: canister spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
-  suffix: Воздух
+  suffix: Air
   components:
   - type: Sprite
     sprite: _OuterHorizons/spawn.rsi
@@ -50,11 +50,11 @@
     - OH14_OxygenCanisterBroken
     offset: 0
 
-# Латы
+# Lathes
 
 - type: entity
   id: LootSpawnerAutolathe
-  name: спавнер автолата
+  name: autolathe spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -77,7 +77,7 @@
 
 - type: entity
   id: LootSpawnerProtolathe
-  name: спавнер протолата
+  name: protolathe spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -98,11 +98,11 @@
     chance: 1
     offset: 0
 
-# Ресурсы
+# Resources
 
 - type: entity
   id: LootSpawnerSecCrate75
-  name: спавнер грузовой ящик
+  name: cargo crate spawner
   suffix: 75%
   categories: [ ForkFiltered ]
   parent: MarkerBase
@@ -132,8 +132,8 @@
 
 - type: entity
   id: LootSpawnerTankWater75
-  name: спавнер резервуар
-  suffix: 75%, Вода
+  name: storage tank spawner
+  suffix: 75%, Water
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -152,8 +152,8 @@
 
 - type: entity
   id: LootSpawnerTankFuel75
-  name: спавнер резервуар
-  suffix: 75%, Топливо
+  name: storage tank spawner
+  suffix: 75%, Fuel
   categories: [ ForkFiltered ]
   parent: MarkerBase
   components:
@@ -170,11 +170,11 @@
     chance: 0.75
     offset: 0
 
-# Энергетика
+# Power engineering
 
 - type: entity
   id: LootSpawnerSubstation
-  name: спавнер подстанция
+  name: substation spawner
   suffix: 75%
   categories: [ ForkFiltered ]
   parent: MarkerBase
@@ -198,7 +198,7 @@
 
 - type: entity
   id: LootSpawnerBatteryArray
-  name: спавнер аккумуляторы
+  name: battery spawner
   suffix: 75%
   categories: [ ForkFiltered ]
   parent: MarkerBase
@@ -222,7 +222,7 @@
 
 - type: entity
   id: LootSpawnerGeneratorTEF
-  name: спавнер ТЭТ генератор
+  name: FTE generator spawner
   suffix: 75%
   categories: [ ForkFiltered ]
   parent: MarkerBase
@@ -243,11 +243,11 @@
     chance: 0.75
     offset: 0
 
-# Шаттловое
+# Shuttle stuff
 
 - type: entity
   id: LootSpawnerGyroscope
-  name: спавнер гиродин
+  name: gyroscope spawner
   suffix: 75%
   categories: [ ForkFiltered ]
   parent: MarkerBase

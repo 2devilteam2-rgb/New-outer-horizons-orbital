@@ -22,8 +22,8 @@
   parent: [ OH14_BaseItem, OH14_GasTankBase ]
   abstract: true
   id: OH14_BasicJetpack
-  name: УПМК "Джетта"
-  description: Один из простейших прототипов УПМК, использовался на малых небесных телах, для улучшения мобильности экипажей. Крайне спецефичен для использования в кольцах.
+  name: MMU "Jetta"
+  description: MMU "Jetta" description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Objects/Tanks/jetpack.rsi
@@ -74,15 +74,15 @@
 - type: entity
   parent: BaseAction
   id: OH14_ActionToggleJetpack
-  name: Переключить УПМК
-  description: Убедись что под ногами нет гравитации и лети.
+  name: Toggle MMU
+  description: Toggle MMU description.
   components:
   - type: Action
-    # [апстрим] иконки действий задаются через Sprite
+    # [upstream] action icons are set through Sprite
     # icon:
     #   sprite: _OuterHorizons/Objects/Tanks/jetpack.rsi
     #   state: icon
-    # [апстрим] иконки действий задаются через Sprite
+    # [upstream] action icons are set through Sprite
     # iconOn:
     #   sprite: _OuterHorizons/Objects/Tanks/jetpack.rsi
     #   state: icon-on
@@ -115,7 +115,7 @@
 - type: entity
   id: OH14_JetpackWhiteFilled
   parent: OH14_JetpackWhite
-  suffix: Полный
+  suffix: Full
   components:
   - type: GasTank
     releasePressure: 42.6

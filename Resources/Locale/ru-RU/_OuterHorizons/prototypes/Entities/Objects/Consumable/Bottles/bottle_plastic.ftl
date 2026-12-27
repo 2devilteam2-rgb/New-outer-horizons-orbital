@@ -1,0 +1,15 @@
+ent-OH14_BottlePlasticWater = пластиковая бутылка
+    .desc = Вода. В космооосе!
+ent-OH14_BottlePlasticWaterFilled = пластиковая бутылка
+    .desc = Вода. В космооосе!
+    .suffix = Заполнена
+ent-OH14_BottlePlasticKvas = пластиковая бутылка
+    .desc = Квас. В космооосе!
+ent-OH14_BottlePlasticKvasFilled = пластиковая бутылка
+    .desc = Квас. В космооосе!
+    .suffix = Заполнена
+ent-OH14_BottleCanisterFuel = канистра
+    .desc = Топливо. В космооосе!
+ent-OH14_BottleCanisterFuelFilled = канистра
+    .desc = Топливо. В космооосе!
+    .suffix = Заполнена

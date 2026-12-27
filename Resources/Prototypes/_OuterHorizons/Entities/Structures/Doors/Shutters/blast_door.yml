@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_HeavyShutter
   parent: OH14_BasicShutter
-  name: гермозатвор
-  description: Легко разломает тебе череп, когда дверка начнет спускаться вниз.
+  name: blast door
+  description: Blast door description.
   components:
   - type: Destructible
     thresholds:
@@ -43,7 +43,7 @@
   - type: RadiationBlocker
     resistance: 4
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StrongMetallic
   - type: Injurable
@@ -67,7 +67,7 @@
 - type: entity
   id: OH14_HeavyShutterOpen
   parent: OH14_HeavyShutter
-  suffix: Открыт
+  suffix: Open
   components:
   - type: Door
     state: Open

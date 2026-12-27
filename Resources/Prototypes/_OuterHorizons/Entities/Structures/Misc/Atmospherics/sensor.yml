@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_AirSensor
   categories: [ ForkFiltered ]
-  name: воздушный сенсор
-  description: Требуется для стабильной работы воздушного терминала.
+  name: air sensor
+  description: Air sensor description.
   parent: AirSensorBase
   placement:
     mode: SnapgridCenter
@@ -10,7 +10,7 @@
   - type: Transform
     anchored: true
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -65,8 +65,8 @@
 #   parent: BaseItem
 #   id: OH14_AirSensorFrame
 #   categories: [ ForkFiltered ]
-#   name: каркас воздушного сенсора
-#   description: Ну.. Каркас?
+#   name: air sensor frame
+#   description: Well.. A frame?
 #   components:
 #   - type: Item
 #     size: Small

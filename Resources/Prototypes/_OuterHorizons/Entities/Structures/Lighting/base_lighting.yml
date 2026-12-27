@@ -146,7 +146,7 @@
 
 - type: entity
   id: OH14_PoweredlightWarm
-  suffix: "Теплый"
+  suffix: "Warm"
   parent: OH14_Poweredlight
   components:
   - type: PointLight
@@ -160,7 +160,7 @@
 
 - type: entity
   id: OH14_PoweredlightGreen
-  suffix: "Зеленый"
+  suffix: "Green"
   parent: OH14_Poweredlight
   components:
   - type: PointLight
@@ -282,7 +282,7 @@
 
 - type: entity
   id: OH14_PoweredSmallLightRed
-  suffix: "Красный"
+  suffix: "Red"
   parent: OH14_PoweredSmallLightEmpty
   components:
   - type: PointLight

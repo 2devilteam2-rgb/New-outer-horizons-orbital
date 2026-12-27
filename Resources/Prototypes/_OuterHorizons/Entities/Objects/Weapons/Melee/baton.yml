@@ -1,8 +1,8 @@
 - type: entity
-  name: тонфа
+  name: tonfa
   parent: OH14_BaseItem
   id: OH14_Baton
-  description: Палочка-выручалочка для всевозможных силовых структур.
+  description: Tonfa description.
   components:
   - type: StaminaDamageOnHit
     damage: 10

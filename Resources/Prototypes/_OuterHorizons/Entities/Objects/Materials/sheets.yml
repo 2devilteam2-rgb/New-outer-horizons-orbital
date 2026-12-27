@@ -1,11 +1,11 @@
-# База
+# Base
 
 - type: entity
   parent: [ OH14_ItemSFXMetallic, OH14_BasicMaterialStack ]
   id: OH14_BasicStackSheet
   abstract: true
-  name: лист
-  description: Выплавленный из руды лист
+  name: sheet
+  description: Sheet description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -23,12 +23,12 @@
     tags:
     - OH14_MaterialStack
 
-# Железо
+# Iron
 
 - type: entity
   parent: OH14_BasicStackSheet
   id: OH14_SheetIron
-  name: железный лист
+  name: iron sheet
   suffix: 16
   components:
   - type: FloorTile
@@ -76,12 +76,12 @@
     stackType: OH14_SheetIron
     count: 1
 
-# Медь
+# Copper
 
 - type: entity
   parent: OH14_BasicStackSheet
   id: OH14_SheetCopper
-  name: медный лист
+  name: copper sheet
   suffix: 16
   components:
   - type: Material
@@ -123,12 +123,12 @@
     stackType: OH14_SheetCopper
     count: 1
 
-# Золото
+# Gold
 
 - type: entity
   parent: OH14_BasicStackSheet
   id: OH14_SheetGold
-  name: золотой лист
+  name: gold sheet
   suffix: 16
   components:
   - type: Material
@@ -170,12 +170,12 @@
     stackType: OH14_SheetGold
     count: 1
 
-# Платина
+# Platinum
 
 - type: entity
   parent: OH14_BasicStackSheet
   id: OH14_SheetPlatinum
-  name: платиновый лист
+  name: platinum sheet
   suffix: 16
   components:
   - type: Material
@@ -217,12 +217,12 @@
     stackType: OH14_SheetPlatinum
     count: 1
 
-# Кремний
+# Silicon
 
 - type: entity
   parent: OH14_BasicStackSheet
   id: OH14_SheetSilicon
-  name: кремниевый лист
+  name: silicon sheet
   suffix: 16
   components:
   - type: Material
@@ -264,13 +264,13 @@
     stackType: OH14_SheetSilicon
     count: 1
 
-# Стекло
+# Glass
 
 - type: entity
   parent: [ OH14_ItemSFXHightGlass, OH14_BasicStackSheet ]
   id: OH14_SheetGlass
-  name: стеклянный лист
-  description: Лучше бы мы делали транзисторы.
+  name: glass sheet
+  description: Glass sheet description.
   suffix: 16
   components:
   - type: Material
@@ -312,12 +312,12 @@
     stackType: OH14_SheetGlass
     count: 1
 
-# Кобальт
+# Cobalt
 
 - type: entity
   parent: OH14_BasicStackSheet
   id: OH14_SheetCobalt
-  name: кобальтовый лист
+  name: cobalt sheet
   suffix: 16
   components:
   - type: Material

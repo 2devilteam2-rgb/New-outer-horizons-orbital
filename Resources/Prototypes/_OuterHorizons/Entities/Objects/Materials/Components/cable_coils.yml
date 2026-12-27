@@ -2,7 +2,7 @@
   id: OH14_CableCoilBasic
   abstract: true
   parent: OH14_BaseItem
-  description: Небольшой моток кабеля. Интересно было бы сделать из этого какоето украшение, пхахахв блять. Пометьте как TODO.
+  description: Item description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -38,7 +38,7 @@
     - VoltageNetworks
     - Power
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -52,12 +52,12 @@
       - !type:DoActsBehavior
         acts: ["Destruction"]
 
-# Кабеля
+# Cables
 
 - type: entity
   id: OH14_CableCoilHV
   parent: OH14_CableCoilBasic
-  name: моток ВВ кабелей
+  name: HV cable coil
   suffix: Full
   components:
   - type: Stack
@@ -117,7 +117,7 @@
 - type: entity
   id: OH14_CableCoilMV
   parent: OH14_CableCoilBasic
-  name: моток МВ кабелей
+  name: MV cable coil
   suffix: Full
   components:
   - type: Stack
@@ -175,7 +175,7 @@
 - type: entity
   id: OH14_CableCoilLV
   parent: OH14_CableCoilBasic
-  name: моток ЛВ кабелей
+  name: LV cable coil
   suffix: Full
   components:
   - type: Sprite

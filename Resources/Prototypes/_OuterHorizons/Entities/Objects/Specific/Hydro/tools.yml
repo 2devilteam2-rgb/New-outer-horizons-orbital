@@ -1,8 +1,8 @@
 - type: entity
-  name: тяпка
+  name: hoe
   parent: OH14_BaseItem
   id: OH14_ToolMiniHoe
-  description: Используй чтобы убрать ебучие сорняки с гидропоники.
+  description: Hoe description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -34,10 +34,10 @@
       Steel: 100
 
 - type: entity
-  name: кусачки
+  name: pruning shears
   parent: OH14_BaseItem
   id: OH14_ToolClippers
-  description: Можно типо образец у растения забрать хз.
+  description: Pruning shears description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -68,10 +68,10 @@
       Steel: 100
 
 - type: entity
-  name: топорик
+  name: hatchet
   parent: OH14_BaseItem
   id: OH14_ToolHatchet
-  description: По задумке конструкторов этого изделия, вы должны использовать его исключительно при работе с растениями, однако никто не запрещает устроить с его помощью вторую резню на целадон мисс.
+  description: Hatchet description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -84,7 +84,7 @@
   - type: Tag
     tags:
     - BotanyHatchet
-  - type: Tool # [апстрим] вместо Sharp
+  - type: Tool # [upstream] instead of Sharp
     qualities:
     - Slicing
   - type: Sprite
@@ -109,10 +109,10 @@
       Steel: 100
 
 - type: entity
-  name: лопатка
+  name: spade
   parent: OH14_BaseItem
   id: OH14_ToolSpade
-  description: Вырой себе моги-.. Ах да, тебе бы еще землю найти.
+  description: Spade description.
   components:
   - type: Appearance
   - type: InworldSprite

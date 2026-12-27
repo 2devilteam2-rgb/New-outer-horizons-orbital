@@ -45,10 +45,10 @@
   - type: BotanySampleTaker
 
 - type: entity
-  name: отвертка
+  name: screwdriver
   parent: OH14_BaseItem
   id: OH14_Screwdriver
-  description: Отвертка?
+  description: Screwdriver description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -90,10 +90,10 @@
   - type: Durability
 
 - type: entity
-  name: гаечный ключ
+  name: wrench
   parent: [ OH14_ItemSFXTool, OH14_BaseItem ]
   id: OH14_Wrench
-  description: Универсальный инструмент для закрепа и открепа вашего оборудования.
+  description: Wrench description.
   components:
   - type: Appearance
   - type: InworldSprite

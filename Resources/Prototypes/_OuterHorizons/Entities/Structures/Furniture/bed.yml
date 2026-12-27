@@ -1,8 +1,8 @@
 - type: entity
-  name: кровать
+  name: bed
   id: OH14_Bed
   parent: OH14_BaseStructure
-  description: Используется для сна, не ерп, суки.
+  description: Bed description.
   components:
   - type: HealOnBuckle
     damage:
@@ -33,7 +33,7 @@
   - type: PlaceableSurface
     placeCentered: true
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -67,8 +67,8 @@
 - type: entity
   parent: OH14_Bed
   id: OH14_MedicalBed
-  name: медицинская койка
-  description: Склепаная на скорую руку койка для пациентов медблока. Ходят слухи что она обладает удивительными лечебными свойствами.
+  name: medical bed
+  description: Medical bed description.
   components:
   - type: Sprite
     state: bed-MED

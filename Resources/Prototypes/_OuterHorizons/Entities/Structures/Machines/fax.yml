@@ -1,8 +1,8 @@
 - type: entity
   parent: [ BaseMachinePowered, OH14_BaseItem ]
   id: OH14_FaxMachineBase
-  name: факс
-  description: На случай, если не получилось закодировать порнушку в канал связи.
+  name: fax machine
+  description: Fax machine description.
   categories: [ ForkFiltered ]
   components:
   - type: Item

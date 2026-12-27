@@ -1,9 +1,9 @@
-# Каркасы
+# Frames
 
 - type: entity
   parent: [ OH14_ItemSFXMetallic, OH14_BasicMaterialStack ]
   id: OH14_SheetGirder
-  name: каркасы
+  name: frames
   suffix: 16
   components:
   - type: InworldSprite
@@ -60,12 +60,12 @@
     stackType: OH14_Girders
     count: 1
 
-# Трубки
+# Tubes
 
 - type: entity
   parent:  [ OH14_ItemSFXLowMetallic, OH14_BasicMaterialStack ]
   id: OH14_SheetPipes
-  name: трубки
+  name: tubes
   suffix: 16
   components:
   - type: InworldSprite

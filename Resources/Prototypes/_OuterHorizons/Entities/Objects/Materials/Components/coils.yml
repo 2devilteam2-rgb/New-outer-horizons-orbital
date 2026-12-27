@@ -1,11 +1,11 @@
-# База
+# Base
 
 - type: entity
   parent: OH14_BasicMaterialStack
   id: OH14_BasicStackCoil
   abstract: true
-  name: проволка
-  description: (не) тонкая проволка, специально для ваших кустарных изысканий.
+  name: wire
+  description: Wire description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -20,12 +20,12 @@
     sprite: _OuterHorizons/Objects/Materials/coils.rsi
   - type: Appearance
 
-# Железная
+# Iron
 
 - type: entity
   parent: OH14_BasicStackCoil
   id: OH14_CoilIron
-  name: железная проволка
+  name: iron wire
   suffix: 16
   components:
   - type: Material
@@ -69,12 +69,12 @@
     stackType: OH14_CoilIron
     count: 1
 
-# Медная
+# Copper
 
 - type: entity
   parent: OH14_BasicStackCoil
   id: OH14_CoilCopper
-  name: медная проволка
+  name: copper wire
   suffix: 16
   components:
   - type: Material
@@ -118,12 +118,12 @@
     stackType: OH14_CoilCopper
     count: 1
 
-# Золотая
+# Gold
 
 - type: entity
   parent: OH14_BasicStackCoil
   id: OH14_CoilGold
-  name: золотая проволка
+  name: gold wire
   suffix: 16
   components:
   - type: Material

@@ -48,7 +48,7 @@
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
 
-# С компонентами
+# With components
 
 - type: construction
   hide: false
@@ -100,7 +100,7 @@
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
 
-# Тройное
+# Trinary
 
 - type: construction
   hide: false
@@ -142,7 +142,7 @@
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
 
-# Венты
+# Vents
 
 - type: construction
   hide: false
@@ -194,7 +194,7 @@
   placementMode: AlignAtmosPipeLayers
   canBuildInImpassable: true
 
-# Электроника
+# Electronics
 
 - type: construction
   hide: false
@@ -209,7 +209,7 @@
   conditions:
     - !type:WallmountCondition
 
-# Хранилища
+# Storages
 
 - type: construction
   hide: false

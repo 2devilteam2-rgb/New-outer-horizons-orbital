@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_BasicDefibrillator
   parent: OH14_BaseItem
-  name: дефиблилятор
-  description: РАЗРЯД! БЗЗ-З-з-з!-
+  name: defibrillator
+  description: Defibrillator description.
   abstract: true
   components:
     - type: InworldSprite
@@ -73,7 +73,7 @@
 - type: entity
   id: OH14_DefibrillatorEmpty
   parent: OH14_Defibrillator
-  suffix: Пустой
+  suffix: Empty
   components:
   - type: ItemSlots
     slots:

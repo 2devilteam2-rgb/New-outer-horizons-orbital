@@ -70,7 +70,7 @@
   result: OH14_Knife
   resultCount: 1
 
-# Гидро
+# Hydro
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -120,7 +120,7 @@
   result: OH14_ToolSpade
   resultCount: 1
 
-# Продвинутое
+# Advanced
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -200,7 +200,7 @@
   result: OH14_ToolMassScannerEmpty
   resultCount: 1
 
-# Джетпак
+# Jetpack
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -220,7 +220,7 @@
   result: OH14_JetpackWhite
   resultCount: 1
 
-# Магбутсы
+# Magboots
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -240,7 +240,7 @@
   result: OH14_ClothingShoesBootsMagBase
   resultCount: 1
 
-# Ева
+# EVA
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -290,7 +290,7 @@
   result: OH14_OxygenTankWhite
   resultCount: 1
 
-# Уборка
+# Cleaning
 
 - type: CERecipe
   tag: CERecipeWorkbench

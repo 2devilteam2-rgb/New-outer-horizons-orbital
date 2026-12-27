@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BasicStructureConsole
   id: OH14_BaseConsole
-  description: Старая консоль со старыми рабочими программмами и крафтмайном.
-  name: консоль
+  description: Console description.
+  name: console
   placement:
     mode: SnapgridCenter
   components:
@@ -108,8 +108,8 @@
 - type: entity
   parent: OH14_BaseConsole
   id: OH14_ConsolePower
-  name: консоль мониторинга энергоснабжения
-  description: Не скажет зачем, но покажет кто и где сосет вашу энергию.
+  name: power monitoring console
+  description: Power monitoring console description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/consoles.rsi
@@ -147,8 +147,8 @@
 - type: entity
   parent: OH14_BaseConsole
   id: OH14_ConsoleAtmos
-  name: консоль мониторинга атмосферы
-  description: Мониторинг вайбика в комплект не входит.
+  name: atmospherics monitoring console
+  description: Atmospherics monitoring console description.
   components:
   - type: PointLight
     color: "#45b1af"
@@ -183,8 +183,8 @@
 - type: entity
   parent: OH14_BaseConsole
   id: OH14_ConsoleRadar
-  name: консоль мониторинга масс
-  description: Покажет вам самые крупные и жирные объекты в радиусе ~250м.
+  name: mass monitoring console
+  description: Mass monitoring console description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/consoles.rsi
@@ -211,13 +211,13 @@
   - type: PointLight
     color: "#45b1af"
 
-# Шаттл
+# Shuttle
 
 - type: entity
   parent: OH14_BaseConsole
   id: OH14_BaseConsoleShuttle
-  name: консоль шаттла
-  description: Заместо рулей, теперь вы используете клавиши WASD и QE, иногда насилуя кнопку шифта или пробела.
+  name: shuttle console
+  description: Shuttle console description.
   components:
   - type: PointLight
     color: "#45b1af"
@@ -240,7 +240,7 @@
         enum.WiresUiKey.Key:
           type: WiresBoundUserInterface
   - type: RadarConsole
-  # [апстрим] worldgen удалён
+  # [upstream] worldgen removed
   # - type: WorldLoader
   #   radius: 256
   # - type: PointLight
@@ -282,13 +282,13 @@
   - type: Computer
     board: OH14_CircuitboardShuttle
 
-# Связь
+# Communications
 
 - type: entity
   parent: OH14_BaseConsole
   id: OH14_BasicConsoleComms
-  name: консоль связи
-  description: Позволит вам общаться со своими кентами в самых разных уголках космоса.
+  name: communications console
+  description: Communications console description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/consoles.rsi
@@ -314,7 +314,7 @@
         type: IntercomBoundUserInterface
       enum.WiresUiKey.Key:
         type: WiresBoundUserInterface
-  # Интеркомное
+  # Intercom
   - type: TelecomExempt
   - type: EncryptionKeyHolder
     keySlots: 3
@@ -333,7 +333,7 @@
   - type: VoiceOverride # This is for the wire that makes an electricity zapping noise.
     speechVerbOverride: Electricity
     enabled: false
-  # Контейнера
+  # Containers
   - type: ContainerContainer
     containers:
       board: !type:Container
@@ -344,7 +344,7 @@
 - type: entity
   parent: OH14_BasicConsoleComms
   id: OH14_ConsoleCommsFilled
-  suffix: Заполнен
+  suffix: Filled
   components:
   - type: ContainerFill
     containers:

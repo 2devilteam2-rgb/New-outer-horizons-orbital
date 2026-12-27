@@ -1,6 +1,6 @@
 - type: species
   id: OH14_Tarrantok
-  name: Тарра
+  name: oh-species-OH14_Tarrantok
   roundStart: true
   prototype: OH14_MobTarrantok
   defaultSkinTone: "#faf7f7"

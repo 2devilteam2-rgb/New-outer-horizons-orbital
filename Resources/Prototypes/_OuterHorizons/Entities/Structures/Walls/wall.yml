@@ -2,8 +2,8 @@
   parent: [ BaseDeltaPressurePlasmaQuarter, BaseWall ]
   id: OH14_BaseWall
   categories: [ ForkFiltered ]
-  name: обыкновенная стена
-  description: Держит экипаж внутри и грейтайдов снаружи.
+  name: basic wall
+  description: Basic wall description.
   components:
   - type: Repairable
   - type: SpaceGarbage
@@ -60,15 +60,15 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
 
 - type: entity
   parent: [ BaseDeltaPressureReinforcedGlass, WallDiagonalBase ]
   id: OH14_WallDiagonal
   categories: [ ForkFiltered ]
-  name: диагональная стена
-  description: Держит экипаж внутри и грейтайдов снаружи. Теперь с аеродинамическими приколами!
+  name: diagonal wall
+  description: Diagonal wall description.
   components:
   - type: SpaceGarbage
   - type: Sprite
@@ -105,7 +105,7 @@
   parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
   id: OH14_WallReinforced
   categories: [ ForkFiltered ]
-  name: укрепленная стена
+  name: reinforced wall
   components:
   - type: DamageVisuals
     thresholds: [5, 10, 20]
@@ -122,7 +122,7 @@
     graph: OH14_Girder
     node: OH14_ReinforcedWall
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StructuralMetallicStrong
   - type: Injurable
@@ -155,7 +155,7 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: Appearance
   - type: GenericVisualizer
@@ -189,7 +189,7 @@
 - type: entity
   parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
   id: OH14_WallShuttle
-  name: стена шаттла
+  name: shuttle wall
   components:
   - type: Construction
     graph: OH14_Girder
@@ -242,8 +242,8 @@
 - type: entity
   parent: OH14_WallDiagonal
   id: OH14_WallShuttleDiagonal
-  name: диагональная стена шаттла
-  description: Держит экипаж внутри и грейтайдов снаружи. Теперь с аеродинамическими приколами!
+  name: diagonal shuttle wall
+  description: Diagonal shuttle wall description.
   components:
   - type: Sprite
     drawdepth: Walls
@@ -256,8 +256,8 @@
 - type: entity
   parent: OH14_WallDiagonal
   id: OH14_WallShuttleDiagonalAlt
-  name: диагональная стена шаттла
-  description: Держит экипаж внутри и грейтайдов снаружи. Теперь с аеродинамическими приколами!
+  name: diagonal shuttle wall
+  description: Diagonal shuttle wall description.
   components:
   - type: Sprite
     drawdepth: Walls
@@ -270,8 +270,8 @@
 - type: entity
   parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
   id: OH14_WallAluminum
-  name: легкая стена
-  suffix: немапит
+  name: light wall
+  suffix: DO NOT MAP
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Walls/Light_wall/aluminum.rsi
@@ -282,8 +282,8 @@
 - type: entity
   parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
   id: OH14_WallAluminumOrange
-  name: легкая стена
-  suffix: немапит
+  name: light wall
+  suffix: DO NOT MAP
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Walls/Light_wall/aluminum_orange.rsi

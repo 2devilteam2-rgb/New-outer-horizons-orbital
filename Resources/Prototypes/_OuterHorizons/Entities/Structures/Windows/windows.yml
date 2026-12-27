@@ -2,8 +2,8 @@
   parent: [ BaseDeltaPressureGlassQuarter, Window ]
   id: OH14_BaseWindow
   categories: [ ForkFiltered ]
-  name: обыкновенное окно
-  description: Не бить, очень обидчивое, может разбиться.
+  name: basic window
+  description: Basic window description.
   components:
   - type: DamageVisuals
     thresholds: [5, 10, 20]
@@ -24,7 +24,7 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: Destructible
     thresholds:
@@ -47,13 +47,13 @@
           collection: WindowShatter
           volume: -5
 
-# Укреп
+# Reinforced
 
 - type: entity
   parent: [ BaseDeltaPressureReinforcedGlassQuarter, OH14_BaseWindow ]
   id: OH14_WindowReinforced
-  name: укрепленное окно
-  description: И... И это все укрепленное окно?! Но это же просто окно с укрепленной рамкой-...
+  name: reinforced window
+  description: Reinforced window description.
   components:
   - type: Construction
     graph: OH14_Window
@@ -68,7 +68,7 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: Destructible
     thresholds:
@@ -94,7 +94,7 @@
 - type: entity
   parent: OH14_WindowReinforced
   id: OH14_WindowReinforcedDiagonal
-  suffix: Диагональное
+  suffix: Diagonal
   placement:
     mode: SnapgridCenter
     snap:
@@ -113,10 +113,10 @@
     - !type:DiagonalSpriteSmoothing
       mask: [ walls ]
       base: state
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # mode: Diagonal
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: state
   - type: Icon
     sprite: _OuterHorizons/Structures/Windows/basic_diagonal.rsi
@@ -146,13 +146,13 @@
   #   graph: WindowDiagonal
   #   node: reinforcedWindowDiagonal
 
-# Шаттл
+# Shuttle
 
 - type: entity
   parent: OH14_WindowReinforced
   id: OH14_WindowShuttle
-  name: окно шаттла
-  description: И... И это все окно шаттла?! Но это же просто стена с дырками для стеклянных панелей-...
+  name: shuttle window
+  description: Shuttle window description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Windows/shuttle.rsi
@@ -164,7 +164,7 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: Destructible
     thresholds:
@@ -190,7 +190,7 @@
 - type: entity
   parent: OH14_WindowShuttle
   id: OH14_WindowShuttleDiagonal
-  suffix: Диагональное
+  suffix: Diagonal
   placement:
     mode: SnapgridCenter
     snap:
@@ -209,10 +209,10 @@
     - !type:DiagonalSpriteSmoothing
       mask: [ walls ]
       base: state
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # mode: Diagonal
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: state
   - type: Icon
     sprite: _OuterHorizons/Structures/Windows/diagonal_shuttle.rsi

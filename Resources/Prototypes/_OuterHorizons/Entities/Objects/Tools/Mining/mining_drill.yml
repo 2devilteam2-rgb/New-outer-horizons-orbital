@@ -1,10 +1,10 @@
-# Буры
+# Drills
 
 - type: entity
   parent: OH14_BaseItem
   id: OH14_MiningDrill
-  name: обыкновенный ручной бур
-  description: Компактный бур для шахтерских изысканий. Тыкни отверткой для извлечения наконечника.
+  name: basic handheld drill
+  description: Basic handheld drill description.
   components:
   # - type: Construction
   #   graph: OH14_MiningDrill
@@ -56,7 +56,7 @@
 - type: entity
   parent: OH14_MiningDrill
   id: OH14_MiningDrillT2
-  name: улучшенный ручной бур
+  name: improved handheld drill
   components:
   # - type: Construction
   #   graph: OH14_MiningDrill
@@ -85,7 +85,7 @@
 - type: entity
   parent: OH14_MiningDrill
   id: OH14_MiningDrillT3
-  name: продвинутый ручной бур
+  name: advanced handheld drill
   components:
   # - type: Construction
   #   graph: OH14_MiningDrill
@@ -111,14 +111,14 @@
     useEnergy: true
     chargePerUse: 8
 
-# Их наконечники
+# Their bits
 
 - type: entity
   parent: OH14_BaseItem
   id: OH14_MiningDrillTip
-  name: наконечник бура
-  suffix: Железный
-  description: Обычный.
+  name: drill bit
+  suffix: Iron
+  description: Drill bit description.
   components:
   - type: InworldSprite
   - type: Tag
@@ -141,8 +141,8 @@
 - type: entity
   parent: OH14_MiningDrillTip
   id: OH14_MiningDrillTipT2
-  suffix: Кобальтовый
-  description: Улучшенный.
+  suffix: Cobalt
+  description: Drill bit description.
   components:
   - type: Tag
     tags:
@@ -161,8 +161,8 @@
 - type: entity
   parent: OH14_MiningDrillTip
   id: OH14_MiningDrillTipT3
-  suffix: Платиновый
-  description: Пиздатый.
+  suffix: Platinum
+  description: Drill bit description.
   components:
   - type: Tag
     tags:
@@ -178,13 +178,13 @@
     - state: h-tip_inworld
       map: ["base"]
 
-# Каркас
+# Frame
 
 - type: entity
   parent: OH14_BaseItem
   id: OH14_MiningDrillConstruction
-  name: каркас ручного бура
-  description: Пока что он еще не БЖЖ-БЖЖ.
+  name: handheld drill frame
+  description: Handheld drill frame description.
   components:
   # - type: Construction
   #   graph: OH14_MiningDrill

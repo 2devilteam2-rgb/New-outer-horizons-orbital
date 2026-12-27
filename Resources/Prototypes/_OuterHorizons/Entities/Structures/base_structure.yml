@@ -29,7 +29,7 @@
         - LowImpassable
 
 - type: entity
-  id: OH14_BaseStructureDynamic # Это обозначает, что он не закреплен при спавне
+  id: OH14_BaseStructureDynamic # This means it is not anchored on spawn
   parent: [ BaseStructureDynamic, OH14_BaseStructure ]
   abstract: true
   components:

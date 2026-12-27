@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Crate
   parent: OH14_CabinetBasic
-  name: ящик
-  description: Маленькое хранилище для ваших инструментов. Не хотели бы сыграть в ящик?.
+  name: crate
+  description: Crate description.
   components:
   - type: Climbable
   - type: Construction
@@ -28,7 +28,7 @@
         - MachineLayer
   - type: Storage
     maxItemSize: Huge
-    storageOpenSound: /Audio/_OuterHorizons/Storage/cabinet_open.ogg # TODO, оба под замену
+    storageOpenSound: /Audio/_OuterHorizons/Storage/cabinet_open.ogg # TODO, both to be replaced
     storageCloseSound: /Audio/_OuterHorizons/Storage/cabinet_close.ogg
     grid:
     - 0,0,5,3

@@ -3,8 +3,8 @@
   id: OH14_WallCabinetBasic
   categories: [ ForkFiltered ]
   # abstract: true
-  name: настенный шкаф
-  description: ТЕПЕРЬ ОН В СТЕНАХ.
+  name: wall cabinet
+  description: Wall cabinet description.
   components:
   - type: GenericVisualizer
     visuals:
@@ -26,7 +26,7 @@
   - type: Storage
     storageOpenSound: /Audio/_OuterHorizons/Storage/cabinet_open.ogg
     storageCloseSound: /Audio/_OuterHorizons/Storage/cabinet_close.ogg
-    storageInsertSound: /Audio/_OuterHorizons/Items/drop.ogg # TODO, звуки предметов под замену
+    storageInsertSound: /Audio/_OuterHorizons/Items/drop.ogg # TODO, item sounds to be replaced
     storageRemoveSound: /Audio/_OuterHorizons/Items/pickup.ogg
     grid:
     - 0,0,4,2

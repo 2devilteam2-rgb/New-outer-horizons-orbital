@@ -1,8 +1,8 @@
 - type: entity
   parent: [ OH14_BaseStructure, BaseMachinePowered ]
   id: OH14_GasCondenser
-  name: конденсатор
-  description: Конденсирует газ в жидкость, но не наоборот.
+  name: capacitor
+  description: Capacitor description.
   placement:
     mode: SnapgridCenter
   components:

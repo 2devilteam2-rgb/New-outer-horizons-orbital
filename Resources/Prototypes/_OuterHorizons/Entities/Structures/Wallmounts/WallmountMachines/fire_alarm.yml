@@ -2,8 +2,8 @@
   parent: BaseWallmountMachine
   id: OH14_WallmountFireAlarm
   categories: [ ForkFiltered ]
-  name: сигнализация
-  description: Жмакать только в экстренном случае, за ложную тревогу Сережа даст вам леща или сломает колени.
+  name: alarm
+  description: Alarm description.
   components:
   - type: LightningTarget
     priority: 0
@@ -75,7 +75,7 @@
   #   graph: FireAlarm
   #   node: fire_alarm
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -113,8 +113,8 @@
   parent: BaseWallmountMetallic
   id: OH14_WallmountFireAlarmAssembly
   categories: [ ForkFiltered ]
-  name: каркас сигнализации
-  description: Ну.. Каркас
+  name: alarm frame
+  description: Alarm frame description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Wallmounts/air_monitors.rsi

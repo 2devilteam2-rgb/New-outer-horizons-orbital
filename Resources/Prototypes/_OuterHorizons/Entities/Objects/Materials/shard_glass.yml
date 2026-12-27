@@ -2,9 +2,9 @@
   abstract: true
   parent: [ OH14_ItemSFXSmall, OH14_BaseItem ]
   id: OH14_BasicShard
-  description: Очень веселая штука, если наступить без обуви.
+  description: Item description.
   components:
-  - type: Tool # [апстрим] вместо Sharp
+  - type: Tool # [upstream] instead of Sharp
     qualities:
     - Slicing
   - type: Execution
@@ -62,7 +62,7 @@
     - Trash
   - type: SpaceGarbage
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Glass
   - type: Injurable
@@ -96,7 +96,7 @@
 - type: entity
   parent: OH14_BasicShard
   id: OH14_ShardGlass
-  name: осколки стекла
+  name: glass shards
   components:
   - type: DamageOnTrigger
     damage:

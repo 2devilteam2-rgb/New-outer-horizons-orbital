@@ -106,7 +106,7 @@
             - tool: Prying
               doAfter: 2
 
-# Цистерна
+# Tank
 
 - type: constructionGraph
   id: OH14_GasStorage
@@ -148,7 +148,7 @@
             - !type:GivePrototype
               prototype: OH14_SheetIron1
               amount: 5
-            # [апстрим] действия DumpCanister не существует
+            # [upstream] the DumpCanister action does not exist
             # - !type:DumpCanister
           conditions:
             - !type:EntityAnchored
@@ -161,7 +161,7 @@
             - tool: Prying
               doAfter: 2
 
-# Канистра
+# Canister
 
 - type: constructionGraph
   id: OH14_GasCanister
@@ -209,7 +209,7 @@
             - !type:GivePrototype
               prototype: OH14_Component1
               amount: 1
-            # [апстрим] действия DumpCanister не существует
+            # [upstream] the DumpCanister action does not exist
             # - !type:DumpCanister
           conditions:
             - !type:EntityAnchored

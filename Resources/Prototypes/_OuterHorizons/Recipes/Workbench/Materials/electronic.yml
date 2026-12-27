@@ -1,4 +1,4 @@
-# Лампа
+# Lamp
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -15,7 +15,7 @@
   result: OH14_VacuumTube4
   resultCount: 1
 
-# Конденсатор
+# Capacitor
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -32,7 +32,7 @@
   result: OH14_Capacitor4
   resultCount: 1
 
-# Аккумулятор
+# Battery
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -52,7 +52,7 @@
   result: OH14_Battery1
   resultCount: 1
 
-# Экран
+# Screen
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -75,7 +75,7 @@
   result: OH14_CrtScreen
   resultCount: 1
 
-# печатная плата
+# circuit board
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -101,7 +101,7 @@
   result: OH14_Circuit1
   resultCount: 2
 
-# Аналоговая плата
+# Analog board
 
 - type: CERecipe
   tag: CERecipeWorkbench

@@ -96,7 +96,7 @@
             - tool: Prying
               doAfter: 5
 
-# Гиро
+# Gyro
 
 - type: constructionGraph
   id: OH14_Gyroscope

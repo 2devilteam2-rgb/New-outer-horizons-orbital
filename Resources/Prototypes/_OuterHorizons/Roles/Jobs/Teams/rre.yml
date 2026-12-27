@@ -4,12 +4,12 @@
 - type: playTimeTracker
   id: OH14_RreCommanderRole
 
-# Базовая ролька
+# Base role
 
 - type: job
   id: OH14_RreRole
-  name: Поселенец
-  description: Поселенец, в бывшем сотрудник компании Ringnova RE.
+  name: oh-job-OH14_RreRole
+  description: oh-job-OH14_RreRole-desc
   playTimeTracker: OH14_RreRole
   icon: "JobIconPassenger"
   supervisors: job-supervisors-everyone
@@ -35,12 +35,12 @@
     - OH14_FlashlightFilled
     - OH14_OxygenTankRedFilled
 
-# Коммандир
+# Commander
 
 - type: job
   id: OH14_RreCommanderRole
-  name: Старпом
-  description: Глава поселения, по какойто причине выбранный экипажем.
+  name: oh-job-OH14_RreCommanderRole
+  description: oh-job-OH14_RreCommanderRole-desc
   playTimeTracker: OH14_RreCommanderRole
   # requirements:
   #   - !type:DepartmentTimeRequirement

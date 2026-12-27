@@ -1,4 +1,4 @@
-# Уши
+# Ears
 
 - type: marking
   id: TarraBaseEars
@@ -45,7 +45,7 @@
   - sprite: _OuterHorizons/Mobs/Customization/ears.rsi
     state: spicy
 
-# Лицо
+# Face
 
 - type: marking
   id: TarraSnoutBrows
@@ -63,7 +63,7 @@
   - sprite: _OuterHorizons/Mobs/Customization/face.rsi
     state: eyebrows_dark
 
-# Хвост
+# Tail
 
 - type: marking
   id: TarraBaseTail

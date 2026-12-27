@@ -1,9 +1,9 @@
-# Огнетушитель
+# Fire extinguisher
 
 - type: entity
   parent: BaseWallmountCabinet
   id: OH14_CabinetExtinguisher
-  name: шкаф для огнетушителя
+  name: fire extinguisher cabinet
   description: A small wall mounted cabinet designed to hold a fire extinguisher.
   categories: [ ForkFiltered ]
   components:
@@ -55,7 +55,7 @@
 - type: entity
   parent: OH14_CabinetExtinguisher
   id: OH14_CabinetExtinguisherOpen
-  suffix: Открыт
+  suffix: Open
   components:
   - type: Openable
     opened: true
@@ -63,19 +63,19 @@
 - type: entity
   parent: OH14_CabinetExtinguisher
   id: OH14_CabinetExtinguisherFilled
-  suffix: Заполнен
+  suffix: Filled
   components:
   - type: ContainerFill
     containers:
       ItemCabinet:
       - OH14_FireExtinguisher
 
-# Дефиб
+# Defib
 
 - type: entity
   parent: BaseWallmountCabinet
   id: OH14_CabinetDefibrillator
-  name: шкаф для дефиблилятора
+  name: defibrillator cabinet
   description: A small wall mounted cabinet designed to hold a fire extinguisher.
   categories: [ ForkFiltered ]
   components:
@@ -127,7 +127,7 @@
 - type: entity
   parent: OH14_CabinetDefibrillator
   id: OH14_CabinetDefibrillatorOpen
-  suffix: Открыт
+  suffix: Open
   components:
   - type: Openable
     opened: true
@@ -135,7 +135,7 @@
 - type: entity
   parent: OH14_CabinetDefibrillator
   id: OH14_CabinetDefibrillatorFilled
-  suffix: Заполнен
+  suffix: Filled
   components:
   - type: ContainerFill
     containers:

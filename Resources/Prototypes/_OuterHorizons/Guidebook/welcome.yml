@@ -14,23 +14,23 @@
   hidden: false
   locFilter: "ru-RU"
   id: OH14_GuideShuttles
-  name: Шаттлостроение
+  name: oh-guideEntry-OH14_GuideShuttles
   text: "/ServerInfo/_OuterHorizons/Guides/Shuttles.xml"
 
 - type: guideEntry
   hidden: false
   locFilter: "ru-RU"
   id: OH14_GuideResources
-  name: Ресурсы
+  name: oh-guideEntry-OH14_GuideResources
   text: "/ServerInfo/_OuterHorizons/Guides/Resources.xml"
 
-# Лорное
+# Lore
 
 - type: guideEntry
   hidden: false
   locFilter: "ru-RU"
   id: OH14_GuideLore
-  name: Лор
+  name: oh-guideEntry-OH14_GuideLore
   text: "/ServerInfo/_OuterHorizons/Guides/Lore.xml"
   children:
   - OH14_GuideCharacter
@@ -40,12 +40,12 @@
   hidden: false
   locFilter: "ru-RU"
   id: OH14_GuideCharacter
-  name: Кто ты такой
+  name: oh-guideEntry-OH14_GuideCharacter
   text: "/ServerInfo/_OuterHorizons/Guides/Character.xml"
 
 - type: guideEntry
   hidden: false
   locFilter: "ru-RU"
   id: OH14_GuideCorps
-  name: Происхождения
+  name: oh-guideEntry-OH14_GuideCorps
   text: "/ServerInfo/_OuterHorizons/Guides/Corps.xml"

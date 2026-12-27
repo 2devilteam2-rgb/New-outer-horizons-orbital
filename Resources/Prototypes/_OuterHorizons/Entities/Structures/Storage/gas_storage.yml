@@ -2,8 +2,8 @@
   parent: OH14_BaseStructure
   id: OH14_BaseGasStorage
   abstract: true
-  name: цистерна
-  description: Большое хранилище для хранения газов. Переносу не подлежит.
+  name: tank
+  description: Tank description.
   components:
     - type: GenericVisualizer
       visuals:
@@ -49,7 +49,7 @@
     - type: Transform
       # noRot: true
     - type: Damageable
-      # [апстрим] damageContainer переехал в Injurable
+      # [upstream] damageContainer moved to Injurable
       # damageContainer: Inorganic
       damageModifierSet: Metallic
     - type: Injurable
@@ -111,7 +111,7 @@
 - type: entity
   parent: OH14_BaseGasStorage
   id: OH14_GasStorageGrey
-  suffix: Пусто, Пустой
+  suffix: Empty, Empty
   components:
    - type: Sprite
      layers:
@@ -124,7 +124,7 @@
 - type: entity
   parent: OH14_BaseGasStorage
   id: OH14_GasStorageYellow
-  suffix: Пусто, Смеси
+  suffix: Empty, Mixtures
   components:
    - type: Sprite
      layers:
@@ -137,7 +137,7 @@
 - type: entity
   parent: OH14_BaseGasStorage
   id: OH14_GasStorageBlue
-  suffix: Пусто, Кислород
+  suffix: Empty, Oxygen
   components:
    - type: Sprite
      layers:
@@ -150,7 +150,7 @@
 - type: entity
   parent: OH14_BaseGasStorage
   id: OH14_GasStorageBlueIthink
-  suffix: Пусто, Водород
+  suffix: Empty, Hydrogen
   components:
    - type: Sprite
      layers:
@@ -163,7 +163,7 @@
 - type: entity
   parent: OH14_BaseGasStorage
   id: OH14_GasStorageRed
-  suffix: Пусто, Азот
+  suffix: Empty, Nitrogen
   components:
    - type: Sprite
      layers:
@@ -176,7 +176,7 @@
 - type: entity
   parent: OH14_BaseGasStorage
   id: OH14_GasStorageOrange
-  suffix: Пусто, Плазма
+  suffix: Empty, Plasma
   components:
    - type: Sprite
      layers:
@@ -186,12 +186,12 @@
       - state: orange
         # map: [ "enum.SubfloorLayers.FirstLayer" ]
 
-# ----------------- Заполенное
+# ----------------- Filled
 
 - type: entity
   parent: OH14_GasStorageBlue
   id: OH14_GasStorageBlueFilled
-  suffix: Заполнен, Кислород
+  suffix: Filled, Oxygen
   components:
    - type: GasCanister
      air:
@@ -211,7 +211,7 @@
 - type: entity
   parent: OH14_GasStorageBlueIthink
   id: OH14_GasStorageBlueIthinkFilled
-  suffix: Заполнен, Водород
+  suffix: Filled, Hydrogen
   components:
    - type: GasCanister
      air:
@@ -232,7 +232,7 @@
 - type: entity
   parent: OH14_GasStorageRed
   id: OH14_GasStorageRedFilled
-  suffix: Заполнен, Азот
+  suffix: Filled, Nitrogen
   components:
    - type: GasCanister
      air:
@@ -252,7 +252,7 @@
 - type: entity
   parent: OH14_GasStorageOrange
   id: OH14_GasStorageOrangeFilled
-  suffix: Заполнен, Плазма
+  suffix: Filled, Plasma
   components:
    - type: GasCanister
      air:
@@ -272,8 +272,8 @@
 - type: entity
   id: OH14_GasStorageFrame
   parent: OH14_BaseStructureDynamic
-  name: каркас цистерны
-  description: Каркас вашего газового хранилища, ветхий и не надежный.
+  name: tank frame
+  description: Tank frame description.
   components:
   - type: Transform
     anchored: false
@@ -281,7 +281,7 @@
     sprite: _OuterHorizons/Structures/Storage/gas_storage.rsi
     state: frame
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable

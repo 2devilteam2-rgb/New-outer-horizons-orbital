@@ -1,8 +1,8 @@
 - type: entity
   parent: [ OH14_ItemSFXGlass, OH14_BaseItem ]
   id: OH14_BasicLightBulb
-  name: лампа
-  description: Светящаяся лапочка.
+  name: lamp
+  description: Lamp description.
   abstract: true
   components:
   - type: InworldSprite
@@ -78,8 +78,8 @@
 - type: entity
   parent: OH14_BasicLightBulb
   id: OH14_BasicLightTube
-  name: лампа-трубка
-  description: Светящаяся лапочка-трубка.
+  name: light tube
+  description: Light tube description.
   abstract: true
   components:
   - type: InworldSprite
@@ -123,7 +123,7 @@
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
 
-# Мелкое
+# Small
 
 - type: entity
   parent: OH14_BasicLightBulb
@@ -142,7 +142,7 @@
     - OH14_Tools
 
 - type: entity
-  name: красная лампа
+  name: red lamp
   parent: OH14_BasicLightBulb
   id: OH14_LightBulbRed
   components:
@@ -159,7 +159,7 @@
     - Trash
     - OH14_Tools
 
-# Обычное
+# Regular
 
 - type: entity
   parent: OH14_BasicLightTube
@@ -175,7 +175,7 @@
 - type: entity
   parent: OH14_BasicLightTube
   id: OH14_LightTubeWarm
-  name: теплая лампа-трубка
+  name: warm light tube
   components:
   - type: LightBulb
     color: "#E48B57" # dabeab > e4a877
@@ -187,7 +187,7 @@
 - type: entity
   parent: OH14_BasicLightTube
   id: OH14_LightTubeGreen
-  name: зеленая лампа-трубка
+  name: green light tube
   components:
   - type: LightBulb
     color: "#69b68f" # dabeab > e4a877

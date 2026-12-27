@@ -1,7 +1,7 @@
 - type: entity
   id: OH14_AirlockGlass
   parent: OH14_Airlock
-  name: стеклянный шлюз
+  name: glass airlock
   components:
   - type: MeleeSound
     soundGroups:
@@ -40,7 +40,7 @@
 - type: entity
   id: OH14_AirlockExternalGlass
   parent: OH14_AirlockGlass
-  name: внешний шлюз
+  name: external airlock
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Doors/Airlocks/Glass/external.rsi

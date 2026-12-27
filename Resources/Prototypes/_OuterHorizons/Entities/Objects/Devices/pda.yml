@@ -2,8 +2,8 @@
   abstract: true
   parent: [ OH14_BaseItem, StorePresetUplink ] #PDA's have uplinks so they have to inherit the data.
   id: OH14_BasicPDA
-  name: КПК
-  description: Думаю итак ясно что обычные мобилки не подходят для работы в космосе, по крайней мере, по той причине что туда можно установить крафтмайн.
+  name: PDA
+  description: PDA description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -96,7 +96,7 @@
     range: 500
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
-    # [апстрим] preinstalled заменён на EntityTableContainerFill
+    # [upstream] preinstalled replaced with EntityTableContainerFill
     # preinstalled:
     #   - CrewManifestCartridge
     #   - NotekeeperCartridge
@@ -157,7 +157,7 @@
   - type: PdaBorderColor
     borderColor: "#6E6A69"
 
-# Должности
+# Jobs
 
 - type: entity
   parent: OH14_PDA

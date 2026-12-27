@@ -1,6 +1,6 @@
 - type: entity
-  name: аптечка
-  description: Аптечка для оказания первой помощи! Чтобы оказать помощь вашему товарищу - ударьте его этим по голове.
+  name: medkit
+  description: Medkit description.
   parent: OH14_BaseStorageOpenClose
   id: OH14_MedkitBasic
   components:

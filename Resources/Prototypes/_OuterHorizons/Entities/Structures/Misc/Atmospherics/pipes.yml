@@ -3,8 +3,8 @@
   parent: BaseItem
   id: OH14_BasicGasPipeLayer
   categories: [ ForkFiltered ]
-  name: газовая труба
-  description: Опасайтесь газонюхов, любят грызть и нюхать.
+  name: gas pipe
+  description: Gas pipe description.
   placement:
     mode: SnapgridCenter
   components:
@@ -24,7 +24,7 @@
   - type: Transform
     anchored: true
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -112,7 +112,7 @@
     - state: pipeHalf
       map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
-    # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+    # [upstream] AtmosPipeLayers.alternativePrototypes field removed
     # alternativePrototypes:
     #   Primary: OH14_GasPipeHalf
     #   Secondary: OH14_GasPipeHalfAlt1
@@ -149,7 +149,7 @@
     - state: pipeStraight
       map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
-    # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+    # [upstream] AtmosPipeLayers.alternativePrototypes field removed
     # alternativePrototypes:
     #   Primary: OH14_GasPipeStraight
     #   Secondary: OH14_GasPipeStraightAlt1
@@ -194,7 +194,7 @@
       - state: pipeBend
         map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
-    # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+    # [upstream] AtmosPipeLayers.alternativePrototypes field removed
     # alternativePrototypes:
     #   Primary: OH14_GasPipeBend
     #   Secondary: OH14_GasPipeBendAlt1
@@ -246,7 +246,7 @@
       - state: pipeTJunction
         map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
-    # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+    # [upstream] AtmosPipeLayers.alternativePrototypes field removed
     # alternativePrototypes:
     #   Primary: OH14_GasPipeTJunction
     #   Secondary: OH14_GasPipeTJunctionAlt1
@@ -293,7 +293,7 @@
       - state: pipeFourway
         map: [ "enum.PipeVisualLayers.Pipe" ]
   - type: AtmosPipeLayers
-    # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+    # [upstream] AtmosPipeLayers.alternativePrototypes field removed
     # alternativePrototypes:
     #   Primary: OH14_GasPipeFourway
     #   Secondary: OH14_GasPipeFourwayAlt1
@@ -322,8 +322,8 @@
 - type: entity
   id: OH14_GasPipeBroken
   parent: OH14_GasPipeBasic
-  name: сломаная труба
-  description: Газонюхи донюхались.
+  name: broken pipe
+  description: Broken pipe description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Misc/Atmospherics/pipe.rsi
@@ -355,8 +355,8 @@
 - type: entity
   parent: OH14_BasicGasPipeLayer
   id: OH14_GasPipeManifold
-  name: коннектор газовых труб
-  description: Позволяет соеденить трубы разрозненных конфигураций в одну и наоборот.
+  name: gas pipe connector
+  description: Gas pipe connector description.
   placement:
     mode: SnapgridCenter
   components:

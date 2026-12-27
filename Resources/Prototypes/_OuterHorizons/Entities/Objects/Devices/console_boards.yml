@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_BasicCircuitboard
-  name: плата
-  description: Простецкая зеленая плата для консолей или оборудования.
+  name: board
+  description: Board description.
   abstract: true
   components:
     - type: Appearance
@@ -34,7 +34,7 @@
 - type: entity
   parent: OH14_BasicCircuitboard
   id: OH14_CircuitboardShuttle
-  name: плата управления шаттлом
+  name: shuttle control board
   components:
     - type: ComputerBoard
       prototype: OH14_BaseConsoleShuttle
@@ -42,7 +42,7 @@
 - type: entity
   parent: OH14_BasicCircuitboard
   id: OH14_CircuitboardRadar
-  name: плата мониторинга масс
+  name: mass monitoring board
   components:
     - type: ComputerBoard
       prototype: OH14_ConsoleRadar
@@ -50,7 +50,7 @@
 - type: entity
   parent: OH14_BasicCircuitboard
   id: OH14_CircuitboardAtmos
-  name: плата мониторинга атмосферы
+  name: atmospherics monitoring board
   components:
     - type: ComputerBoard
       prototype: OH14_ConsoleAtmos
@@ -58,7 +58,7 @@
 - type: entity
   parent: OH14_BasicCircuitboard
   id: OH14_CircuitboardPower
-  name: плата мониторинга энергосети
+  name: power monitoring board
   components:
     - type: ComputerBoard
       prototype: OH14_ConsolePower
@@ -66,7 +66,7 @@
 - type: entity
   parent: OH14_BasicCircuitboard
   id: OH14_CircuitboardComms
-  name: плата связи
+  name: communications board
   components:
     - type: ComputerBoard
       prototype: OH14_ConsoleCommsFilled

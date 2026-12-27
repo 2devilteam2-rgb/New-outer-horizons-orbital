@@ -69,8 +69,8 @@
 - type: entity
   parent: OH14_BaseWorkbench
   id: OH14_Workbench
-  name: верстак
-  description: Значительно упрощает и позволяет создание ручных приколов.
+  name: workbench
+  description: Workbench description.
   components:
   - type: Sprite
     state: icon

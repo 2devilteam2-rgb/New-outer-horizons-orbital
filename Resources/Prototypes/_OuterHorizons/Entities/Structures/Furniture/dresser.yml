@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Dresser
   parent: OH14_CabinetBasic
-  name: комод
-  description: Маленький серый комод для нижнего белья и ядерных стержней.
+  name: dresser
+  description: Dresser description.
   components:
   - type: Transform
   - type: Sprite
@@ -14,7 +14,7 @@
       map: [ top ]
       visible: false
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable

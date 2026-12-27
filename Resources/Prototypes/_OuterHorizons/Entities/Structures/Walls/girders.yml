@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Girder
   parent: OH14_BaseStructure
-  name: каркас стены
-  description: Большая заготовка для самого интересного что есть в этой игре - ебучие текстурки стенок.
+  name: wall frame
+  description: Wall frame description.
   components:
   - type: SpaceGarbage
   - type: Transform
@@ -35,10 +35,10 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StructuralMetallic
   - type: Injurable
@@ -69,7 +69,7 @@
 - type: entity
   id: OH14_WindowGirder
   parent: OH14_Girder
-  name: каркас окна
+  name: window frame
   components:
   - type: Construction
     graph: OH14_Window
@@ -85,6 +85,6 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: Climbable

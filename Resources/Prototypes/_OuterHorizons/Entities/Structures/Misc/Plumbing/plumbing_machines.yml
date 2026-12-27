@@ -40,7 +40,7 @@
 #     fx: EffectRCDDeconstruct2
 #     rpld: true
 #   - type: Damageable
-#     # [апстрим] damageContainer переехал в Injurable
+#     # [upstream] damageContainer moved to Injurable
 #     # damageContainer: StructuralInorganic
 #     damageModifierSet: Metallic
 #   - type: Injurable
@@ -52,8 +52,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingTank
-#   name: трубопроводный резервуар
-#   description: Большой как твоя мать, хранит до 2х тысяч унций жидкостей.
+#   name: plumbing tank
+#   description: Big as your mom, holds up to 2 thousand units of liquid.
 #   components:
 #   - type: Construction
 #     graph: OH14_PlumbingTank
@@ -112,7 +112,7 @@
 # - type: entity
 #   parent: OH14_PlumbingTank
 #   id: OH14_PlumbingTankFuel
-#   suffix: Топливо
+#   suffix: Fuel
 #   components:
 #   - type: Sprite
 #     sprite: _OuterHorizons/Structures/Misc/Plumbing/plumbers.rsi
@@ -122,13 +122,13 @@
 #     solutions:
 #       tank:
 #         reagents:
-#         - ReagentId: Hydrogen # TODO, доработать заглушку в виде водорода
+#         - ReagentId: Hydrogen # TODO, finish the hydrogen placeholder
 #           Quantity: 1500
 
 # - type: entity
 #   parent: OH14_PlumbingTank
 #   id: OH14_PlumbingTankWater
-#   suffix: Вода
+#   suffix: Water
 #   components:
 #   - type: Sprite
 #     sprite: _OuterHorizons/Structures/Misc/Plumbing/plumbers.rsi
@@ -147,8 +147,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingInput
-#   name: водопроводный входной буфер
-#   description: Позволит тебе залить в местную сеть трубопровода яд.
+#   name: plumbing input buffer
+#   description: Lets you pour poison into the local plumbing network.
 #   components:
 #   - type: Construction
 #     graph: OH14_PlumbingInput
@@ -208,8 +208,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingSink
-#   name: раковина
-#   description: Если ты можешь позволить помыть себе руки - ты богат. Если ты можешь позволить себе душ - ты невъебически богат.
+#   name: sink
+#   description: If you can afford to wash your hands, you are rich. If you can afford a shower, you are insanely rich.
 #   components:
 #   - type: Physics
 #     bodyType: Static
@@ -287,8 +287,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingOutput
-#   name: водопроводный выходной буфер
-#   description: Позволит тебе черпнуть небольшой объем жидкостей из водопровода.
+#   name: plumbing output buffer
+#   description: Lets you scoop a small amount of liquid from the plumbing.
 #   components:
 #   - type: Construction
 #     graph: OH14_PlumbingInput
@@ -367,8 +367,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingReactor
-#   name: реакционная камера
-#   description: Буфер внутри которого реагенты безопасно (нет) смешиваются для реакции.
+#   name: reaction chamber
+#   description: A buffer inside which reagents mix safely (not) to react.
 #   components:
 #   - type: Construction
 #     graph: OH14_PlumbingReactor
@@ -471,7 +471,7 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingSmartDispenser
-#   name: химический дозатор
+#   name: chemical dispenser
 #   description: OH14_PlumbingSmartDispenser
 #   components:
 #   - type: Sprite
@@ -551,8 +551,8 @@
 # - type: entity
 #   parent: [ OH14_PlumbingMachineBase, BaseMachinePowered ]
 #   id: OH14_PlumbingPillPress
-#   name: химический пресс
-#   description: Превращает ваши лекарства в колеса.
+#   name: chemical press
+#   description: Turns your medicine into pills.
 #   components:
 #   - type: Construction
 #     graph: OH14_PlumbingPillPress
@@ -664,8 +664,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingFilter
-#   name: водопроводный фильтр
-#   description: Вход через красный порт, выход через желтые.
+#   name: plumbing filter
+#   description: Input through the red port, output through the yellow ones.
 #   components:
 #   - type: Construction
 #     graph: OH14_PlumbingFilter
@@ -797,7 +797,7 @@
 #   id: OH14_PlumbingSynthesizer
 #   name: Plumbing Synthesizer
 #   description: Generates basic reagents using power from an internal battery.
-#   suffix: НЕ МАППИТЬ
+#   suffix: DO NOT MAP
 #   components:
 #   - type: Sprite
 #     sprite: _OuterHorizons/Structures/Misc/Plumbing/plumbers.rsi
@@ -883,8 +883,8 @@
 # - type: entity
 #   parent: OH14_PlumbingMachineBase
 #   id: OH14_PlumbingDrain
-#   name: водопроводный слив
-#   description: Все стекающие жидкости рядом попадают именно сюда.
+#   name: plumbing drain
+#   description: All liquids spilling nearby end up right here.
 #   placement:
 #     mode: SnapgridCenter
 #   components:

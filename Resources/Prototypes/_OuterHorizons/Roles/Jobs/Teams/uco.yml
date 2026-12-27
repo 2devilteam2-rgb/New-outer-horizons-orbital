@@ -4,12 +4,12 @@
 - type: playTimeTracker
   id: OH14_UcoCommanderRole
 
-# Колонист
+# Colonist
 
 - type: job
   id: OH14_UcoRole
-  name: Колонист
-  description: Колонист, в бывшем на контракте с United Colonial Organization.
+  name: oh-job-OH14_UcoRole
+  description: oh-job-OH14_UcoRole-desc
   playTimeTracker: OH14_UcoRole
   icon: "JobIconPassenger"
   supervisors: job-supervisors-everyone
@@ -35,12 +35,12 @@
     - OH14_FlashlightFilled
     - OH14_OxygenTankWhiteFilled
 
-# Коммандир
+# Commander
 
 - type: job
   id: OH14_UcoCommanderRole
-  name: Коммандир
-  description: Глава поселения, по какойто причине выбранный экипажем.
+  name: oh-job-OH14_UcoCommanderRole
+  description: oh-job-OH14_UcoCommanderRole-desc
   playTimeTracker: OH14_UcoCommanderRole
   # requirements:
   #   - !type:DepartmentTimeRequirement

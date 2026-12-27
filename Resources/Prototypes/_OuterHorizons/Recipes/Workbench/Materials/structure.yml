@@ -1,4 +1,4 @@
-# Каркасы
+# Frames
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -12,7 +12,7 @@
   result: OH14_SheetGirder8
   resultCount: 1
 
-# Трубки
+# Tubes
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -26,8 +26,8 @@
   result: OH14_SheetPipes8
   resultCount: 1
 
-### Панели
-# Обычная
+### Panels
+# Regular
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -44,7 +44,7 @@
   result: OH14_Panel8
   resultCount: 1
 
-# Укрепленная
+# Reinforced
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -61,7 +61,7 @@
   result: OH14_PanelHeavy8
   resultCount: 1
 
-# Теплостойкая
+# Heat-resistant
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -78,7 +78,7 @@
   result: OH14_PanelHeat8
   resultCount: 1
 
-# Шаттла
+# Shuttle
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -95,7 +95,7 @@
   result: OH14_PanelShuttle8
   resultCount: 1
 
-# Укрепленная шаттла
+# Reinforced shuttle
 
 # - type: CERecipe
 #   tag: CERecipeWorkbench

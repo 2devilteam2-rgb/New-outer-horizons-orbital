@@ -1,8 +1,8 @@
 - type: entity
-  name: прожектор
+  name: floodlight
   id: OH14_Floodlight
   parent: OH14_FlashlightBasic
-  description: Очень яркий и очень ослепляющий. То что нужно для ваших и без того больных глаз, да?
+  description: Floodlight description.
   components:
   - type: HandheldLight
     wattage: .10
@@ -65,7 +65,7 @@
   - type: Anchorable
 
 - type: entity
-  suffix: Заполнен
+  suffix: Filled
   id: OH14_FloodlightFilled
   parent: OH14_Floodlight
   components:
@@ -75,10 +75,10 @@
         name: power-cell-slot-component-slot-name-default
         startingItem: OH14_PowerCellMedium
 
-# Альт
+# Alt
 
 - type: entity
-  name: направленный прожектор
+  name: directional floodlight
   id: OH14_FloodlightAlt
   parent: OH14_Floodlight
   components:
@@ -110,7 +110,7 @@
     energy: 1.5
 
 - type: entity
-  suffix: Заполнен
+  suffix: Filled
   id: OH14_FloodlightAltFilled
   parent: OH14_FloodlightAlt
   components:

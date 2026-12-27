@@ -1,9 +1,9 @@
 - type: entity
-  name: стул
+  name: chair
   id: OH14_SeatBase
   categories: [ ForkFiltered ]
   abstract: true
-  description: Ты можешь сесть на это своим жирным хвостом.
+  description: Chair description.
   placement:
     mode: PlaceFree
   components:
@@ -30,7 +30,7 @@
     buckleOffset: "0,-0.05"
   - type: Pullable
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -80,7 +80,7 @@
 
 - type: entity
   id: OH14_ChairShuttle
-  name: кресло пилота
+  name: pilot seat
   parent: OH14_SeatBaseUnanchored
   placement:
     mode: SnapgridCenter

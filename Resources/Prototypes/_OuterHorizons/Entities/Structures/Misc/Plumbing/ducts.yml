@@ -13,8 +13,8 @@
 #   abstract: true
 #   parent: OH14_BaseItem
 #   id: OH14_PlumbingDuctBase
-#   name: трубопровод
-#   description: Перемещает ваши жидкости по сети труб.
+#   name: duct
+#   description: Moves your liquids through a pipe network.
 #   placement:
 #     mode: SnapgridCenter
 #   components:
@@ -50,7 +50,7 @@
 #     canCollide: false
 #     bodyType: static
 #   - type: Damageable
-#     # [апстрим] damageContainer переехал в Injurable
+#     # [upstream] damageContainer moved to Injurable
 #     # damageContainer: StructuralInorganic
 #     damageModifierSet: Metallic
 #   - type: Injurable

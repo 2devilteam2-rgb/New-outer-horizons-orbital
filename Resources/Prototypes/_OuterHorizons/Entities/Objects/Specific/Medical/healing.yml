@@ -28,8 +28,8 @@
     - OH14_Medicines
 
 - type: entity
-  name: мазь
-  description: Мазь от ожогов 4й степени. Да чувак, я тоже в ахуе.
+  name: ointment
+  description: Ointment description.
   parent: OH14_BaseHealingItem
   id: OH14_Ointment
   suffix: Full
@@ -88,8 +88,8 @@
     count: 1
 
 - type: entity
-  name: пластырь
-  description: Пластыри от ушибов, переломов и вскрытых черепушек. Да чувак, я тоже в ахуе.
+  name: adhesive patch
+  description: Adhesive patch description.
   parent: OH14_BaseHealingItem
   id: OH14_Brutepack
   suffix: Full
@@ -142,8 +142,8 @@
     count: 1
 
 - type: entity
-  name: пакет крови
-  description: До недавнего времени Тарра использовали синтетически-синтезированную кровь, однако после инцидента с массовым кровяным отторжением, синтетическая кровь была выведена из эксплуатации.
+  name: blood pack
+  description: Blood pack description.
   parent: OH14_BaseHealingItem
   id: OH14_Bloodpack
   suffix: Full
@@ -209,8 +209,8 @@
     count: 1
 
 - type: entity
-  name: бинты
-  description: Кучка грязных тряпок, лечящих внутряк и порезы. Да чувак, я тоже в ахуе.
+  name: gauze
+  description: Gauze description.
   parent: [ OH14_ItemSFXFabric, OH14_BaseHealingItem ]
   id: OH14_Gauze
   suffix: Full

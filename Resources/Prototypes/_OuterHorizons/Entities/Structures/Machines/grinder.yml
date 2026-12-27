@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_ReagentGrinder
   parent: [OH14_BaseStructureDynamic, BaseMachinePowered ]
-  name: измельчитель
-  description: Предоставленная БлендерТек - промышленный измельчитель, незаменимый помошник в быту каждого дома (отсека)!
+  name: grinder
+  description: Grinder description.
   components:
   - type: Construction
     graph: OH14_ReagentGrinder

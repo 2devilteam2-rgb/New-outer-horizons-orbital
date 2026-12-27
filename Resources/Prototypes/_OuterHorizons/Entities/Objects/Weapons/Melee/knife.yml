@@ -6,7 +6,7 @@
   - type: Tag
     tags:
     - Knife
-  # [апстрим] Sharp удалён, качество Slicing уже есть в Tool
+  # [upstream] Sharp removed, the Slicing quality is already in Tool
   # - type: Sharp
   - type: Execution
     doAfterDuration: 4.0
@@ -32,10 +32,10 @@
     maxDurability: 50
 
 - type: entity
-  name: нож
+  name: knife
   parent: OH14_BasicKnife
   id: OH14_Knife
-  description: После резни на целадонском флойд мисс, вооружение было удалено из баз данных Автолатов. В качестве исключения оставлены лишь кирка и нож.
+  description: Knife description.
   components:
   - type: Appearance
   - type: InworldSprite

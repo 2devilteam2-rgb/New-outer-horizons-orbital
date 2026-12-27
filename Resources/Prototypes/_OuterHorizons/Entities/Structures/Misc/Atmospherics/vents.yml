@@ -24,8 +24,8 @@
 - type: entity
   parent: [OH14_GasUnaryBase, AirSensorBase]
   id: OH14_GasVentPump
-  name: вентиляция
-  description: Выпускает необходимое количество газа в атмосферу.
+  name: vent
+  description: Vent description.
   placement:
     mode: SnapgridCenter
   components:
@@ -84,8 +84,8 @@
 - type: entity
   parent: OH14_GasUnaryBase
   id: OH14_GasPassiveVent
-  name: пассивная вентиляция
-  description: Пропускает бесконтрольное количество газа в и из атмосферы.
+  name: passive vent
+  description: Passive vent description.
   placement:
     mode: SnapgridCenter
   components:
@@ -117,8 +117,8 @@
 - type: entity
   parent: [OH14_GasUnaryBase, AirSensorBase]
   id: OH14_GasVentScrubber
-  name: скруббер
-  description: Забирает необходимое количество газа из атмосферы.
+  name: scrubber
+  description: Scrubber description.
   placement:
     mode: SnapgridCenter
   components:
@@ -176,8 +176,8 @@
 - type: entity
   parent: OH14_GasUnaryBase
   id: OH14_GasOutletInjector
-  name: инжектор
-  description: Выпускает в атмосферу дозированное количество газа.
+  name: injector
+  description: Injector description.
   placement:
     mode: SnapgridCenter
   components:

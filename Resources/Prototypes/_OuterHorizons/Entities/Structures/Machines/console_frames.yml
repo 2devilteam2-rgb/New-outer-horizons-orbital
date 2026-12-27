@@ -26,7 +26,7 @@
   - type: Sprite
     drawdepth: Objects
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Electronic
   - type: Injurable
@@ -50,8 +50,8 @@
 - type: entity
   id: OH14_ConsoleFrame
   parent: OH14_BasicStructureConsole
-  name: каркас консоли
-  description: Каркас консоли, на который еще предстоит скачать вирусы без крафтмайна.
+  name: console frame
+  description: Console frame description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Machines/consoles.rsi
@@ -69,8 +69,8 @@
 - type: entity
   parent: OH14_BasicStructureConsole
   id: OH14_ConsoleBroken
-  name: сломанная консоль
-  description: Блять, хорошо что сундуки остались наверху, так заебись вообще. ДА ТЫ ЧЕ-
+  name: broken console
+  description: Broken console description.
   components:
   - type: Construction
     graph: OH14_Console

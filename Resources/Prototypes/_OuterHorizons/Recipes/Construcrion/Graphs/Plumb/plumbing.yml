@@ -86,7 +86,7 @@
 #       - tool: Prying
 #         doAfter: 1
 
-# # Фильтры
+# # Filters
 
 # - type: constructionGraph
 #   id: OH14_PlumbingFilter
@@ -148,7 +148,7 @@
 #       - tool: Prying
 #         doAfter: 1
 
-# # Буфера
+# # Buffers
 
 # - type: constructionGraph
 #   id: OH14_PlumbingInput

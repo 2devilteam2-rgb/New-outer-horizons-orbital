@@ -9,7 +9,7 @@
 
 - type: department
   id: OH14_UcoDepartment
-  name: Колониальный Порт
+  name: oh-department-OH14_UcoDepartment
   description: baseline-department-description
   color: "#802427"
   editorHidden: false
@@ -19,7 +19,7 @@
 
 - type: department
   id: OH14_RreDepartment
-  name: Хаб Ringnova RE
+  name: oh-department-OH14_RreDepartment
   description: baseline-department-description
   color: "#914C00"
   editorHidden: false

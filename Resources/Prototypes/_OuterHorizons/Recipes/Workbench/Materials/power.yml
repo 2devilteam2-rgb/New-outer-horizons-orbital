@@ -1,4 +1,4 @@
-# Проволка
+# Wire
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -36,7 +36,7 @@
   result: OH14_CoilGold8
   resultCount: 1
 
-# Кабеля
+# Cables
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -74,7 +74,7 @@
   result: OH14_CableCoilHV8
   resultCount: 1
 
-# Камеры сгорания
+# Combustion chambers
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -103,7 +103,7 @@
   result: OH14_HeatChamber
   resultCount: 1
 
-# Статоры
+# Stators
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -135,7 +135,7 @@
   result: OH14_GoldStator
   resultCount: 1
 
-# Роторы
+# Rotors
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -167,7 +167,7 @@
   result: OH14_GoldRotor
   resultCount: 1
 
-# Мотор
+# Motor
 
 - type: CERecipe
   tag: CERecipeWorkbench

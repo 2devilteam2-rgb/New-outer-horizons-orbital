@@ -33,7 +33,7 @@
         flags:
         - HideLabel
 
-# Дискавери
+# Discovery
 
 - type: entity
   id: OH14_BaseDirelictDiscovery1
@@ -68,7 +68,7 @@
         flags:
         - HideLabel
 
-# Консерва
+# Tin can
 
 - type: entity
   id: OH14_BaseDirelictTinCan1
@@ -103,7 +103,7 @@
         flags:
         - HideLabel
 
-# Хаулер
+# Hauler
 
 - type: entity
   id: OH14_BaseDirelictHauler1
@@ -138,7 +138,7 @@
         flags:
         - HideLabel
 
-# Мика
+# Mika
 
 - type: entity
   id: OH14_BaseDirelictMika1
@@ -173,7 +173,7 @@
         flags:
         - HideLabel
 
-# 20б
+# 20b
 
 - type: entity
   id: OH14_BaseDirelictTS_20b1

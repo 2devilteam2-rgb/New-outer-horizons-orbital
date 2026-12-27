@@ -27,7 +27,7 @@
       min:  30
       max:  60
 
-# Основное
+# Main
 
 - type: entityTable
   id: OH14_BasicGameRulesTable
@@ -44,7 +44,7 @@
     scheduledGameRules: !type:NestedSelector
       tableId: OH14_BasicGameRulesTable
 
-# Конец раунда
+# Round end
 
 - type: entityTable
   id: OH14_BasicRoundEndTable

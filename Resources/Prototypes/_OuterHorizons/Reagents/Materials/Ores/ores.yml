@@ -1,41 +1,41 @@
 - type: material
   id: OH14_OreIron
   stackEntity: OH14_OreIron1
-  name: железная руда
+  name: oh-material-OH14_OreIron
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_OreCopper
   stackEntity: OH14_OreCopper1
-  name: медная руда
+  name: oh-material-OH14_OreCopper
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_OreGold
   stackEntity: OH14_OreGold1
-  name: золотая руда
+  name: oh-material-OH14_OreGold
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_OrePlatinum
   stackEntity: OH14_OrePlatinum1
-  name: платиновая руда
+  name: oh-material-OH14_OrePlatinum
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_OreSilicon
   stackEntity: OH14_OreSilicon1
-  name: кремниевая руда
+  name: oh-material-OH14_OreSilicon
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_OreCobalt
   stackEntity: OH14_OreCobalt1
-  name: кобальтовая руда
+  name: oh-material-OH14_OreCobalt
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2

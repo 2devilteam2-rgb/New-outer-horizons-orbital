@@ -1,7 +1,7 @@
 - type: entity
   id: OH14_EmergencyLight
-  name: аварийная лампа
-  description: Небольшая аварийная лампа с аккумулятором. Будет пищать еще какое-то время, пока в конце концов, это место не умрет в тишине.
+  name: emergency light
+  description: Emergency light description.
   parent: OH14_AlwaysPoweredWallLight
   suffix: ""
   components:

@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Airlock
   parent: OH14_BaseStructure
-  name: шлюз
-  description: Он открывается, он закрывается, он давит неосторожных грейтайдов.
+  name: airlock
+  description: Airlock description.
   components:
   - type: StationAiWhitelist
   - type: MeleeSound
@@ -126,9 +126,9 @@
       - DoorStatus
     lastSignals:
       DoorStatus: false
-  # [апстрим] компонент удалён
+  # [upstream] component removed
   # - type: SoundOnOverload
-  # [апстрим] компонент удалён
+  # [upstream] component removed
   # - type: SpawnOnOverload
   - type: UserInterface
     interfaces:
@@ -142,7 +142,7 @@
     resistance: 3
   - type: Occluder
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StrongMetallic
   - type: Injurable
@@ -173,7 +173,7 @@
     key: walls
   - type: IconSmooth
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # mode: NoSprite
   # - type: PaintableAirlock
   #   group: Standard
@@ -196,12 +196,12 @@
   placement:
     mode: SnapgridCenter
 
-# Варики
+# Variants
 
 - type: entity
   id: OH14_AirlockExternal
   parent: OH14_Airlock
-  name: внешний шлюз
+  name: external airlock
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Doors/Airlocks/Standard/external.rsi
@@ -221,8 +221,8 @@
 - type: entity
   parent: OH14_Airlock
   id: OH14_ShuttleDock
-  name: стыковочный шлюз
-  description: Как ни странно, используется для стыковки шаттлов.
+  name: docking airlock
+  description: Docking airlock description.
   components:
   - type: Docking
   - type: DockingSignalControl

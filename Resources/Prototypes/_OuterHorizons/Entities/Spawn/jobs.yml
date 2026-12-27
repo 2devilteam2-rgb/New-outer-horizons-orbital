@@ -1,11 +1,11 @@
-# Лейтджойн
+# Latejoin
 
 - type: entity
   id: OH14_SpawnPointUcoLateJoin
   suffix: UCO, Latejoin
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_UcoRole
@@ -21,7 +21,7 @@
   suffix: RRE, Latejoin
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_RreRole
@@ -37,7 +37,7 @@
   suffix: UCO Commander, Latejoin
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_UcoCommanderRole
@@ -53,7 +53,7 @@
   suffix: RRE Commander, Latejoin
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_RreCommanderRole
@@ -64,14 +64,14 @@
       - state: basic
       - state: rre_commander
 
-# Болваны
+# Blanks
 
 - type: entity
   id: OH14_SpawnPointUco
   suffix: UCO
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_UcoRole
@@ -87,7 +87,7 @@
   suffix: RRE
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_RreRole
@@ -103,7 +103,7 @@
   suffix: UCO Commander
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_UcoCommanderRole
@@ -119,7 +119,7 @@
   suffix: RRE Commander
   parent: SpawnPointJobBase
   categories: [ ForkFiltered ]
-  name: точка спавна
+  name: spawn point
   components:
   - type: SpawnPoint
     job_id: OH14_RreCommanderRole

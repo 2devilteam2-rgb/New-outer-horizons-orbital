@@ -1,48 +1,48 @@
 - type: material
   id: OH14_Cobblestone
   stackEntity: OH14_Cobblestone1
-  name: булыжник
+  name: oh-material-OH14_Cobblestone
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_CobblestoneIron
   stackEntity: OH14_CobblestoneIron1
-  name: железный булыжник
+  name: oh-material-OH14_CobblestoneIron
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_CobblestoneCopper
   stackEntity: OH14_CobblestoneCopper1
-  name: медный булыжник
+  name: oh-material-OH14_CobblestoneCopper
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_CobblestoneGold
   stackEntity: OH14_CobblestoneGold1
-  name: золотой булыжник
+  name: oh-material-OH14_CobblestoneGold
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_CobblestonePlatinum
   stackEntity: OH14_CobblestonePlatinum1
-  name: платиновый булыжник
+  name: oh-material-OH14_CobblestonePlatinum
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_CobblestoneSilicon
   stackEntity: OH14_CobblestoneSilicon1
-  name: кремниевый булыжник
+  name: oh-material-OH14_CobblestoneSilicon
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2
 
 - type: material
   id: OH14_CobblestoneCobalt
   stackEntity: OH14_CobblestoneCobalt1
-  name: кобальтовый булыжник
+  name: oh-material-OH14_CobblestoneCobalt
   icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
   price: 2

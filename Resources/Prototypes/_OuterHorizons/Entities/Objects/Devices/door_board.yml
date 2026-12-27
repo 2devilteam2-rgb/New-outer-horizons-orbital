@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_DoorElectronics
   parent: [ OH14_BaseItem, BaseElectronics ]
-  name: плата шлюза
-  description: Плата для настройки доступов к шлюзу.
+  name: airlock board
+  description: Airlock board description.
   components:
     - type: Appearance
     - type: InworldSprite
@@ -30,7 +30,7 @@
         enum.DoorElectronicsConfigurationUiKey.Key:
           type: DoorElectronicsBoundUserInterface
 
-# Доступы
+# Accesses
 
 - type: entity
   parent: OH14_DoorElectronics

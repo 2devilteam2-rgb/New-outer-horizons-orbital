@@ -1,9 +1,9 @@
 - type: entity
   parent: BaseWallmountMetallic
   id: OH14_ButtonBasic
-  name: кнопка
+  name: button
   categories: [ ForkFiltered ]
-  description: Оно нажимается, оно посылает сигналы, оно взрывает закладку С4 в другой части галлактики.
+  description: Button description.
   components:
   - type: Construction
     graph: OH14_Button

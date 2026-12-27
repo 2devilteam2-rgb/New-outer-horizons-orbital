@@ -65,8 +65,8 @@
 - type: entity
   parent: [OH14_BasicMCTNode, BaseMachinePowered]
   id: OH14_MCTNode
-  name: МТ узел
-  description: Многопоточный трасфер-узел, своего рода поводок для вашего корабля, если у вас нет электричества или топлива.
+  name: MCT node
+  description: MCT node description.
   components:
   - type: Construction
     graph: OH14_MCTNode
@@ -83,7 +83,7 @@
 - type: entity
   parent: OH14_FrameBasic
   id: OH14_MCTNodeFrame
-  name: каркас МТ узла
+  name: MCT node frame
   components:
   - type: Construction
     graph: OH14_MCTNode

@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_CircuitboardUpgradeAutolathe
-  name: плата улучшения (фабрикатор снаряжения)
-  description: Простецкая зеленая плата для улучшения автолата.
+  name: upgrade board (equipment fabricator)
+  description: Upgrade board (equipment fabricator) description.
   components:
     # - type: Appearance
     # - type: InworldSprite

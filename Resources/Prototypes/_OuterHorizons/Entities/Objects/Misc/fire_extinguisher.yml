@@ -1,8 +1,8 @@
 - type: entity
-  name: огнетушитель
+  name: fire extinguisher
   parent: [ OH14_ItemSFXMetallic, OH14_BaseItem ]
   id: OH14_FireExtinguisher
-  description: О! Это же этот, как его... Ах да! Наипростейший реактивный двигатель!
+  description: Fire extinguisher description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Objects/Misc/fire_extinguisher_inworld.rsi

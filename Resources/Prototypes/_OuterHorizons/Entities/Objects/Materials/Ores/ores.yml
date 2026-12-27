@@ -1,11 +1,11 @@
-# База
+# Base
 
 - type: entity
   parent: [ OH14_ItemSFXStone, OH14_BasicMaterialStack ]
   id: OH14_BasicStackOre
   abstract: true
-  name: руда
-  description: Обработанный кусок руды для переплавки
+  name: ore
+  description: Ore description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -24,12 +24,12 @@
     tags:
     - OH14_Ore
 
-# Железо
+# Iron
 
 - type: entity
   parent: OH14_BasicStackOre
   id: OH14_OreIron
-  name: железная руда
+  name: iron ore
   suffix: 16
   components:
   - type: Material
@@ -71,12 +71,12 @@
     stackType: OH14_Iron
     count: 1
 
-# Медь
+# Copper
 
 - type: entity
   parent: OH14_BasicStackOre
   id: OH14_OreCopper
-  name: медная руда
+  name: copper ore
   suffix: 16
   components:
   - type: Material
@@ -118,12 +118,12 @@
     stackType: OH14_Copper
     count: 1
 
-# Золото
+# Gold
 
 - type: entity
   parent: OH14_BasicStackOre
   id: OH14_OreGold
-  name: золотая руда
+  name: gold ore
   suffix: 16
   components:
   - type: Material
@@ -165,12 +165,12 @@
     stackType: OH14_Gold
     count: 1
 
-# Платина
+# Platinum
 
 - type: entity
   parent: OH14_BasicStackOre
   id: OH14_OrePlatinum
-  name: платиновая руда
+  name: platinum ore
   suffix: 16
   components:
   - type: Material
@@ -212,12 +212,12 @@
     stackType: OH14_Platinum
     count: 1
 
-# Кремний
+# Silicon
 
 - type: entity
   parent: OH14_BasicStackOre
   id: OH14_OreSilicon
-  name: кремниевая руда
+  name: silicon ore
   suffix: 16
   components:
   - type: Material
@@ -259,12 +259,12 @@
     stackType: OH14_Silicon
     count: 1
 
-# Кобальт
+# Cobalt
 
 - type: entity
   parent: OH14_BasicStackOre
   id: OH14_OreCobalt
-  name: кобальтовая руда
+  name: cobalt ore
   suffix: 16
   components:
   - type: Material

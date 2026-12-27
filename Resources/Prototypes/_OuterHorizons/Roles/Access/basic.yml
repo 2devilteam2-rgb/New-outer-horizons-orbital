@@ -1,7 +1,7 @@
 - type: accessLevel
   id: UCO
-  name: Колониальная Организация
+  name: oh-accessLevel-UCO
 
 - type: accessLevel
   id: RRE
-  name: Рингнова РД
+  name: oh-accessLevel-RRE

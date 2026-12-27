@@ -1,4 +1,4 @@
-# ЛКП
+# LKP
 
 - type: constructionGraph
   id: OH14_APC
@@ -46,7 +46,7 @@
             - tool: Prying
               doAfter: 2
 
-# Подстанции
+# Substations
 
 - type: constructionGraph
   id: OH14_SubstationWallmount
@@ -120,7 +120,7 @@
             - tool: Prying
               doAfter: 2
 
-# Обычная подстанция
+# Regular substation
 
 - type: constructionGraph
   id: OH14_SubstationFrame
@@ -194,7 +194,7 @@
             - tool: Prying
               doAfter: 2
 
-# Аккумы
+# Batteries
 
 - type: constructionGraph
   id: OH14_BatteryArray
@@ -260,7 +260,7 @@
             - tool: Prying
               doAfter: 2
 
-# Генератор
+# Generator
 
 - type: constructionGraph
   id: OH14_GeneratorTEF
@@ -335,7 +335,7 @@
             - tool: Prying
               doAfter: 2
 
-# Кабельный терминал
+# Cable terminal
 
 - type: constructionGraph
   id: OH14_CableTerminal

@@ -63,10 +63,10 @@
   - type: PhysicalComposition
 
 - type: entity
-  name: лист бумаги
+  name: sheet of paper
   parent: OH14_BasicPaper
   id: OH14_Paper
-  description: Белоснежная белая бумага.
+  description: Sheet of paper description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer

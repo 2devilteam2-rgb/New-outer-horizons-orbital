@@ -2,8 +2,8 @@
   abstract: true
   parent: [ OH14_ItemSFXMetallic, OH14_BaseItem ]
   id: OH14_GasTankBase
-  name: газовый баллон
-  description: Ручной газовый баллон, который можно носить с собой. Любые теории того что вы дышите воздухом из огнетушителя - ложь.
+  name: gas tank
+  description: Gas tank description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -73,7 +73,7 @@
 - type: entity
   id: OH14_OxygenTankRedFilled
   parent: OH14_OxygenTankRed
-  suffix: Заполнен
+  suffix: Filled
   components:
   - type: GasTank
     releasePressure: 21.3
@@ -98,7 +98,7 @@
 - type: entity
   id: OH14_OxygenTankWhiteFilled
   parent: OH14_OxygenTankWhite
-  suffix: Заполнен
+  suffix: Filled
   components:
   - type: GasTank
     releasePressure: 21.3

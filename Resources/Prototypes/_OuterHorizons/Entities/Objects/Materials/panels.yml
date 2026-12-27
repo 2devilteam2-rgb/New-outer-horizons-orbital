@@ -1,11 +1,11 @@
-# База
+# Base
 
 - type: entity
   parent: [ OH14_ItemSFXMetallic, OH14_BasicMaterialStack ]
   id: OH14_BasicStackPanels
   abstract: true
-  name: панель
-  description: Большой конструкционный лист. Абляция в комплект не входит.
+  name: panel
+  description: Panel description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -20,12 +20,12 @@
     sprite: _OuterHorizons/Objects/Materials/panels.rsi
   - type: Appearance
 
-# Обычная
+# Regular
 
 - type: entity
   parent: OH14_BasicStackPanels
   id: OH14_Panel
-  name: панель
+  name: panel
   suffix: 16
   components:
   - type: Material
@@ -69,12 +69,12 @@
     stackType: OH14_Panel
     count: 1
 
-# Укрепленная
+# Reinforced
 
 - type: entity
   parent: OH14_BasicStackPanels
   id: OH14_PanelHeavy
-  name: укрепленная панель
+  name: reinforced panel
   suffix: 16
   components:
   - type: Material
@@ -118,12 +118,12 @@
     stackType: OH14_PanelHeavy
     count: 1
 
-# Теплозащита
+# Heat protection
 
 - type: entity
   parent: OH14_BasicStackPanels
   id: OH14_PanelHeat
-  name: теплоустойчивая панель
+  name: heat-resistant panel
   suffix: 16
   components:
   - type: Material
@@ -167,12 +167,12 @@
     stackType: OH14_PanelHeat
     count: 1
 
-# Шаттла
+# Shuttle
 
 - type: entity
   parent: OH14_BasicStackPanels
   id: OH14_PanelShuttle
-  name: панель шаттла
+  name: shuttle panel
   suffix: 16
   components:
   - type: Material
@@ -216,12 +216,12 @@
     stackType: OH14_PanelShuttle
     count: 1
 
-# Укрепленный шаттла
+# Reinforced shuttle
 
 - type: entity
   parent: OH14_BasicStackPanels
   id: OH14_PanelShuttleHeavy
-  name: панель шаттла
+  name: shuttle panel
   suffix: 16
   components:
   - type: Material

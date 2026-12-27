@@ -1,12 +1,12 @@
 - type: entity
   id: OH14_AirlockAssembly
   categories: [ ForkFiltered ]
-  name: каркас шлюза
-  description: Нет, он не может задушить тебя своими дверьми, пока что.
+  name: airlock frame
+  description: Airlock frame description.
   components:
   - type: IconSmooth
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # mode: NoSprite
   - type: Clickable
   - type: InteractionOutline
@@ -30,7 +30,7 @@
     anchored: true
     # noRot: true
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StructuralMetallicStrong
   - type: Injurable

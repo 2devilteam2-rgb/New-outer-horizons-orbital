@@ -35,7 +35,7 @@
   heatCapacity: 10000
 
 # - type: tile
-#   id: OH14_PlatingWindow # к сожалению логике игры не понять мою идею
+#   id: OH14_PlatingWindow # sadly, the game logic cannot grasp my idea
 #   name: tiles-plating
 #   sprite: /Textures/_OuterHorizons/Tiles/Plating/plating_window.png
 #   baseTurf: Space

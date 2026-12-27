@@ -1,8 +1,8 @@
 #Normal windoors
 - type: entity
   id: OH14_BasicWindoor
-  name: направленный шлюз
-  description: Нет, мы не скажем вам почему направленный шлюз существует исключительно в стеклянной вариации.
+  name: directional airlock
+  description: Directional airlock description.
   parent: [BaseDeltaPressureGlassQuarter, OH14_BaseStructure]
   placement:
     mode: SnapgridCenter
@@ -84,7 +84,7 @@
     lastSignals:
       DoorStatus: false
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Glass
   - type: Injurable

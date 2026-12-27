@@ -45,7 +45,7 @@
 - type: entity
   parent: BaseComputerShuttle
   id: DebugComputerShuttle
-  name: _тести
+  name: _test
   description: Used to pilot a shuttle.
   categories: [ ForkFiltered ]
   components:

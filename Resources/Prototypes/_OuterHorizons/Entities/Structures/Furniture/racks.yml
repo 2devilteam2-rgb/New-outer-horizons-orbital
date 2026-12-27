@@ -2,9 +2,9 @@
   parent: OH14_BaseStructure
   id: OH14_RackBasic
   categories: [ ForkFiltered ]
-  name: стойка
-  suffix: Обычная
-  description: Стойка, в основном для рабочих инструментов.
+  name: rack
+  suffix: Regular
+  description: Rack description.
   components:
   - type: MeleeSound
     soundGroups:
@@ -33,7 +33,7 @@
         layer:
         - TableLayer
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable
@@ -69,7 +69,7 @@
 - type: entity
   parent: OH14_RackBasic
   id: OH14_RackEngi
-  suffix: Инженерная
+  suffix: Engineering
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Decoration/furniture.rsi
@@ -79,7 +79,7 @@
 - type: entity
   parent: OH14_RackBasic
   id: OH14_RackMed
-  suffix: Медецинская
+  suffix: Medical
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Decoration/furniture.rsi
@@ -89,15 +89,15 @@
 - type: entity
   parent: OH14_BaseStructure
   id: OH14_RackAlt
-  name: полки
-  description: Устали от скучных стоек для инструментов? А что насчет двухэтажной?!
+  name: shelves
+  description: Shelves description.
   components:
   - type: Appearance
   - type: StorageFillVisualizer
     maxFillLevels: 4
     fillBaseName: racks
   - type: Storage
-    storageInsertSound: /Audio/_OuterHorizons/Items/drop.ogg # TODO, звуки предметов под замену
+    storageInsertSound: /Audio/_OuterHorizons/Items/drop.ogg # TODO, item sounds to be replaced
     storageRemoveSound: /Audio/_OuterHorizons/Items/pickup.ogg
     grid:
     - 0,0,6,1
@@ -118,7 +118,7 @@
       - map: ["enum.StorageFillLayers.Fill"]
     snapCardinals: true
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable

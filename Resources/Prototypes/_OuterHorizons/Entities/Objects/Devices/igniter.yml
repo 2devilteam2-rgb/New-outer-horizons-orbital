@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_Igniter
-  name: воспламенитель
-  description: Создает искру при активации сигналом.
+  name: igniter
+  description: Igniter description.
   components:
   - type: Sprite
     sprite: Objects/Devices/igniter.rsi

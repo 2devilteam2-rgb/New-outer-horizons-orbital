@@ -54,7 +54,7 @@
 - type: entity
   parent: BaseSpeciesAppearance
   id: OH14_TarrantokAppearance
-  name: внешность Тарра
+  name: Tarra appearance
   components:
   - type: Inventory
     templateId: OH14_Tarrantok
@@ -170,7 +170,7 @@
   - BaseSpeciesMobOrganic
   id: OH14_MobTarrantok
   categories: [ ForkFiltered ]
-  name: Урист МакТарранток
+  name: Urist McTarrantok
   components:
   - type: Butcherable
     spawned:
@@ -181,7 +181,7 @@
   parent: OrganBase
   id: OH14_TarrantokOrgan
   abstract: true
-  suffix: Тарра
+  suffix: Tarra
 
 - type: entity
   id: OH14_TarrantokOrganMetabolizer

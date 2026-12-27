@@ -15,8 +15,8 @@
 - type: entity
   parent: OH14_BasicGrenade
   id: OH14_GrenadeRocket
-  name: ракета
-  description: Создана явно не для мирных целей.
+  name: rocket
+  description: Rocket description.
   components:
   - type: Explosive
     explosionType: Default
@@ -24,7 +24,7 @@
     intensitySlope: 5
     maxIntensity: 10
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: StrongMetallic
   - type: Injurable

@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Microwave
   parent: [OH14_BaseItem, OH14_BaseStructureDynamic, BaseMachinePowered ]
-  name: микроволновка
-  description: Это магия.
+  name: microwave
+  description: Microwave description.
   components:
   - type: PowerSwitch
   - type: Construction

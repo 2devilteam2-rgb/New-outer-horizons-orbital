@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_Musicbox
-  name: музыкальный проигрыватель
+  name: music player
   parent: [ BaseMachinePowered, OH14_BaseItem ]
-  description: Шарманка, способная воспроизводить широкий спектр мелодий. Удовольствие не гарантируется.
+  description: Music player description.
   components:
   - type: Item
     size: Normal
@@ -39,7 +39,7 @@
     boardName: wires-board-name-jukebox
     layoutId: Jukebox
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Metallic
   - type: Injurable

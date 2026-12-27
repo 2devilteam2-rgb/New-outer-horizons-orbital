@@ -2,8 +2,8 @@
   parent: OH14_BaseStructure
   id: OH14_BaseRailing
   abstract: true
-  name: перила
-  description: Обыкновенные перила желтого цвета, дабы спасти от падения различных идиотов.
+  name: railing
+  description: Railing description.
   components:
   - type: SpaceGarbage
   - type: Sprite
@@ -16,7 +16,7 @@
   - type: InteractionOutline
   - type: Repairable
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: FlimsyMetallic
   - type: Injurable

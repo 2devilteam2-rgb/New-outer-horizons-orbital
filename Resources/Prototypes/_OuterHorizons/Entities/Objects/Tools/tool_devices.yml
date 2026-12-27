@@ -1,8 +1,8 @@
 - type: entity
-  name: мультитул
+  name: multitool
   parent: OH14_BaseItem
   id: OH14_MultitoolBasic
-  description: В этой оранжевой коробочке кроется великая сила.
+  description: Multitool description.
   components:
   - type: Appearance
   - type: InworldSprite
@@ -52,8 +52,8 @@
 - type: entity
   parent: OH14_BaseItem
   id: OH14_GeigerCounter
-  name: счетчик гейгера
-  description: Ручное устройство для измерения уровня радиации.
+  name: Geiger counter
+  description: Geiger counter description.
   components:
   - type: InworldSprite
   - type: Sprite

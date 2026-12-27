@@ -1,8 +1,8 @@
 - type: entity
   id: OH14_WindowDirectional
   parent: OH14_BasicDirectionalStructure
-  name: направленное окно
-  description: Крайне восприимчимо к повреждениям, не царапать отверткой!
+  name: directional window
+  description: Directional window description.
   placement:
     mode: SnapgridCenter
     snap:
@@ -45,7 +45,7 @@
   - type: ExaminableDamage
     messages: WindowMessages
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Glass
   - type: Injurable

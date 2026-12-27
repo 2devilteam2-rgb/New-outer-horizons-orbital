@@ -62,7 +62,7 @@
   parent: OH14_ClothingHeadHelmetEVABase
   id: OH14_ClothingHeadHelmetOrange
   name: EVA helmet "BCS"
-  description: Base Civilian Spacesuit, общественное достояние с публичными реквезитами чертежей, максимально упрощен для возможности сборки на дому.
+  description: EVA helmet "BCS" description.
   components:
   - type: Sprite
     sprite: _OuterHorizons/Clothing/Head/Hardsuits/orange.rsi

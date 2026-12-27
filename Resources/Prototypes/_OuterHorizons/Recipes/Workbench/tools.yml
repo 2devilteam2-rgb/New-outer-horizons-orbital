@@ -1,4 +1,4 @@
-# Рукоятки
+# Grips
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -24,7 +24,7 @@
   result: OH14_MediumHandle
   resultCount: 1
 
-# Приклад
+# Buttstock
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -38,7 +38,7 @@
   result: OH14_Buttstock
   resultCount: 1
 
-# Наконечники кирки
+# Pickaxe heads
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -82,7 +82,7 @@
   result: OH14_PickaxeTipT3
   resultCount: 1
 
-# Бур
+# Drill
 
 - type: CERecipe
   tag: CERecipeWorkbench
@@ -105,7 +105,7 @@
   result: OH14_MiningDrillConstruction
   resultCount: 1
 
-# Наконечники бура
+# Drill bits
 
 - type: CERecipe
   tag: CERecipeWorkbench

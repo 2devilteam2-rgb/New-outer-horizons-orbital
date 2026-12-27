@@ -14,7 +14,7 @@
     availableModes:
       - SemiAuto
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Electronic
   - type: Injurable
@@ -36,13 +36,13 @@
 - type: entity
   id: OH14_ShuttleGunRockets
   parent: OH14_BasicShuttleGun
-  name: пусковая установка
-  description: Небольшая пусковая установка для ракет. Готовы взорвать все к чертовой матери?
+  name: launcher
+  description: Launcher description.
   components:
   - type: Airtight
   - type: IconSmooth
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # mode: NoSprite
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/Cannons/launcher.rsi

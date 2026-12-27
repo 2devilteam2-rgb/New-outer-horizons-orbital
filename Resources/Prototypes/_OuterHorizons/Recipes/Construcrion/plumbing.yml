@@ -38,7 +38,7 @@
 #   placementMode: SnapgridCenter
 #   canBuildInImpassable: true
 
-# # Фильтры
+# # Filters
 
 # - type: construction
 #   hide: false
@@ -60,7 +60,7 @@
 #   placementMode: SnapgridCenter
 #   canBuildInImpassable: true
 
-# # Буфера
+# # Buffers
 
 # - type: construction
 #   hide: false
@@ -82,7 +82,7 @@
 #   placementMode: SnapgridCenter
 #   canBuildInImpassable: true
 
-# # Оборудование
+# # Equipment
 
 # - type: construction
 #   hide: false

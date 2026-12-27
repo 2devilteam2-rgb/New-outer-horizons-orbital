@@ -1,7 +1,7 @@
 - type: entity
   id: OH14_CompromateBox
   parent: OH14_BaseItem
-  name: секретный кейс
+  name: secret case
   components:
   - type: PointLight
     radius: 1.5
@@ -11,8 +11,8 @@
     netsync: false
   - type: WarpPoint
     follow: true
-    location: кейс
-    # [апстрим] поле WarpPoint.blacklist удалено
+    location: case
+    # [upstream] WarpPoint.blacklist field removed
     # blacklist:
     #   tags:
     #   - GhostOnlyWarp

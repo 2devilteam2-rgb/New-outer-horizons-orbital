@@ -2,7 +2,7 @@
   abstract: true
   parent: OH14_BaseItem
   id: OH14_BasicMaterialStack
-  description: Кучка предметов, из которых ты можешь сделать все что угодно! (в рамках раннего доступа)
+  description: Item description.
   components:
   - type: Appearance
   # - type: InworldSprite
@@ -23,7 +23,7 @@
     tags:
     - OH14_MaterialStack
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: Inorganic
     damageModifierSet: Metallic
   - type: Injurable

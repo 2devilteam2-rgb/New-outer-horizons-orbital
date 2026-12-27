@@ -6,7 +6,7 @@
     - BaseStationCargo
     - BaseStationJobsSpawning
     - BaseStationRecords
-    # [апстрим] BaseStationGateway удалён
+    # [upstream] BaseStationGateway removed
     # - BaseStationGateway
     # - BaseStationShuttles
     # - OH14_BaseStationDirelicts

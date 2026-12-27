@@ -1,0 +1,13 @@
+ent-OH14_BaseSubstation = подстанция
+    .desc = Описание подстанции.
+ent-OH14_BaseSubstationWall = настенная подстанция
+    .desc = Описание настенной подстанции.
+ent-OH14_Substation = подстанция
+    .desc = Описание подстанции.
+    .suffix = Базовая, 2.5 МДж
+ent-OH14_SubstationEmpty = подстанция
+    .desc = Описание подстанции.
+    .suffix = Пусто
+ent-OH14_SubstationWall = настенная подстанция
+    .desc = Описание настенной подстанции.
+    .suffix = Базовая, 2 МДж

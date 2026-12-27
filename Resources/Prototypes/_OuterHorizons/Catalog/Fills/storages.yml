@@ -1,9 +1,9 @@
-# Большие шкафы
+# Large cabinets
 
 - type: entity
   parent: OH14_CabinetSpacesuits
   id: OH14_CabinetBigFillEVAUco
-  suffix: Заполнен, ЕВА UCO
+  suffix: Filled, EVA UCO
   components:
   - type: EntityTableContainerFill
     containers:
@@ -23,7 +23,7 @@
 - type: entity
   parent: OH14_CabinetSpacesuits
   id: OH14_CabinetBigFillEVARre
-  suffix: Заполнен, ЕВА RRE
+  suffix: Filled, EVA RRE
   components:
   - type: EntityTableContainerFill
     containers:
@@ -43,7 +43,7 @@
 - type: entity
   parent: OH14_CabinetSpacesuits
   id: OH14_CabinetBigFillJetpacks
-  suffix: Заполнен, УКПМ Джетта
+  suffix: Filled, MMU Jetta
   components:
   - type: EntityTableContainerFill
     containers:
@@ -60,12 +60,12 @@
         # - id: OH14_ToolboxRedFilled
         #   prob: 0.4
 
-# Обычные шкафы
+# Regular cabinets
 
 - type: entity
   parent: OH14_Dresser
   id: OH14_DresserFilled
-  suffix: Заполнен, Одежда
+  suffix: Filled, Clothing
   components:
   - type: EntityTableContainerFill
     containers:
@@ -80,7 +80,7 @@
 - type: entity
   parent: OH14_CabinetHydro
   id: OH14_CabinetHydroFilled
-  suffix: Заполнен, Гидропоника
+  suffix: Filled, Hydroponics
   components:
   - type: EntityTableContainerFill
     containers:
@@ -99,7 +99,7 @@
 # - type: entity
 #   parent: OH14_CabinetMedical
 #   id: OH14_CabinetBasicFillHeals
-#   suffix: Заполнен, Медикаменты
+#   suffix: Filled, Medicine
 #   components:
 #   - type: EntityTableContainerFill
 #     containers:
@@ -121,7 +121,7 @@
 - type: entity
   parent: OH14_CabinetEngi
   id: OH14_CabinetBasicFillResources
-  suffix: Заполнен, Ресурсы
+  suffix: Filled, Resources
   components:
   - type: EntityTableContainerFill
     containers:
@@ -140,7 +140,7 @@
 - type: entity
   parent: OH14_CabinetEngi
   id: OH14_CabinetBasicFillShuttleRepair
-  suffix: Заполнен, Ремонт шаттла
+  suffix: Filled, Shuttle repair
   components:
   - type: EntityTableContainerFill
     containers:
@@ -159,7 +159,7 @@
 - type: entity
   parent: OH14_CabinetFreezer
   id: OH14_CabinetBasicFillFood
-  suffix: Заполнен, Провиант
+  suffix: Filled, Provisions
   components:
   - type: EntityTableContainerFill
     containers:
@@ -183,7 +183,7 @@
 - type: entity
   parent: OH14_CabinetEngi
   id: OH14_CabinetBasicFillTools
-  suffix: Заполнен, Инструменты
+  suffix: Filled, Tools
   components:
   - type: EntityTableContainerFill
     containers:
@@ -203,12 +203,12 @@
         - id: OH14_ToolboxBlueFilled
         - id: OH14_ToolboxYellowFilled
 
-# Ящики
+# Crates
 
 - type: entity
   parent: OH14_Crate
   id: OH14_CrateFillMaterials
-  suffix: Заполнен, Ресурсы
+  suffix: Filled, Resources
   components:
   - type: EntityTableContainerFill
     containers:
@@ -223,12 +223,12 @@
         - id: OH14_SheetIron8
           prob: 0.4
 
-# Ящики с замком
+# Locked crates
 
 - type: entity
   parent: OH14_CrateSec
   id: OH14_CrateSecFillHeals
-  suffix: Заполнен, Медикаменты
+  suffix: Filled, Medicine
   components:
   - type: EntityTableContainerFill
     containers:
@@ -247,7 +247,7 @@
 - type: entity
   parent: OH14_CrateSec
   id: OH14_CrateSecFillWeapons
-  suffix: Заполнен, Вооружение
+  suffix: Filled, Weapons
   components:
   - type: EntityTableContainerFill
     containers:
@@ -264,7 +264,7 @@
 - type: entity
   parent: OH14_CrateSec
   id: OH14_CrateSecFillFood
-  suffix: Заполнен, Провиант
+  suffix: Filled, Provisions
   components:
   - type: EntityTableContainerFill
     containers:
@@ -284,12 +284,12 @@
           amount: 4
           prob: 0.2
 
-# Полки
+# Shelves
 
 - type: entity
   parent: OH14_RackAlt
   id: OH14_RackAltFillLoot
-  suffix: Заполнен, Разное
+  suffix: Filled, Misc
   components:
   - type: EntityTableContainerFill
     containers:

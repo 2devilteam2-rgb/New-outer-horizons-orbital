@@ -33,8 +33,8 @@
 - type: entity
   parent: OH14_GasBinaryBase
   id: OH14_GasPort
-  name: газовый коннектор
-  description: Подрубает девайсы и баллоны к подключенной сети труб.
+  name: gas connector
+  description: Gas connector description.
   placement:
     mode: SnapgridCenter
   components:
@@ -74,8 +74,8 @@
 - type: entity
   parent: OH14_GasBinaryBase
   id: OH14_GasPressurePump
-  name: газовый насос
-  description: Гонит газ из порта А в Б, в отключенном состоянии блокирует поток.
+  name: gas pump
+  description: Gas pump description.
   placement:
     mode: AlignAtmosPipeLayers
   components:
@@ -106,7 +106,7 @@
       shader: unshaded
       map: [ "enum.SubfloorLayers.SecondLayer", "enabled" ]
   - type: AtmosPipeLayers
-    # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+    # [upstream] AtmosPipeLayers.alternativePrototypes field removed
     # alternativePrototypes:
     #   Primary: OH14_GasPressurePump
     #   Secondary: OH14_GasPressurePumpAlt1
@@ -143,8 +143,8 @@
 - type: entity
   parent: OH14_GasBinaryBase
   id: OH14_GasVolumePump
-  name: объемный газовый насос
-  description: Автор не играл за атмоса и не ебет для чего это.
+  name: volumetric gas pump
+  description: Volumetric gas pump description.
   placement:
     mode: AlignAtmosPipeLayers
   components:
@@ -175,7 +175,7 @@
           shader: unshaded
           map: [ "enum.SubfloorLayers.SecondLayer", "enabled" ]
     - type: AtmosPipeLayers
-      # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+      # [upstream] AtmosPipeLayers.alternativePrototypes field removed
       # alternativePrototypes:
       #   Primary: OH14_GasVolumePump
       #   Secondary: OH14_GasVolumePumpAlt1
@@ -221,8 +221,8 @@
 - type: entity
   parent: OH14_GasBinaryBase
   id: OH14_GasPassiveGate
-  name: пассивный газовый насос
-  description: Ограничевает поток газа только в одну сторону.
+  name: passive gas pump
+  description: Passive gas pump description.
   placement:
     mode: AlignAtmosPipeLayers
   components:
@@ -245,7 +245,7 @@
           shader: unshaded
           map: [ "enum.SubfloorLayers.SecondLayer" ]
     - type: AtmosPipeLayers
-      # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+      # [upstream] AtmosPipeLayers.alternativePrototypes field removed
       # alternativePrototypes:
       #   Primary: OH14_GasPassiveGate
       #   Secondary: OH14_GasPassiveGateAlt1
@@ -268,8 +268,8 @@
 - type: entity
   parent: OH14_GasBinaryBase
   id: OH14_GasValve
-  name: газовый вентиль
-  description: Да, ты можешь перекрыть неконтролируемый поток вони.
+  name: gas valve
+  description: Gas valve description.
   placement:
     mode: AlignAtmosPipeLayers
   components:
@@ -288,7 +288,7 @@
         - state: pumpManualValve
           map: [ "enum.SubfloorLayers.FirstLayer", "enabled" ]
     - type: AtmosPipeLayers
-      # [апстрим] поле AtmosPipeLayers.alternativePrototypes удалено
+      # [upstream] AtmosPipeLayers.alternativePrototypes field removed
       # alternativePrototypes:
       #   Primary: OH14_GasValve
       #   Secondary: OH14_GasValveAlt1

@@ -1,5 +1,5 @@
 ﻿# =============================================================================
-# База
+# Base
 # =============================================================================
 
 - type: entity
@@ -79,7 +79,7 @@
         volume: 25
 
 # =============================================================================
-# Базовый движок (РСУ)
+# Basic engine (RCS)
 # =============================================================================
 
 - type: entity
@@ -90,7 +90,7 @@
   - type: Thruster
     thrust: 35000
   - type: PressureThruster
-    pressureСonsumption: 1
+    pressureConsumption: 1
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/r_thruster.rsi
 
@@ -102,7 +102,7 @@
   - type: Thruster
     thrust: 450
   - type: PressureThruster
-    pressureСonsumption: 50
+    pressureConsumption: 50
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/o_thruster.rsi
 
@@ -114,12 +114,12 @@
   - type: Thruster
     thrust: 250
   - type: PressureThruster
-    pressureСonsumption: 25
+    pressureConsumption: 25
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/b_thruster.rsi
 
 # =============================================================================
-# Гиродин
+# Gyroscope
 # =============================================================================
 
 - type: entity

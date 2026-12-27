@@ -1,11 +1,11 @@
-# База
+# Base
 
 - type: entity
   parent: [ OH14_ItemSFXStone, OH14_BasicMaterialStack ]
   id: OH14_BasicStackCobblestone
   abstract: true
-  name: рудный булыжник
-  description: Горстка каменных облокмков, по всей видимости с рудой внутри
+  name: ore cobblestone
+  description: Ore cobblestone description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -24,13 +24,13 @@
     tags:
     - OH14_Cobblestone
 
-# Камень
+# Stone
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_Cobblestone
-  name: булыжник
-  description: Горстка каменных облокмков
+  name: cobblestone
+  description: Cobblestone description.
   suffix: 16
   components:
   - type: Material
@@ -72,12 +72,12 @@
     stackType: OH14_Cobblestone
     count: 1
 
-# Железо
+# Iron
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_CobblestoneIron
-  name: железный булыжник
+  name: iron cobblestone
   suffix: 16
   components:
   - type: Material
@@ -119,12 +119,12 @@
     stackType: OH14_CobblestoneIron
     count: 1
 
-# Медь
+# Copper
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_CobblestoneCopper
-  name: медный булыжник
+  name: copper cobblestone
   suffix: 16
   components:
   - type: Material
@@ -166,12 +166,12 @@
     stackType: OH14_CobblestoneCopper
     count: 1
 
-# Золото
+# Gold
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_CobblestoneGold
-  name: золотой булыжник
+  name: gold cobblestone
   suffix: 16
   components:
   - type: Material
@@ -213,12 +213,12 @@
     stackType: OH14_CobblestoneGold
     count: 1
 
-# Платина
+# Platinum
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_CobblestonePlatinum
-  name: платиновый булыжник
+  name: platinum cobblestone
   suffix: 16
   components:
   - type: Material
@@ -260,12 +260,12 @@
     stackType: OH14_CobblestonePlatinum
     count: 1
 
-# Кремний
+# Silicon
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_CobblestoneSilicon
-  name: кремниевый булыжник
+  name: silicon cobblestone
   suffix: 16
   components:
   - type: Material
@@ -307,12 +307,12 @@
     stackType: OH14_CobblestoneSilicon
     count: 1
 
-# Кобальт
+# Cobalt
 
 - type: entity
   parent: OH14_BasicStackCobblestone
   id: OH14_CobblestoneCobalt
-  name: кобальтовый булыжник
+  name: cobalt cobblestone
   suffix: 16
   components:
   - type: Material

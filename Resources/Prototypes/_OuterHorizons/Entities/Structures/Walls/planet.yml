@@ -2,9 +2,9 @@
   parent: BaseWall
   id: OH14_BaseWallRock
   categories: [ ForkFiltered ]
-  name: каменная порода
-  suffix: Астероид
-  description: Хранит камни внутри и грейтайдов снаружи.
+  name: rock
+  suffix: Asteroid
+  description: Rock description.
   components:
   - type: MeleeSound
     soundGroups:
@@ -52,7 +52,7 @@
             min: 0
             max: 1
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: OH14_Rock
   - type: Injurable
@@ -63,7 +63,7 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall
   - type: GuideHelp
     guides:
@@ -72,12 +72,12 @@
 - type: entity
   parent: OH14_BaseWallRock
   id: OH14_BaseWallStone
-  name: плотная каменная порода
-  suffix: Астероид
-  description: Защищает руды внутри от грейтайдов снаружи.
+  name: dense rock
+  suffix: Asteroid
+  description: Dense rock description.
   components:
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: OH14_HeavyRock
   - type: Injurable
@@ -113,14 +113,14 @@
     sprite: _OuterHorizons/Structures/Walls/Planet/asteroid_stone.rsi
     state: full
 
-############### Руды
+############### Ores
 
 - type: entity
   parent: OH14_BaseWallRock
   id: OH14_BaseWallStoneOre
   categories: [ ForkFiltered ]
-  name: рудная порода
-  description: Хранит руды внутри и грейтайдов снаружи.
+  name: ore-bearing rock
+  description: Ore-bearing rock description.
   components:
   # - type: Tag
   #   tags:
@@ -156,7 +156,7 @@
   parent: OH14_BaseWallStoneOre
   id: OH14_WallStoneOreIron
   categories: [ ForkFiltered ]
-  suffix: Железо
+  suffix: Iron
   components:
   - type: Destructible
     thresholds:
@@ -192,7 +192,7 @@
   parent: OH14_BaseWallStoneOre
   id: OH14_WallStoneOreCopper
   categories: [ ForkFiltered ]
-  suffix: Медь
+  suffix: Copper
   components:
   - type: Destructible
     thresholds:
@@ -228,7 +228,7 @@
   parent: OH14_BaseWallStoneOre
   id: OH14_WallStoneOreGold
   categories: [ ForkFiltered ]
-  suffix: Золото
+  suffix: Gold
   components:
   - type: Destructible
     thresholds:
@@ -264,7 +264,7 @@
   parent: OH14_BaseWallStoneOre
   id: OH14_WallStoneOrePlatinum
   categories: [ ForkFiltered ]
-  suffix: Платина
+  suffix: Platinum
   components:
   - type: Destructible
     thresholds:
@@ -300,7 +300,7 @@
   parent: OH14_BaseWallStoneOre
   id: OH14_WallStoneOreSilicon
   categories: [ ForkFiltered ]
-  suffix: Кремний
+  suffix: Silicon
   components:
   - type: Destructible
     thresholds:
@@ -336,7 +336,7 @@
   parent: OH14_BaseWallStoneOre
   id: OH14_WallStoneOreCobalt
   categories: [ ForkFiltered ]
-  suffix: Кобальт
+  suffix: Cobalt
   components:
   - type: Destructible
     thresholds:
@@ -368,15 +368,15 @@
     - state: ore
       color: "#3C6280"
 
-# Лед
+# Ice
 
 - type: entity
   parent: BaseWall
   id: OH14_BaseWallIce
   categories: [ ForkFiltered ]
-  name: ледяная скала
-  suffix: Астероид
-  description: Просвечивая фонариком, за ним МОЖЕТ БЫТЬ можно увидеть руду.
+  name: ice rock
+  suffix: Asteroid
+  description: Ice rock description.
   components:
   - type: Occluder
     enabled: false
@@ -414,7 +414,7 @@
             min: 0
             max: 2
   - type: Damageable
-    # [апстрим] damageContainer переехал в Injurable
+    # [upstream] damageContainer moved to Injurable
     # damageContainer: StructuralInorganic
     damageModifierSet: Rock
   - type: Injurable
@@ -425,5 +425,5 @@
       mask: [ walls ]
       base: wall
     key: walls
-    # [апстрим] старые поля IconSmooth заменены на states
+    # [upstream] old IconSmooth fields replaced with states
     # base: wall

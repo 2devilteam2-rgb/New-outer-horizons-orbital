@@ -1,0 +1,9 @@
+tan-floor = бежевый пол
+tan-horizontal-floor = бежевый пол с горизонтальным узором
+tan-vertical-floor = бежевый пол с вертикальным узором
+tan-mono-floor = бежевый монолитный пол
+tan-mini-floor = бежевый пол из мелкой плитки
+tan-plastic-floor = бежевый пластиковый пол
+tan-diagonal-floor = бежевый диагональный пол
+tan-maint-floor = бежевый технический пол
+tan-maint-mono-floor = бежевый технический монолитный пол

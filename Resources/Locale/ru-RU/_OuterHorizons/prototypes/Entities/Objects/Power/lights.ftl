@@ -1,0 +1,14 @@
+ent-OH14_BasicLightBulb = лампа
+    .desc = Светящаяся лапочка.
+ent-OH14_BasicLightTube = лампа-трубка
+    .desc = Светящаяся лапочка-трубка.
+ent-OH14_LightBulbRed = красная лампа
+    .desc = Светящаяся лапочка.
+ent-OH14_LightTubeWarm = теплая лампа-трубка
+    .desc = Светящаяся лапочка-трубка.
+ent-OH14_LightTubeGreen = зеленая лампа-трубка
+    .desc = Светящаяся лапочка-трубка.
+ent-OH14_LightBulb = лампа
+    .desc = Светящаяся лапочка.
+ent-OH14_LightTube = лампа-трубка
+    .desc = Светящаяся лапочка-трубка.

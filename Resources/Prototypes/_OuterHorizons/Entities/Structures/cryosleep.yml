@@ -1,8 +1,8 @@
 - type: entity
   parent: OH14_BaseStructure
   id: OH14_CryogenicSleepUnit
-  name: капсула криосна
-  description: Капсула криосна, способная защитить вас от самых разных внешних невзгод, пока вы заморожены. Хотели бы сыграть в ящик?
+  name: cryosleep pod
+  description: Cryosleep pod description.
   components:
   - type: Anchorable
     flags:

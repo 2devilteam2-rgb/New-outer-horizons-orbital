@@ -33,8 +33,8 @@
 - type: entity
   parent: OH14_GasPipeTrinaryBasic
   id: OH14_GasFilter
-  name: газовый фильтр
-  description: Используется для фильтрации газов, весь мусор выходит в оранжевый порт.
+  name: gas filter
+  description: Gas filter description.
   placement:
     mode: SnapgridCenter
   components:
@@ -142,8 +142,8 @@
 - type: entity
   parent: OH14_GasPipeTrinaryBasic
   id: OH14_GasMixer
-  name: газовый миксер
-  description: Используется для смещения газов, получаемая смесь выходит в оранжевый порт.
+  name: gas mixer
+  description: Gas mixer description.
   placement:
     mode: SnapgridCenter
   components:

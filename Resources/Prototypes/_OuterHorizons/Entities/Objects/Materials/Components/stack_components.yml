@@ -1,11 +1,11 @@
-# База
+# Base
 
 - type: entity
   parent: [ OH14_ItemSFXSmall, OH14_BasicMaterialStack ]
   id: OH14_BasicStackComponents
   abstract: true
-  name: компонент
-  description: Бесполезная хрень, которая почему то требуется для ваших кустарных изысканий.
+  name: component
+  description: Component description.
   components:
   - type: InworldSprite
   - type: GenericVisualizer
@@ -20,15 +20,15 @@
     # sprite: _OuterHorizons/Objects/Materials/components.rsi
   - type: Appearance
 
-### Запчасти
-# Обычные
+### Spare parts
+# Regular
 
 - type: entity
   parent: OH14_BasicStackComponents
   id: OH14_Component
-  name: компонент
-  description: Механический компонент для более продвинутых структур и устройств.
-  suffix: "8, Компоненты"
+  name: component
+  description: Component description.
+  suffix: "8, Components"
   components:
   - type: Material
   - type: PhysicalComposition
@@ -52,7 +52,7 @@
 - type: entity
   parent: OH14_Component
   id: OH14_Component4
-  suffix: "4, Компоненты"
+  suffix: "4, Components"
   components:
   - type: Sprite
     state: sparepart_2
@@ -63,7 +63,7 @@
 - type: entity
   parent: OH14_Component
   id: OH14_Component1
-  suffix: "1, Компоненты"
+  suffix: "1, Components"
   components:
   - type: Sprite
     state: sparepart
@@ -71,14 +71,14 @@
     stackType: OH14_Component
     count: 1
 
-# Продвинутые
+# Advanced
 
 - type: entity
   parent: OH14_BasicStackComponents
   id: OH14_ComponentAdv
-  name: улучшенный компонент
-  description: Механический компонент для более продвинутых структур и устройств.
-  suffix: "8, Компоненты"
+  name: advanced component
+  description: Advanced component description.
+  suffix: "8, Components"
   components:
   - type: Material
   - type: PhysicalComposition
@@ -102,7 +102,7 @@
 - type: entity
   parent: OH14_ComponentAdv
   id: OH14_ComponentAdv4
-  suffix: "4, Компоненты"
+  suffix: "4, Components"
   components:
   - type: Sprite
     state: adv_sparepart_2
@@ -113,7 +113,7 @@
 - type: entity
   parent: OH14_ComponentAdv
   id: OH14_ComponentAdv1
-  suffix: "1, Компоненты"
+  suffix: "1, Components"
   components:
   - type: Sprite
     state: adv_sparepart
@@ -121,15 +121,15 @@
     stackType: OH14_ComponentAdv
     count: 1
 
-### Электроника
-# Лампочки
+### Electronics
+# Light bulbs
 
 - type: entity
   parent: [ OH14_ItemSFXGlass, OH14_BasicStackComponents ]
   id: OH14_VacuumTube
-  name: вакуумная лампа
-  description: Кроме того что это светильник, в крайней ситуации это вычислительный компонент. Ах да...
-  suffix: "8, Компоненты"
+  name: vacuum tube
+  description: Vacuum tube description.
+  suffix: "8, Components"
   components:
   - type: Material
   - type: PhysicalComposition
@@ -153,7 +153,7 @@
 - type: entity
   parent: OH14_VacuumTube
   id: OH14_VacuumTube4
-  suffix: "4, Компоненты"
+  suffix: "4, Components"
   components:
   - type: Sprite
     state: lamp_2
@@ -164,7 +164,7 @@
 - type: entity
   parent: OH14_VacuumTube
   id: OH14_VacuumTube1
-  suffix: "1, Компоненты"
+  suffix: "1, Components"
   components:
   - type: Sprite
     state: lamp
@@ -172,13 +172,13 @@
     stackType: OH14_VacuumTube
     count: 1
 
-# Конденсатор
+# Capacitor
 
 - type: entity
   parent: OH14_BasicStackComponents
   id: OH14_Capacitor
-  name: конденсатор
-  suffix: "8, Компоненты"
+  name: capacitor
+  suffix: "8, Components"
   components:
   - type: Material
   - type: PhysicalComposition
@@ -202,7 +202,7 @@
 - type: entity
   parent: OH14_Capacitor
   id: OH14_Capacitor4
-  suffix: "4, Компоненты"
+  suffix: "4, Components"
   components:
   - type: Sprite
     state: capacitor_2
@@ -213,7 +213,7 @@
 - type: entity
   parent: OH14_Capacitor
   id: OH14_Capacitor1
-  suffix: "1, Компоненты"
+  suffix: "1, Components"
   components:
   - type: Sprite
     state: capacitor
@@ -221,13 +221,13 @@
     stackType: OH14_Capacitor
     count: 1
 
-# Плата
+# Board
 
 - type: entity
   parent: OH14_BasicStackComponents
   id: OH14_Circuit
-  name: печатная плата
-  suffix: "8, Компоненты"
+  name: circuit board
+  suffix: "8, Components"
   components:
   - type: Material
   - type: PhysicalComposition
@@ -251,7 +251,7 @@
 - type: entity
   parent: OH14_Circuit
   id: OH14_Circuit4
-  suffix: "4, Компоненты"
+  suffix: "4, Components"
   components:
   - type: Sprite
     state: circuit_2
@@ -262,7 +262,7 @@
 - type: entity
   parent: OH14_Circuit
   id: OH14_Circuit1
-  suffix: "1, Компоненты"
+  suffix: "1, Components"
   components:
   - type: Sprite
     state: circuit
@@ -270,13 +270,13 @@
     stackType: OH14_Circuit
     count: 1
 
-# Батарейка
+# Small battery
 
 - type: entity
   parent: OH14_BasicStackComponents
   id: OH14_Battery
-  name: заготовка аккумулятора
-  suffix: "8, Компоненты"
+  name: unfinished battery
+  suffix: "8, Components"
   components:
   - type: Material
   - type: PhysicalComposition
@@ -300,7 +300,7 @@
 - type: entity
   parent: OH14_Battery
   id: OH14_Battery4
-  suffix: "4, Компоненты"
+  suffix: "4, Components"
   components:
   - type: Sprite
     state: battery_2
@@ -311,7 +311,7 @@
 - type: entity
   parent: OH14_Battery
   id: OH14_Battery1
-  suffix: "1, Компоненты"
+  suffix: "1, Components"
   components:
   - type: Sprite
     state: battery

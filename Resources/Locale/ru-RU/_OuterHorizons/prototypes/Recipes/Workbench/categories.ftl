@@ -1,0 +1,10 @@
+ce-recipe-category-components = Компоненты
+ce-recipe-category-structures = Конструкции
+ce-recipe-category-electronics = Электроника
+ce-recipe-category-power = Энергетика
+ce-recipe-category-units = Агрегаты
+ce-recipe-category-tool = Инструменты
+ce-recipe-category-weapon = Оружие
+ce-recipe-category-armor = Броня
+ce-recipe-category-clothing = Одежда
+ce-recipe-category-unfinished = Заготовки

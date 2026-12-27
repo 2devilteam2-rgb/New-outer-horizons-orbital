@@ -1,8 +1,8 @@
 - type: entity
-  name: фонарик
+  name: flashlight
   parent: OH14_BaseItem
   id: OH14_FlashlightBasic
-  description: Освещает путь к свободе.
+  description: Flashlight description.
   suffix: Empty
   components:
   - type: InworldSprite

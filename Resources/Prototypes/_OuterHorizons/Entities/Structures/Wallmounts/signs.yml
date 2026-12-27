@@ -22,13 +22,13 @@
   - type: Transform
     # anchored: false
 
-# Основное
+# Main
 
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignRadiation
-  name: знак "радиация"
-  description: По всей видимости, гдето здесь подтекает контейнер с плутонием.
+  name: "\"radiation\" sign"
+  description: "\"radiation\" sign description."
   components:
   - type: Sprite
     state: rad
@@ -36,8 +36,8 @@
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignElectricity
-  name: знак "электричество"
-  description: Не стоит лапать таблички под напряжением. Да, мы это все знаем.
+  name: "\"electricity\" sign"
+  description: "\"electricity\" sign description."
   components:
   - type: Sprite
     state: engi
@@ -45,8 +45,8 @@
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignHydroponics
-  name: знак "значимость гидропоники"
-  description: Здесь описано по какой причине мы не можем переоборудовать гидропонный отсек в квасогонною.
+  name: "\"importance of hydroponics\" sign"
+  description: "\"importance of hydroponics\" sign description."
   components:
   - type: Sprite
     state: hydro
@@ -54,8 +54,8 @@
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignACORP
-  name: знак "ACORP"
-  description: Не забыто, не простительно.
+  name: "\"ACORP\" sign"
+  description: "\"ACORP\" sign description."
   components:
   - type: Sprite
     state: acorp
@@ -63,8 +63,8 @@
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignUCO
-  name: знак "UCO"
-  description: По странным стечениям обстоятельв, большая буква U напоминает тебе магнит.
+  name: "\"UCO\" sign"
+  description: "\"UCO\" sign description."
   components:
   - type: Sprite
     state: uco
@@ -72,8 +72,8 @@
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignRRE
-  name: знак "RRE"
-  description: В далеке это было похоже на цветок, но даже так, оторвите руки дизайнеру этой хуйни.
+  name: "\"RRE\" sign"
+  description: "\"RRE\" sign description."
   components:
   - type: Sprite
     state: rre
@@ -81,8 +81,8 @@
 - type: entity
   parent: OH14_BasicSign
   id: OH14_SignRREAlt
-  name: знак "RRE"
-  description: Ладно, просто оторвите руки дизайнеру этой хуйни.
+  name: "\"RRE\" sign"
+  description: "\"RRE\" sign description."
   components:
   - type: Sprite
     state: rre_alt
