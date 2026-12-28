@@ -1229,3 +1229,5 @@ OH14_DrinkCanister: OH14_BottleCanisterFuel
 OH14_DrinkCanisterFullFuel: OH14_BottleCanisterFuelFilled
 OH14_DrinkBottleWater: OH14_BottlePlasticWater
 OH14_DrinkBottleWaterFull: OH14_BottlePlasticWaterFilled
+
+OH14_BaseWallStoneOre: OH14_BaseWallRock

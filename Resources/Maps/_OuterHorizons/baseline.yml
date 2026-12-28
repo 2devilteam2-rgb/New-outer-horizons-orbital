@@ -191,6 +191,8 @@ entities:
         chunkSize: 4
     - type: BecomesStation
       id: Dev
+    - type: OrbitalBody
+      initCircular: true
     - type: GasTileOverlay
     - type: RadiationGridResistance
     - type: ExplosionAirtightGrid
@@ -210,13 +212,9 @@ entities:
       parallax: OH14_SaturnRings
     - type: MapLight
       ambientLightColor: "#37524E"
-    - type: WorldController
-      chunks: {}
-    - type: BiomeSelection
-      biomes:
-      - OH14_AsteroidsStandard
-      - AsteroidsFallback
-      - Failsafe
+    - type: OrbitalGravity
+      minRadius: 300
+      mass: 933000000000000
 - proto: OH14_AirAlarm
   entities:
   - uid: 125
