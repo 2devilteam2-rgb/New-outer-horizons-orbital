@@ -1,5 +1,5 @@
 using System.Numerics;
-using Content.Server._OuterHorizons.CustomThruster;
+using Content.Server._OuterHorizons.Shuttles;
 using Content.Server.Audio;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
@@ -148,7 +148,7 @@ public sealed partial class ThrusterSystem : EntitySystem
             if (!TryComp<ThrusterComponent>(thrusterUid, out var thrusterComp))
                 continue;
 
-            ent.Comp.AngularThrust += thrusterComp.Thrust * GetInertiaThresholdScale((thrusterUid, thrusterComp));
+            ent.Comp.AngularThrust += thrusterComp.EffectiveThrust * GetInertiaThresholdScale((thrusterUid, thrusterComp)); // OH-Changes, effectiveThrust
 
             if (!TryComp<ApcPowerReceiverComponent>(thrusterUid, out var thrusterPowerReceiver))
                 continue;
@@ -230,7 +230,7 @@ public sealed partial class ThrusterSystem : EntitySystem
             // If no parent change doesn't matter for angular.
             if (component.Type == ThrusterType.Angular)
             {
-                var angularThrust = component.Thrust * GetInertiaThresholdScale((uid, component), xform);
+                var angularThrust = component.EffectiveThrust * GetInertiaThresholdScale((uid, component), xform); // OH-Changes, effectiveThrust
 
                 oldShuttleComponent.AngularThrust -= angularThrust;
                 DebugTools.Assert(oldShuttleComponent.AngularThrusters.Contains(uid));
@@ -245,11 +245,11 @@ public sealed partial class ThrusterSystem : EntitySystem
 
         if (component.Type == ThrusterType.Linear)
         {
-            oldShuttleComponent.LinearThrust[oldDirection] -= component.Thrust;
+            oldShuttleComponent.LinearThrust[oldDirection] -= component.EffectiveThrust; // OH-Changes, effectiveThrust
             DebugTools.Assert(oldShuttleComponent.LinearThrusters[oldDirection].Contains(uid));
             oldShuttleComponent.LinearThrusters[oldDirection].Remove(uid);
 
-            shuttleComponent.LinearThrust[direction] += component.Thrust;
+            shuttleComponent.LinearThrust[direction] += component.EffectiveThrust; // OH-Changes, effectiveThrust
             DebugTools.Assert(!shuttleComponent.LinearThrusters[direction].Contains(uid));
             shuttleComponent.LinearThrusters[direction].Add(uid);
         }
@@ -269,7 +269,10 @@ public sealed partial class ThrusterSystem : EntitySystem
 
     private void OnThrusterInit(EntityUid uid, ThrusterComponent component, ComponentInit args)
     {
-        _ambient.SetAmbience(uid, false);
+        // OH-Changes-start, thrusterEffects
+        // _ambient.SetAmbience(uid, false);
+        SetThrusterEffects(uid, component, false); // OH-Changes, thrusterEffects
+        // OH-Changes-end
 
         if (!component.Enabled)
         {
@@ -330,7 +333,7 @@ public sealed partial class ThrusterSystem : EntitySystem
                 {
                     var direction = (int)xform.LocalRotation.GetCardinalDir() / 2;
 
-                    shuttleComponent.LinearThrust[direction] += component.Thrust;
+                    shuttleComponent.LinearThrust[direction] += component.EffectiveThrust; // OH-Changes, effectiveThrust
                     DebugTools.Assert(!shuttleComponent.LinearThrusters[direction].Contains(uid));
                     shuttleComponent.LinearThrusters[direction].Add(uid);
 
@@ -351,7 +354,7 @@ public sealed partial class ThrusterSystem : EntitySystem
 
                 break;
             case ThrusterType.Angular:
-                shuttleComponent.AngularThrust += component.Thrust * GetInertiaThresholdScale((uid, component), xform);
+                shuttleComponent.AngularThrust += component.EffectiveThrust * GetInertiaThresholdScale((uid, component), xform); // OH-Changes, effectiveThrust
                 DebugTools.Assert(!shuttleComponent.AngularThrusters.Contains(uid));
                 shuttleComponent.AngularThrusters.Add(uid);
                 break;
@@ -359,17 +362,19 @@ public sealed partial class ThrusterSystem : EntitySystem
                 throw new ArgumentOutOfRangeException();
         }
 
-        if (TryComp(uid, out AppearanceComponent? appearance))
-        {
-            _appearance.SetData(uid, ThrusterVisualState.State, true, appearance);
-        }
+        // OH-Changes-start, thrusterEffects
+        // if (TryComp(uid, out AppearanceComponent? appearance))
+        // {
+        //     _appearance.SetData(uid, ThrusterVisualState.State, true, appearance);
+        // }
 
-        if (_light.TryGetLight(uid, out var pointLightComponent))
-        {
-            _light.SetEnabled(uid, true, pointLightComponent);
-        }
+        // if (_light.TryGetLight(uid, out var pointLightComponent))
+        // {
+        //     _light.SetEnabled(uid, true, pointLightComponent);
+        // }
 
-        _ambient.SetAmbience(uid, true);
+        // _ambient.SetAmbience(uid, true);
+        // OH-Changes-end
         RefreshCenter(uid, shuttleComponent);
         UpdatePowerLoad((uid, component));
     }
@@ -394,8 +399,10 @@ public sealed partial class ThrusterSystem : EntitySystem
                 if (!_thrusterQuery.TryGetComponent(ent, out var thruster) || !TryComp(ent, out TransformComponent? xform))
                     continue;
 
-                center += xform.LocalPosition * thruster.Thrust;
-                totalThrust += thruster.Thrust;
+                // OH-Changes-start, effectiveThrust
+                center += xform.LocalPosition * thruster.EffectiveThrust;
+                totalThrust += thruster.EffectiveThrust;
+                // OH-Changes-end
             }
 
             center /= pop.Count * totalThrust;
@@ -434,12 +441,12 @@ public sealed partial class ThrusterSystem : EntitySystem
                 angle ??= xform.LocalRotation;
                 var direction = (int)angle.Value.GetCardinalDir() / 2;
 
-                shuttleComponent.LinearThrust[direction] -= component.Thrust;
+                shuttleComponent.LinearThrust[direction] -= component.EffectiveThrust; // OH-Changes, effectiveThrust
                 DebugTools.Assert(shuttleComponent.LinearThrusters[direction].Contains(uid));
                 shuttleComponent.LinearThrusters[direction].Remove(uid);
                 break;
             case ThrusterType.Angular:
-                shuttleComponent.AngularThrust -= component.Thrust * GetInertiaThresholdScale((uid, component), xform);
+                shuttleComponent.AngularThrust -= component.EffectiveThrust * GetInertiaThresholdScale((uid, component), xform); // OH-Changes, effectiveThrust
                 DebugTools.Assert(shuttleComponent.AngularThrusters.Contains(uid));
                 shuttleComponent.AngularThrusters.Remove(uid);
                 break;
@@ -457,12 +464,15 @@ public sealed partial class ThrusterSystem : EntitySystem
             _appearance.SetData(uid, ThrusterVisualState.Thrusting, false, appearance); // OH-Changes, bugfix
         }
 
-        if (_light.TryGetLight(uid, out var pointLightComponent))
-        {
-            _light.SetEnabled(uid, false, pointLightComponent);
-        }
+        // OH-Changes-start, thrusterEffects
+        // if (_light.TryGetLight(uid, out var pointLightComponent))
+        // {
+        //     _light.SetEnabled(uid, false, pointLightComponent);
+        // }
 
-        _ambient.SetAmbience(uid, false);
+        // _ambient.SetAmbience(uid, false);
+        SetThrusterEffects(uid, component, false);
+        // OH-Changes-end
 
         if (TryComp(uid, out PhysicsComponent? physicsComponent))
         {
@@ -522,8 +532,15 @@ public sealed partial class ThrusterSystem : EntitySystem
         var query = EntityQueryEnumerator<ThrusterComponent>();
         var curTime = _timing.CurTime;
 
-        while (query.MoveNext(out var comp))
+        while (query.MoveNext(out var thrusterUid, out var comp)) // OH-Changes, thrusterEffects
         {
+            // OH-Changes-start, thrusterEffects
+            // Firing меняется из нескольких мест (в том числе маршевыми двигателями), поэтому синхронизируем здесь.
+            var active = comp.IsOn && comp.Firing;
+            if (active != comp.EffectsActive)
+                SetThrusterEffects(thrusterUid, comp, active);
+            // OH-Changes-end
+
             if (comp.NextFire > curTime)
                 continue;
 
