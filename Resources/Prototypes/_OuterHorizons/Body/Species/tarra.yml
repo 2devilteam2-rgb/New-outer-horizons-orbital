@@ -95,6 +95,8 @@
     - map: [ "enum.HumanoidVisualLayers.Chest" ]
     # Head
     - map: [ "enum.HumanoidVisualLayers.Eyes" ]
+    - map: [ "enum.HumanoidVisualLayers.Eyelids" ]
+    - map: [ "enum.HumanoidVisualLayers.OverEyes" ]
     - map: [ "enum.HumanoidVisualLayers.Head" ]
     - map: [ "enum.HumanoidVisualLayers.Snout" ]
     # Limbs
@@ -266,6 +268,9 @@
   parent: [ OrganBaseEyes, OH14_TarrantokOrganInternal, OH14_TarrantokOrganExternal ]
   id: OH14_TarrantokOrganEyes
   components:
+  - type: Appearance
+  - type: EyeBlinking
+    eyelidsSprite: /Textures/_OuterHorizons/Mobs/Species/Tarrantok/parts.rsi
   - type: VisualOrgan
     data:
       sprite: _OuterHorizons/Mobs/Species/Tarrantok/parts.rsi
