@@ -36,6 +36,7 @@
     - HelmetEVA
   - type: ImageOverlay
     pathToOverlayImage: "/Textures/_OuterHorizons/Effects/Overlays/Trying.png"
+    scale: "1.05, 1"
   - type: EyeProtection
 
 - type: entity
