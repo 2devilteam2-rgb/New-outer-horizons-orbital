@@ -1,7 +1,7 @@
 tiles-space = космос
 tiles-plating = покрытие
 tiles-rcd-plating = РСУ покрытие
-tiles-lattice = решётка
+tiles-lattice = решетка
 tiles-lattice-train = решётка поезда
 tiles-steel-floor = стальной пол
 tiles-steel-floor-mini = стальные мини-плиты

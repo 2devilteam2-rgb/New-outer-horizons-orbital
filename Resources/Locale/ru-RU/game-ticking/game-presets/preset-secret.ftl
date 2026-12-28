@@ -1,5 +1,5 @@
 secret-title = Секрет
-secret-description = Это секрет для всех. Угрозы, с которыми вы сталкиваетесь, рандомизированы.
+secret-description = Режим игры скрыт.
 
 dynamic-title = Динамичный
-dynamic-description = Никто не знает, что грядёт. Вы можете столкнуться с любым количеством угроз.
+dynamic-description = Никто не знает, что грядёт.
