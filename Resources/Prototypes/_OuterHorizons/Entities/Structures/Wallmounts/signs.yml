@@ -1,0 +1,88 @@
+- type: entity
+  parent: BaseWallmountMetallic
+  id: OH14_BasicSign
+  name: base sign
+  categories: [ ForkFiltered ]
+  abstract: true
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Rotatable
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 20
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Wallmounts/sign.rsi
+    # snapCardinals: true
+  - type: Transform
+    # anchored: false
+
+# Main
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignRadiation
+  name: "\"radiation\" sign"
+  description: "\"radiation\" sign description."
+  components:
+  - type: Sprite
+    state: rad
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignElectricity
+  name: "\"electricity\" sign"
+  description: "\"electricity\" sign description."
+  components:
+  - type: Sprite
+    state: engi
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignHydroponics
+  name: "\"importance of hydroponics\" sign"
+  description: "\"importance of hydroponics\" sign description."
+  components:
+  - type: Sprite
+    state: hydro
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignACORP
+  name: "\"ACORP\" sign"
+  description: "\"ACORP\" sign description."
+  components:
+  - type: Sprite
+    state: acorp
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignUCO
+  name: "\"UCO\" sign"
+  description: "\"UCO\" sign description."
+  components:
+  - type: Sprite
+    state: uco
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignRRE
+  name: "\"RRE\" sign"
+  description: "\"RRE\" sign description."
+  components:
+  - type: Sprite
+    state: rre
+
+- type: entity
+  parent: OH14_BasicSign
+  id: OH14_SignRREAlt
+  name: "\"RRE\" sign"
+  description: "\"RRE\" sign description."
+  components:
+  - type: Sprite
+    state: rre_alt

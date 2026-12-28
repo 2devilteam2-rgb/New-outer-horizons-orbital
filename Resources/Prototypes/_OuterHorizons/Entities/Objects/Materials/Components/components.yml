@@ -1,0 +1,331 @@
+# Base
+
+- type: entity
+  parent: [ OH14_ItemSFXSmall, OH14_BaseItem ]
+  id: OH14_BasicComponents
+  abstract: true
+  name: component
+  suffix: "Components"
+  description: Component description.
+  components:
+  - type: InworldSprite
+  - type: GenericVisualizer
+    visuals:
+      enum.InworldSpriteState.State:
+        base:
+          True: {sprite: _OuterHorizons/Objects/Materials/components.rsi}
+          False: {sprite: _OuterHorizons/Objects/Materials/components_inworld.rsi}
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Materials/components_inworld.rsi
+  - type: Item
+    # sprite: _OuterHorizons/Objects/Materials/components.rsi
+  - type: Appearance
+
+### Grip
+# Regular and long. And the buttstock
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_Handle
+  name: grip
+  description: Grip description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_Handle
+  - type: Item
+    size: Small
+  - type: Sprite
+    layers:
+    - state: l_handle
+      map: ["base"]
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_MediumHandle
+  name: long grip
+  description: Long grip description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_MediumHandle
+  - type: Item
+    size: Small
+  - type: Sprite
+    layers:
+    - state: m_handle
+      map: ["base"]
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_Buttstock
+  name: buttstock
+  description: Buttstock description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_Buttstock
+  - type: Item
+    size: Small
+  - type: Sprite
+    layers:
+    - state: buttstock
+      map: ["base"]
+
+### Combustion chambers
+# Copper and heat-resistant
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_CopperChamber
+  name: copper chamber
+  description: Copper chamber description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_CopperChamber
+  - type: Sprite
+    layers:
+    - state: c_chamber
+      map: ["base"]
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_HeatChamber
+  name: heat-resistant chamber
+  description: Heat-resistant chamber description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_HeatChamber
+  - type: Sprite
+    layers:
+    - state: p_chamber
+      map: ["base"]
+
+### Electronics
+# Screen
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_CrtScreen
+  name: CRT tube
+  description: CRT tube description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_CrtScreen
+  - type: Sprite
+    layers:
+    - state: crt_screen
+      map: ["base"]
+
+# Board
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_AnalogBoard
+  name: analog board frame
+  description: Analog board frame description.
+  components:
+  - type: Construction
+    graph: OH14_AnalogBoard
+    node: start
+  - type: Sprite
+    layers:
+    - state: analog_board
+      map: ["base"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.InworldSpriteState.State:
+        base:
+          True: {sprite: _OuterHorizons/Objects/Materials/components.rsi}
+          False: {sprite: _OuterHorizons/Objects/Materials/components_inworld.rsi}
+      enum.ConstructionVisuals.Key:
+        enum.ConstructionVisuals.Layer:
+          start: { state: analog_board }
+          frame1: { state: analog_board_2 }
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_AnalogBoardComplete
+  name: analog board
+  description: Analog board description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_AnalogBoardComplete
+  - type: Construction
+    graph: OH14_AnalogBoard
+    node: OH14_AnalogBoardComplete
+  - type: Sprite
+    layers:
+    - state: analog_board_3
+      map: ["base"]
+
+### Motors and their components
+# Copper
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_CopperStator
+  name: copper coil
+  description: Copper coil description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_CopperStator
+  - type: Sprite
+    layers:
+    - state: c_stator
+      map: ["base"]
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_CopperRotor
+  name: copper rotor
+  description: Copper rotor description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_CopperRotor
+  - type: Sprite
+    layers:
+    - state: c_rotor
+      map: ["base"]
+
+# Gold
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_GoldStator
+  name: gold coil
+  description: Gold coil description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_GoldStator
+  - type: Sprite
+    layers:
+    - state: g_stator
+      map: ["base"]
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_GoldRotor
+  name: gold rotor
+  description: Gold rotor description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_GoldRotor
+  - type: Sprite
+    layers:
+    - state: g_rotor
+      map: ["base"]
+
+# Motor
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_Motor
+  name: motor
+  description: Motor description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_Motor
+  - type: Sprite
+    layers:
+    - state: motor
+      map: ["base"]
+
+### Casings
+# Power
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_PowerUnit
+  name: PSU frame
+  description: PSU frame description.
+  components:
+  - type: Construction
+    graph: OH14_PowerUnit
+    node: start
+  - type: Sprite
+    layers:
+    - state: power_unit
+      map: ["base"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.InworldSpriteState.State:
+        base:
+          True: {sprite: _OuterHorizons/Objects/Materials/components.rsi}
+          False: {sprite: _OuterHorizons/Objects/Materials/components_inworld.rsi}
+      enum.ConstructionVisuals.Key:
+        enum.ConstructionVisuals.Layer:
+          start: { state: power_unit }
+          frame1: { state: power_unit_2 }
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_PowerUnitComplete
+  name: power supply unit
+  description: Power supply unit description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_PowerUnitComplete
+  - type: Construction
+    graph: OH14_PowerUnit
+    node: OH14_PowerUnitComplete
+  - type: Sprite
+    layers:
+    - state: power_unit_3
+      map: ["base"]
+
+# Control
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_ControlUnit
+  name: control unit frame
+  description: Control unit frame description.
+  components:
+  - type: Construction
+    graph: OH14_ControlUnit
+    node: start
+  - type: Sprite
+    layers:
+    - state: control_unit
+      map: ["base"]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.InworldSpriteState.State:
+        base:
+          True: {sprite: _OuterHorizons/Objects/Materials/components.rsi}
+          False: {sprite: _OuterHorizons/Objects/Materials/components_inworld.rsi}
+      enum.ConstructionVisuals.Key:
+        enum.ConstructionVisuals.Layer:
+          start: { state: control_unit }
+          frame1: { state: control_unit_2 }
+
+- type: entity
+  parent: OH14_BasicComponents
+  id: OH14_ControlUnitComplete
+  name: control unit
+  description: Control unit description.
+  components:
+  - type: Tag
+    tags:
+    - OH14_ControlUnitComplete
+  - type: Construction
+    graph: OH14_ControlUnit
+    node: OH14_ControlUnitComplete
+  - type: Sprite
+    layers:
+    - state: control_unit_3
+      map: ["base"]

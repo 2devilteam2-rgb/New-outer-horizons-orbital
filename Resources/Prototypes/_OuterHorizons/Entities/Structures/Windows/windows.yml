@@ -1,0 +1,243 @@
+- type: entity
+  parent: [ BaseDeltaPressureGlassQuarter, Window ]
+  id: OH14_BaseWindow
+  categories: [ ForkFiltered ]
+  name: basic window
+  description: Basic window description.
+  components:
+  - type: DamageVisuals
+    thresholds: [5, 10, 20]
+    # damageDivisor: 8
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _OuterHorizons/Structures/Windows/damage.rsi
+  - type: Construction
+    graph: OH14_Window
+    node: OH14_Window
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Windows/basic.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Windows/basic.rsi
+  - type: IconSmooth
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ walls ]
+      base: wall
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: wall
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 80
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          OH14_ShardGlass:
+            min: 0
+            max: 2
+          # OH14_WindowGirder:
+          #   min: 1
+          #   max: 1
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WindowShatter
+          volume: -5
+
+# Reinforced
+
+- type: entity
+  parent: [ BaseDeltaPressureReinforcedGlassQuarter, OH14_BaseWindow ]
+  id: OH14_WindowReinforced
+  name: reinforced window
+  description: Reinforced window description.
+  components:
+  - type: Construction
+    graph: OH14_Window
+    node: OH14_Window
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Windows/reinforced.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Windows/reinforced.rsi
+  - type: IconSmooth
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ walls ]
+      base: wall
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: wall
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 160
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          OH14_ShardGlass:
+            min: 0
+            max: 2
+          # OH14_WindowGirder:
+          #   min: 1
+          #   max: 1
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WindowShatter
+          volume: -5
+
+- type: entity
+  parent: OH14_WindowReinforced
+  id: OH14_WindowReinforcedDiagonal
+  suffix: Diagonal
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Window
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    sprite: _OuterHorizons/Structures/Windows/basic_diagonal.rsi
+    state: state0
+  - type: Tag
+    tags:
+    - Diagonal
+    - Window
+  - type: IconSmooth
+    states:
+    - !type:DiagonalSpriteSmoothing
+      mask: [ walls ]
+      base: state
+    # [upstream] old IconSmooth fields replaced with states
+    # mode: Diagonal
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: state
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Windows/basic_diagonal.rsi
+    state: state0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PolygonShape
+            vertices:
+            - "-0.5,-0.5"
+            - "0.5,0.5"
+            - "0.5,-0.5"
+        mask:
+        - FullTileMask
+        layer:
+        - GlassLayer
+  - type: Airtight
+    noAirWhenFullyAirBlocked: false
+    airBlockedDirection:
+    - South
+    - East
+  - type: DamageVisuals
+    damageOverlay:
+      sprite: Structures/Windows/cracks-diagonal.rsi
+  # - type: Construction
+  #   graph: WindowDiagonal
+  #   node: reinforcedWindowDiagonal
+
+# Shuttle
+
+- type: entity
+  parent: OH14_WindowReinforced
+  id: OH14_WindowShuttle
+  name: shuttle window
+  description: Shuttle window description.
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Windows/shuttle.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Windows/shuttle.rsi
+  - type: IconSmooth
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ walls ]
+      base: wall
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: wall
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          OH14_ShardGlass:
+            min: 0
+            max: 2
+          # OH14_WindowGirder:
+          #   min: 1
+          #   max: 1
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WindowShatter
+          volume: -5
+
+- type: entity
+  parent: OH14_WindowShuttle
+  id: OH14_WindowShuttleDiagonal
+  suffix: Diagonal
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Window
+  components:
+  - type: Sprite
+    drawdepth: WallTops
+    sprite: _OuterHorizons/Structures/Windows/diagonal_shuttle.rsi
+    state: state0
+  - type: Tag
+    tags:
+    - Diagonal
+    - Window
+  - type: IconSmooth
+    states:
+    - !type:DiagonalSpriteSmoothing
+      mask: [ walls ]
+      base: state
+    # [upstream] old IconSmooth fields replaced with states
+    # mode: Diagonal
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: state
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Windows/diagonal_shuttle.rsi
+    state: state0
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PolygonShape
+            vertices:
+            - "-0.5,-0.5"
+            - "0.5,0.5"
+            - "0.5,-0.5"
+        mask:
+        - FullTileMask
+        layer:
+        - GlassLayer
+  - type: Airtight
+    noAirWhenFullyAirBlocked: false
+    airBlockedDirection:
+    - South
+    - East
+  - type: DamageVisuals
+    damageOverlay:
+      sprite: Structures/Windows/cracks-diagonal.rsi
+  # - type: Construction
+  #   graph: WindowDiagonal
+  #   node: reinforcedWindowDiagonal

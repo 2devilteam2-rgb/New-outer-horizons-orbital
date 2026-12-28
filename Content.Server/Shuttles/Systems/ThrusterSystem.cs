@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Server._OuterHorizons.CustomThruster;
 using Content.Server.Audio;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
@@ -177,7 +178,7 @@ public sealed partial class ThrusterSystem : EntitySystem
 
     private void UpdatePowerLoad(Entity<ThrusterComponent> ent, ApcPowerReceiverComponent? apcPowerReceiver = null)
     {
-        if (!Resolve(ent, ref apcPowerReceiver))
+        if (!Resolve(ent, ref apcPowerReceiver, false)) // OH-Changes, добавил false изза конфликта с газовыми движками
             return;
 
         apcPowerReceiver.Load = ent.Comp.BasePowerLoad * GetInertiaThresholdScale(ent);
@@ -332,6 +333,11 @@ public sealed partial class ThrusterSystem : EntitySystem
                     shuttleComponent.LinearThrust[direction] += component.Thrust;
                     DebugTools.Assert(!shuttleComponent.LinearThrusters[direction].Contains(uid));
                     shuttleComponent.LinearThrusters[direction].Add(uid);
+
+                    // OH-Changes-start, bugfix
+                    component.Firing = (shuttleComponent.ThrustDirections & (DirectionFlag) (1 << direction)) != 0;
+                    _appearance.SetData(uid, ThrusterVisualState.Thrusting, component.Firing);
+                    // OH-Changes-end, bugfix
                 }
 
                 // Don't just add / remove the fixture whenever the thruster fires because perf
@@ -418,6 +424,7 @@ public sealed partial class ThrusterSystem : EntitySystem
             return;
 
         component.IsOn = false;
+        component.Firing = false; // OH-Changes, bugfix
 
         // Logger.DebugS("thruster", $"Disabled thruster {uid}");
 
@@ -447,6 +454,7 @@ public sealed partial class ThrusterSystem : EntitySystem
         if (TryComp(uid, out AppearanceComponent? appearance))
         {
             _appearance.SetData(uid, ThrusterVisualState.State, false, appearance);
+            _appearance.SetData(uid, ThrusterVisualState.Thrusting, false, appearance); // OH-Changes, bugfix
         }
 
         if (_light.TryGetLight(uid, out var pointLightComponent))
@@ -470,6 +478,11 @@ public sealed partial class ThrusterSystem : EntitySystem
     {
         if (!component.Enabled)
             return false;
+
+        // OH-Changes-start, pressureThrusters
+        if (TryComp<PressureThrusterComponent>(uid, out var pressureThruster) && !pressureThruster.HasGas)
+            return false;
+        // OH-Changes-end
 
         if (component.LifeStage > ComponentLifeStage.Running)
             return false;

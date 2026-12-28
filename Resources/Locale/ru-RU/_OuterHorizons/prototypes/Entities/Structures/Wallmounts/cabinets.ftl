@@ -1,0 +1,16 @@
+ent-OH14_CabinetExtinguisher = шкаф для огнетушителя
+    .desc = Небольшой настенный шкафчик для огнетушителя.
+ent-OH14_CabinetExtinguisherOpen = шкаф для огнетушителя
+    .desc = Небольшой настенный шкафчик для огнетушителя.
+    .suffix = Открыт
+ent-OH14_CabinetExtinguisherFilled = шкаф для огнетушителя
+    .desc = Небольшой настенный шкафчик для огнетушителя.
+    .suffix = Заполнен
+ent-OH14_CabinetDefibrillator = шкаф для дефиблилятора
+    .desc = Небольшой настенный шкафчик для огнетушителя.
+ent-OH14_CabinetDefibrillatorOpen = шкаф для дефиблилятора
+    .desc = Небольшой настенный шкафчик для огнетушителя.
+    .suffix = Открыт
+ent-OH14_CabinetDefibrillatorFilled = шкаф для дефиблилятора
+    .desc = Небольшой настенный шкафчик для огнетушителя.
+    .suffix = Заполнен

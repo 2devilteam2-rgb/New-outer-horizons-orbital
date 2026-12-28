@@ -1,0 +1,11 @@
+ent-OH14_DoorElectronics = плата шлюза
+    .desc = Плата для настройки доступов к шлюзу.
+ent-OH14_DoorElectronicsSecurity = плата шлюза
+    .desc = Плата для настройки доступов к шлюзу.
+    .suffix = Служба безопасности
+ent-OH14_DoorElectronicsRRE = плата шлюза
+    .desc = Плата для настройки доступов к шлюзу.
+    .suffix = RRE
+ent-OH14_DoorElectronicsUCO = плата шлюза
+    .desc = Плата для настройки доступов к шлюзу.
+    .suffix = UCO

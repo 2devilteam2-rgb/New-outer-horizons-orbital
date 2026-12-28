@@ -1,0 +1,9 @@
+ent-DebugComputerShuttle = _тести
+    .desc = Используется для пилотирования шаттла.
+ent-ThrusterMain = маршевый двигатель
+    .desc = Мощный двигатель для коррекции орбиты. Работает только когда маршевые двигатели включены в консоли шаттла.
+ent-DebugThrusterMain = маршевый двигатель
+    .desc = { "" }
+    .suffix = DEBUG
+ent-OH14_GasAnalyzer = газоанализатор
+    .desc = { "" }

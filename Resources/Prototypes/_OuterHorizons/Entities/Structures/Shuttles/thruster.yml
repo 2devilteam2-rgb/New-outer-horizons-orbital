@@ -1,0 +1,172 @@
+﻿# =============================================================================
+# Base
+# =============================================================================
+
+- type: entity
+  id: OH14_BaseThruster
+  parent: OH14_BaseStructure
+  abstract: true
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: IconSmooth
+    key: walls
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Shuttles/r_thruster.rsi
+    layers:
+    - state: pipe
+      offset: "0, -0.1"
+    - state: base
+      map: ["enum.ThrusterVisualLayers.Base"]
+    - state: thrust
+      map: ["enum.ThrusterVisualLayers.ThrustOn"]
+      shader: unshaded
+      visible: false
+    - state: thrust_burn_unshaded
+      map: ["enum.ThrusterVisualLayers.ThrustingUnshaded"]
+      shader: unshaded
+      visible: false
+  - type: AmbientSound
+    enabled: false
+    range: 10
+    volume: -2
+    sound:
+      path: /Audio/_OuterHorizons/Machines/rokit.ogg
+  - type: Thruster
+    damage:
+      types:
+        Heat: 40
+  - type: InteractionOutline
+  - type: Appearance
+  - type: Damageable
+    damageModifierSet: PlasteelMod
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 175
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+
+- type: entity
+  id: OH14_PressureThruster
+  parent: OH14_BaseThruster
+  abstract: true
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: AtmosDevice
+    joinSystem: true
+  - type: PointLight
+    rotation: 180
+    autoRot: true
+    radius: 8
+    energy: 8
+    color: "#4677ff"
+    offset: "0, 0.2"
+    lightMask: OH14_Light_cone_alt
+    enabled: false
+  - type: PressureThruster
+    inletName: inlet
+  - type: NodeContainer
+    nodes:
+      inlet:
+        !type:PipeNode
+        nodeGroupID: Pipe
+        pipeDirection: South
+        volume: 25
+
+# =============================================================================
+# Basic engine (RCS)
+# =============================================================================
+
+- type: entity
+  id: OH14_ThrusterGeneric
+  name: thruster generic
+  parent: OH14_PressureThruster
+  components:
+  - type: Thruster
+    thrust: 35000
+  - type: PressureThruster
+    pressureConsumption: 1
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Shuttles/r_thruster.rsi
+
+- type: entity
+  id: OH14_ThrusterHeavy
+  name: thruster heavy
+  parent: OH14_PressureThruster
+  components:
+  - type: Thruster
+    thrust: 450
+  - type: PressureThruster
+    pressureConsumption: 50
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Shuttles/o_thruster.rsi
+
+- type: entity
+  id: OH14_ThrusterAdvanced
+  name: thruster advanced
+  parent: OH14_PressureThruster
+  components:
+  - type: Thruster
+    thrust: 250
+  - type: PressureThruster
+    pressureConsumption: 25
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Shuttles/b_thruster.rsi
+
+# =============================================================================
+# Gyroscope
+# =============================================================================
+
+- type: entity
+  id: OH14_Gyroscope
+  parent: OH14_BaseThruster
+  name: gyroscope
+  description: Increases the shuttle's potential angular rotation.
+  components:
+  - type: AmbientSound
+    enabled: false
+    range: 5
+    volume: -8
+    sound:
+      path: /Audio/_OuterHorizons/Machines/rokit.ogg
+  - type: Construction
+    graph: OH14_Gyroscope
+    node: OH14_Gyroscope
+  - type: Sprite
+    # Listen I'm not the biggest fan of the sprite but it was the most appropriate thing I could find.
+    sprite: _OuterHorizons/Structures/Shuttles/gyroscope.rsi
+    snapCardinals: true
+    layers:
+    - state: base
+      map: ["enum.ThrusterVisualLayers.Base"]
+    - state: thrust
+      map: ["enum.ThrusterVisualLayers.ThrustOn"]
+      shader: unshaded
+      visible: false
+    - state: thrust_burn
+      map: [ "enum.ThrusterVisualLayers.Thrusting" ]
+      visible: false
+    - state: thrust_burn_unshaded
+      map: ["enum.ThrusterVisualLayers.ThrustingUnshaded"]
+      shader: unshaded
+      visible: false
+  - type: ApcPowerReceiver
+    powerLoad: 1500
+  - type: ExtensionCableReceiver
+  - type: Thruster
+    thrusterType: Angular
+    requireSpace: false
+    thrust: 35000
+  - type: PointLight
+    radius: 1.3
+    energy: 0.8
+    enabled: false
+    lightMask: ConeSingle
+    autoRot: true
+    offset: "0, 0.1" # shine from the top, not bottom of the computer
+    color: "#4246b3"

@@ -1,0 +1,9 @@
+# - type: microwaveMealRecipe
+#   id: OH14_FoodPotatoLoaded
+#   # [upstream] recipes no longer have a name field
+#   # name: cooked potato recipe
+#   result: OH14_FoodPotatoLoaded
+#   time: 15
+#   group: Savory
+#   solids:
+#     OH14_FoodPotato: 1

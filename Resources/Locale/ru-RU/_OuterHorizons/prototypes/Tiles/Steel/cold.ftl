@@ -1,0 +1,9 @@
+cold-floor = холодный пол
+cold-horizontal-floor = холодный пол с горизонтальным узором
+cold-vertical-floor = холодный пол с вертикальным узором
+cold-mono-floor = холодный монолитный пол
+cold-mini-floor = холодный пол из мелкой плитки
+cold-plastic-floor = холодный пластиковый пол
+cold-diagonal-floor = холодный диагональный пол
+cold-maint-floor = холодный технический пол
+cold-maint-mono-floor = холодный технический монолитный пол

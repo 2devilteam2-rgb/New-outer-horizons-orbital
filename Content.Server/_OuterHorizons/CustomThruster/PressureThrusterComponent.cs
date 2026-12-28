@@ -1,28 +1,29 @@
-﻿using Content.Server.NodeContainer.Nodes;
-using Content.Server.Shuttles.Components;
-using Content.Shared.Atmos;
+﻿namespace Content.Server._OuterHorizons.CustomThruster;
 
-namespace Content.Server._OuterHorizons.CustomThruster;
-
+/// <summary>
+/// Двигатель, работающий от давления газа в трубе. Требует ThrusterComponent и NodeContainer с трубой.
+/// </summary>
 [RegisterComponent]
 public sealed partial class PressureThrusterComponent : Component
 {
     [DataField]
     public string InletName = "inlet";
-    public PipeNode Inlet;
+
+    /// <summary>
+    /// На сколько кПа падает давление в трубе за один выхлоп.
+    /// </summary>
+    [DataField]
+    public float PressureConsumption = 100f;
 
     [DataField]
-    public float PressureСonsumption = 100f;
+    public TimeSpan ExhaustTimeout = TimeSpan.FromSeconds(0.5);
 
-    [ViewVariables(VVAccess.ReadOnly)]
-    public ThrusterComponent ThrusterComponent;
-
-    [ViewVariables(VVAccess.ReadOnly)]
-    public float Pressure => Inlet.Air.Pressure;
+    /// <summary>
+    /// Хватает ли газа в трубе. Без газа двигатель не включается.
+    /// </summary>
+    [ViewVariables]
+    public bool HasGas;
 
     [ViewVariables(VVAccess.ReadWrite)]
     public TimeSpan NextExhaust = TimeSpan.Zero;
-
-    [ViewVariables(VVAccess.ReadWrite)]
-    public TimeSpan ExhaustTimeout = TimeSpan.FromSeconds(0.5);
 }

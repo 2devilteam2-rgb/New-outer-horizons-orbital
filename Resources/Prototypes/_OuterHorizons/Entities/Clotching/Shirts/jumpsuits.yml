@@ -1,0 +1,55 @@
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingJumpsuitUco
+  name: jumpsuit
+  description: Jumpsuit description.
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Jumpsuit/uco.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Jumpsuit/uco.rsi
+
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingJumpsuitAcorp
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Jumpsuit/acorp.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Jumpsuit/acorp.rsi
+
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingJumpsuitXimura
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Jumpsuit/ximura.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Jumpsuit/ximura.rsi
+
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingJumpsuitUCOCommander
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Jumpsuit/uco_comm.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Jumpsuit/uco_comm.rsi
+
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingJumpsuitRRECommander
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Jumpsuit/rre_comm.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Jumpsuit/rre_comm.rsi
+
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingJumpsuitRealXimura
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Jumpsuit/ximura_alt.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Jumpsuit/ximura_alt.rsi

@@ -1,0 +1,51 @@
+- type: guideEntry
+  hidden: false
+  locFilter: "ru-RU"
+  priority: 0
+  id: OH14_Welcome
+  name: Outer Horizons
+  text: "/ServerInfo/_OuterHorizons/Welcome.xml"
+  children:
+  - OH14_GuideShuttles
+  - OH14_GuideLore
+  - OH14_GuideResources
+
+- type: guideEntry
+  hidden: false
+  locFilter: "ru-RU"
+  id: OH14_GuideShuttles
+  name: oh-guideEntry-OH14_GuideShuttles
+  text: "/ServerInfo/_OuterHorizons/Guides/Shuttles.xml"
+
+- type: guideEntry
+  hidden: false
+  locFilter: "ru-RU"
+  id: OH14_GuideResources
+  name: oh-guideEntry-OH14_GuideResources
+  text: "/ServerInfo/_OuterHorizons/Guides/Resources.xml"
+
+# Lore
+
+- type: guideEntry
+  hidden: false
+  locFilter: "ru-RU"
+  id: OH14_GuideLore
+  name: oh-guideEntry-OH14_GuideLore
+  text: "/ServerInfo/_OuterHorizons/Guides/Lore.xml"
+  children:
+  - OH14_GuideCharacter
+  - OH14_GuideCorps
+
+- type: guideEntry
+  hidden: false
+  locFilter: "ru-RU"
+  id: OH14_GuideCharacter
+  name: oh-guideEntry-OH14_GuideCharacter
+  text: "/ServerInfo/_OuterHorizons/Guides/Character.xml"
+
+- type: guideEntry
+  hidden: false
+  locFilter: "ru-RU"
+  id: OH14_GuideCorps
+  name: oh-guideEntry-OH14_GuideCorps
+  text: "/ServerInfo/_OuterHorizons/Guides/Corps.xml"

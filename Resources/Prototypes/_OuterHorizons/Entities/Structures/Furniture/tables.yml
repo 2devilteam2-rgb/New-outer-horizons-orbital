@@ -1,0 +1,125 @@
+- type: entity
+  id: OH14_TableMetal
+  categories: [ ForkFiltered ]
+  parent: TableBase
+  name: table
+  description: Table description.
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Decoration/Tables/generic.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Decoration/Tables/generic.rsi
+    state: full
+  - type: Damageable
+    # [upstream] damageContainer moved to Injurable
+    # damageContainer: StructuralInorganic
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 125
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+          params:
+            volume: -6
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          OH14_SheetIron1:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: IconSmooth
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ metaltable ]
+      base: state_
+    key: metaltable
+    # [upstream] old IconSmooth fields replaced with states
+    # base: state_
+  - type: Construction
+    graph: OH14_Table
+    node: OH14_Table
+
+- type: entity
+  id: OH14_TableMetalAlt
+  parent: OH14_TableMetal
+  name: table
+  suffix: Alternative
+  description: Table description.
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Decoration/Tables/generic_alt.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Decoration/Tables/generic_alt.rsi
+    state: full
+  - type: Construction
+    graph: OH14_Table
+    node: OH14_Table
+
+- type: entity
+  id: OH14_TableFrame
+  categories: [ ForkFiltered ]
+  parent: OH14_BaseStructure
+  name: table frame
+  description: Table frame description.
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: _OuterHorizons/Structures/Decoration/Tables/frame.rsi
+    state: frame
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.40,-0.30,0.40,0.45"
+        density: 80
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+  - type: Damageable
+    # [upstream] damageContainer moved to Injurable
+    # damageContainer: StructuralInorganic
+    damageModifierSet: Metallic
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 25
+      behaviors:
+        - !type:DoActsBehavior
+          acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 5
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+          params:
+            volume: -6
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          OH14_SheetIron1:
+            min: 1
+            max: 1
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: OH14_Table
+    node: TableFrame

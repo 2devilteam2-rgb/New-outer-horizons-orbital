@@ -1,0 +1,82 @@
+- type: entity
+  id: OH14_BaseStructure
+  parent: BaseStructure
+  categories: [ ForkFiltered ]
+  abstract: true
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: MovedByPressure
+  - type: DamageOnHighSpeedImpact
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: TileFrictionModifier
+    modifier: 0.5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 800
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+        - LowImpassable
+
+- type: entity
+  id: OH14_BaseStructureDynamic # This means it is not anchored on spawn
+  parent: [ BaseStructureDynamic, OH14_BaseStructure ]
+  abstract: true
+  components:
+  - type: Anchorable
+
+# For use with yaml composition, so that all wheeled structures can easily be changed.
+- type: entity
+  id: OH14_StructureWheeled
+  abstract: true
+  components:
+    - type: TileFrictionModifier
+      modifier: 0.4
+
+# Wallmount
+
+- type: entity
+  id: OH14_BaseWallmount
+  categories: [ ForkFiltered ]
+  abstract: true
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wallmount
+  components:
+  - type: Anchorable
+    flags:
+    - Anchorable
+  - type: Rotatable
+  - type: Physics
+    canCollide: false
+  - type: Clickable
+  - type: WallMount
+  - type: InteractionOutline
+  - type: Transform
+    anchored: true
+  - type: Tag
+    tags:
+    - Structure
+  - type: Sprite
+    drawdepth: WallMountedItems
+  - type: Pullable
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 5
+        mask:
+        - FullTileMask

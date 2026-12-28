@@ -1,58 +1,58 @@
-# все партиклы в компонентах спавна должны записываться в таком порядке: "id партикла1, id спавна1; id партикла2, id спавна2"
-# т.е. слева партикл, затем запятая, затем прототип спавна справа,  а если типов партиклов должно спавниться несколько, то их надо разделять через ";"
+# all particles in spawn components must be written in this order: "particle id1, spawn id1; particle id2, spawn id2"
+# i.e. particle on the left, then a comma, then the spawn prototype on the right; if several particle types must spawn, separate them with ";"
 
 
-- type: particle  # прототип частицы
+- type: particle  # particle prototype
   id: baseParticle
   sprite:
     sprite: Effects/chemsmoke.rsi
     state: chemsmoke
   damping: 0
-  zindex: 0 # чем выше число, тем позднее будет орисован партикл, следовательно он будет визуально выше того, что было нарисовано до него
+  zindex: 0 # the higher the number, the later the particle is drawn, so it appears above what was drawn before it
   angulardamping: 0
-  animated: true  # при false будет устанавливать текстуру случайного кадра анимации
-  rtv: false   # будет ли партикл повёрнут в направлении движения (спрайт должен быть повёрнут вправо)
+  animated: true  # when false, sets the texture to a random animation frame
+  rtv: false   # whether the particle is rotated towards its movement direction (the sprite must face right)
   lifetime: 1
   rlifetime: 0
   scale: 1
   rscale: 0
-  rbrightness: 0 # слушайным орбазом уменьшает яркость партикла в диапазоне.  типа при rbrightness = 0.5, то яркость партикла может быть от 1, до 1 - 0.5
+  rbrightness: 0 # randomly reduces particle brightness within a range, e.g. with rbrightness = 0.5 brightness can be from 1 to 1 - 0.5
   nvelocity: 0
   navelocity: 0
-  vispossnap: 0 # округление визуального положения
-  visrotsnap: 0 # округление визуального вращения в градусах
-  noiceSpeed: 1 # скорость изменения шума
-  fade:  # градиет изменения прозрачности партикла
-  - 0, 1    # это точки градиента.  дабавлять через  "- x, y"  значение X - положение точки в градиенте от 0 до 1,  Y - значение точки в градиенте (без пределов)
-  scalegrad:  # градиент изменения размеров партикла
+  vispossnap: 0 # rounding of the visual position
+  visrotsnap: 0 # rounding of the visual rotation in degrees
+  noiceSpeed: 1 # noise change speed
+  fade:  # particle transparency gradient
+  - 0, 1    # these are gradient points. add them as "- x, y": X is the point position in the gradient from 0 to 1, Y is the point value (unlimited)
+  scalegrad:  # particle size gradient
   - 0, 1
 
 
 
-# все параметры с "r" в начале - случайное изменение параметра.    при dir = 0   rdir = 5,  то dir может быть случайным числом от -2.5 до 2.5
-# всу параметры с "n" в начале - смягчённое случайное изменение параметра.   максимальное и минимальное значение как у "r", но там плавный переход в течении времени
+# all parameters starting with "r" are a random variation of the parameter. with dir = 0 and rdir = 5, dir can be a random number from -2.5 to 2.5
+# all parameters starting with "n" are a smoothed random variation. min and max are the same as for "r", but with a smooth transition over time
 
-- type: particlespawn  # прототип для спавна частицы
+- type: particlespawn  # prototype for spawning a particle
   id: baseParticleSpawn
   amount: 1
   ramount: 0
-  position: 0, 0  # положение относительно спавнера
+  position: 0, 0  # position relative to the spawner
   rposition: 0, 0
-  dirpos: 0 # положение в направлении dir
-  velocity: 0, 0 # векторное движение партикла
+  dirpos: 0 # position along the dir direction
+  velocity: 0, 0 # particle movement vector
   rvelocity: 0, 0
   rotation: 0
   rrotation: 0
-  local: false # будут ли скорости, позиции, вращения задаваться с учётом вращения камеры
-  avelocity: 0 # скорость вращения  (avelocity   a-velocity   angular velocity)
+  local: false # whether velocities, positions and rotations account for camera rotation
+  avelocity: 0 # rotation speed  (avelocity   a-velocity   angular velocity)
   ravelocity: 0
-  stype: 0 # тип спавна    0 - линейно по направлению    1 - во все стороны    2 - по конусу
-  onlyspeed: false # учитывается только speed, а velocity не учитывается
-  speed: 0 # скорось в направлении dir, при onlyspeed = false - скорость добавляется к velocity
+  stype: 0 # spawn type    0 - linear along the direction    1 - in all directions    2 - in a cone
+  onlyspeed: false # only speed is used, velocity is ignored
+  speed: 0 # speed along dir; when onlyspeed = false, speed is added to velocity
   rspeed: 0
-  dir: 0 # направление в градусах
+  dir: 0 # direction in degrees
   rdir: 0
-  conespread: 45 # угол конуса?  чтобы сделать случайный разброс используй rdir
+  conespread: 45 # cone angle? use rdir to get a random spread
 
 
 

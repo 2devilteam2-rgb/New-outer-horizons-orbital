@@ -1,0 +1,34 @@
+- type: material
+  id: OH14_Panel
+  stackEntity: OH14_Panel1
+  name: oh-material-OH14_Panel
+  icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
+  price: 2
+
+- type: material
+  id: OH14_PanelHeavy
+  stackEntity: OH14_PanelHeavy1
+  name: oh-material-OH14_PanelHeavy
+  icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
+  price: 2
+
+- type: material
+  id: OH14_PanelHeat
+  stackEntity: OH14_PanelHeat1
+  name: oh-material-OH14_PanelHeat
+  icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
+  price: 2
+
+- type: material
+  id: OH14_PanelShuttle
+  stackEntity: OH14_PanelShuttle1
+  name: oh-material-OH14_PanelShuttle
+  icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
+  price: 2
+
+- type: material
+  id: OH14_PanelShuttleHeavy
+  stackEntity: OH14_PanelShuttleHeavy1
+  name: oh-material-OH14_PanelShuttleHeavy
+  icon: { sprite: _OuterHorizons/Objects/Materials/girder.rsi, state: girder_3 }
+  price: 2

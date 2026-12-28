@@ -1,0 +1,31 @@
+- type: entity
+  # parent: [ OH14_DrinkBase, OH14_DrinkVisualsFill ]
+  id: OH14_Bucket
+  name: bucket
+  description: Bucket description.
+  components:
+  - type: GenericVisualizer
+    visuals:
+      enum.InworldSpriteState.State:
+        enum.SolutionContainerLayers.Fill:
+          True: {sprite: _OuterHorizons/Objects/Specific/Janitorial/bucket.rsi}
+          False: {sprite: _OuterHorizons/Objects/Specific/Janitorial/bucket_inworld.rsi}
+        enum.OpenableVisuals.Layer:
+          True: {sprite: _OuterHorizons/Objects/Specific/Janitorial/bucket.rsi}
+          False: {sprite: _OuterHorizons/Objects/Specific/Janitorial/bucket_inworld.rsi}
+  - type: Appearance
+  - type: InworldSprite
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Specific/Janitorial/bucket_inworld.rsi
+    layers:
+    - state: icon
+      map: ["enum.OpenableVisuals.Layer"]
+    - state: fill-1
+      map: ["enum.SolutionContainerLayers.Fill"]
+      visible: false
+  - type: Item
+    sprite: _OuterHorizons/Objects/Specific/Janitorial/bucket.rsi
+    size: Normal
+  - type: Tag
+    tags:
+      - Bucket

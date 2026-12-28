@@ -1,0 +1,292 @@
+- type: entity
+  parent: [ BaseDeltaPressurePlasmaQuarter, BaseWall ]
+  id: OH14_BaseWall
+  categories: [ ForkFiltered ]
+  name: basic wall
+  description: Basic wall description.
+  components:
+  - type: Repairable
+  - type: SpaceGarbage
+  - type: Appearance
+  - type: DamageVisuals
+    thresholds: [5, 10, 20]
+    damageDivisor: 8
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _OuterHorizons/Structures/Walls/damage.rsi
+  - type: MeleeSound
+    soundGroups:
+      Brute:
+        collection: OH14_MetalThud
+  - type: ExaminableDamage
+    messages: OH14_WallMessages
+  - type: Construction
+    graph: OH14_Girder
+    node: OH14_Wall
+  # - type: Tag
+  #   tags:
+  #     - Wall
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Walls/Tan_wall/basic.rsi
+    state: full
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Tan_wall/basic.rsi
+    state: full
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:ChangeConstructionNodeBehavior
+        node: OH14_Girder
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+  - type: IconSmooth
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ walls ]
+      base: wall
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: wall
+
+- type: entity
+  parent: [ BaseDeltaPressureReinforcedGlass, WallDiagonalBase ]
+  id: OH14_WallDiagonal
+  categories: [ ForkFiltered ]
+  name: diagonal wall
+  description: Diagonal wall description.
+  components:
+  - type: SpaceGarbage
+  - type: Sprite
+    drawdepth: Walls
+    sprite: _OuterHorizons/Structures/Walls/Tan_wall/diagonal.rsi
+    state: state0
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Tan_wall/diagonal.rsi
+    state: state0
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 400
+      behaviors:
+        - !type:DoActsBehavior
+          acts: [ "Destruction" ]
+        - !type:PlaySoundBehavior
+          sound:
+            collection: MetalSlam
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:ChangeConstructionNodeBehavior
+        node: OH14_Girder
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+- type: entity
+  parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
+  id: OH14_WallReinforced
+  categories: [ ForkFiltered ]
+  name: reinforced wall
+  components:
+  - type: DamageVisuals
+    thresholds: [5, 10, 20]
+    damageDivisor: 10
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _OuterHorizons/Structures/Walls/damage.rsi
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Walls/Tan_wall/reinforced.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Tan_wall/reinforced.rsi
+    state: full
+  - type: Construction
+    graph: OH14_Girder
+    node: OH14_ReinforcedWall
+  - type: Damageable
+    # [upstream] damageContainer moved to Injurable
+    # damageContainer: StructuralInorganic
+    damageModifierSet: StructuralMetallicStrong
+  - type: Injurable
+    damageContainer: StructuralInorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+    - trigger:
+        !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+      - !type:ChangeConstructionNodeBehavior
+        node: OH14_Girder
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ walls ]
+      base: wall
+    key: walls
+    # [upstream] old IconSmooth fields replaced with states
+    # base: wall
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.ReinforcedWallVisuals.DeconstructionStage:
+        ReinforcedWallVisualLayers.Deconstruction:
+          -1: { visible: false }
+          0: { state: reinf_construct-5, visible: true}
+          1: { state: reinf_construct-4, visible: true}
+          2: { state: reinf_construct-3, visible: true}
+          3: { state: reinf_construct-2, visible: true}
+          4: { state: reinf_construct-1, visible: true}
+          5: { state: reinf_construct-0, visible: true}
+  - type: ReinforcedWallReplacementMarker
+  - type: StaticPrice
+    price: 115
+  - type: RadiationBlocker
+    resistance: 5
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        mask:
+        - FullTileMask
+        layer:
+        - WallLayer
+        density: 2000
+
+- type: entity
+  parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
+  id: OH14_WallShuttle
+  name: shuttle wall
+  components:
+  - type: Construction
+    graph: OH14_Girder
+    node: OH14_WallShuttle
+  - type: DamageVisuals
+    thresholds: [5, 10, 20]
+    damageDivisor: 10
+    trackAllDamage: true
+    damageOverlay:
+      sprite: _OuterHorizons/Structures/Walls/damage.rsi
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/basic.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/basic.rsi
+    state: full
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+    - trigger:
+        !type:DamageTrigger
+        damage: 450
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+      - !type:ChangeConstructionNodeBehavior
+        node: OH14_Girder
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+
+- type: entity
+  parent: OH14_WallShuttle
+  id: OH14_WallShuttleUco
+  suffix: UCO
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/colored_uco.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/colored_uco.rsi
+    state: full
+
+- type: entity
+  parent: OH14_WallDiagonal
+  id: OH14_WallShuttleDiagonal
+  name: diagonal shuttle wall
+  description: Diagonal shuttle wall description.
+  components:
+  - type: Sprite
+    drawdepth: Walls
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/diagonal.rsi
+    state: state0
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/diagonal.rsi
+    state: state0
+
+- type: entity
+  parent: OH14_WallDiagonal
+  id: OH14_WallShuttleDiagonalAlt
+  name: diagonal shuttle wall
+  description: Diagonal shuttle wall description.
+  components:
+  - type: Sprite
+    drawdepth: Walls
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/diagonal_alt.rsi
+    state: state0
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Shuttle_wall/diagonal_alt.rsi
+    state: state0
+
+- type: entity
+  parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
+  id: OH14_WallAluminum
+  name: light wall
+  suffix: DO NOT MAP
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Walls/Light_wall/aluminum.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Light_wall/aluminum.rsi
+    state: full
+
+- type: entity
+  parent: [ BaseDeltaPressurePlasma, OH14_BaseWall ]
+  id: OH14_WallAluminumOrange
+  name: light wall
+  suffix: DO NOT MAP
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Structures/Walls/Light_wall/aluminum_orange.rsi
+  - type: Icon
+    sprite: _OuterHorizons/Structures/Walls/Light_wall/aluminum_orange.rsi
+    state: full

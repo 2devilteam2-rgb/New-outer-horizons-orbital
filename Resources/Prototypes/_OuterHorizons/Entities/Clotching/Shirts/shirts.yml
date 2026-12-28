@@ -1,0 +1,21 @@
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingShirt
+  name: shirt
+  description: Shirt description.
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Shirt/basic.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Shirt/basic.rsi
+
+- type: entity
+  parent: OH14_ClothingShirtBase
+  id: OH14_ClothingTopic
+  name: topic
+  description: Topic description.
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Clothing/Shirt/topic.rsi
+  - type: Clothing
+    sprite: _OuterHorizons/Clothing/Shirt/topic.rsi
