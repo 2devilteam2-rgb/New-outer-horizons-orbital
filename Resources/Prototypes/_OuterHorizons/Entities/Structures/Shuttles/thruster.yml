@@ -64,8 +64,8 @@
     autoRot: true
     radius: 8
     energy: 8
-    color: "#4677ff"
-    offset: "0, 0.2"
+    color: "#7C7694"
+    offset: "0, -0.2"
     lightMask: OH14_Light_cone_alt
     enabled: false
   - type: PressureThruster
@@ -88,9 +88,9 @@
   parent: OH14_PressureThruster
   components:
   - type: Thruster
-    thrust: 35000
+    thrust: 50000
   - type: PressureThruster
-    pressureConsumption: 1
+    pressureConsumption: 25
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/r_thruster.rsi
 
@@ -100,7 +100,8 @@
   parent: OH14_PressureThruster
   components:
   - type: Thruster
-    thrust: 450
+    thrusterType: Main
+    thrust: 200000
   - type: PressureThruster
     pressureConsumption: 50
   - type: Sprite
@@ -112,7 +113,7 @@
   parent: OH14_PressureThruster
   components:
   - type: Thruster
-    thrust: 250
+    thrust: 70000
   - type: PressureThruster
     pressureConsumption: 25
   - type: Sprite
@@ -161,7 +162,7 @@
   - type: Thruster
     thrusterType: Angular
     requireSpace: false
-    thrust: 35000
+    thrust: 200000
   - type: PointLight
     radius: 1.3
     energy: 0.8

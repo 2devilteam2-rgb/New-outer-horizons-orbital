@@ -1,4 +1,5 @@
 using Content.Server.Shuttles.Components;
+using Content.Shared.Shuttles.Components;
 using Content.Shared.Camera;
 using Content.Shared.Gravity;
 using Robust.Shared.Audio;
@@ -157,5 +158,14 @@ public sealed partial class ThrusterSystem
         {
             _shakeAudio.Remove(player);
         }
+    }
+    private void SetThrusterEffects(EntityUid uid, ThrusterComponent component, bool active)
+    {
+        component.EffectsActive = active;
+        _ambient.SetAmbience(uid, active);
+        _appearance.SetData(uid, ThrusterVisualState.State, active);
+
+        if (_light.TryGetLight(uid, out var light))
+            _light.SetEnabled(uid, active, light);
     }
 }
