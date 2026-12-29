@@ -118,7 +118,7 @@
 - type: entity
   parent: OH14_BaseWallRock
   id: OH14_BaseWallStoneOre
-  categories: [ ForkFiltered ]
+  abstract: true
   name: ore-bearing rock
   description: Ore-bearing rock description.
   components:
@@ -130,6 +130,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
   - type: Icon
     sprite: _OuterHorizons/Structures/Walls/Planet/asteroid_ore_rock.rsi
     state: full
@@ -186,6 +187,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
       color: "#94493C"
 
 - type: entity
@@ -222,6 +224,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
       color: "#AF613A"
 
 - type: entity
@@ -258,6 +261,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
       color: "#E0AF41"
 
 - type: entity
@@ -294,6 +298,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
       color: "#8C897D"
 
 - type: entity
@@ -330,6 +335,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
       color: "#6A6870"
 
 - type: entity
@@ -366,6 +372,7 @@
     layers:
     - state: full
     - state: ore
+      shader: unshaded
       color: "#3C6280"
 
 # Ice
@@ -427,3 +434,55 @@
     key: walls
     # [upstream] old IconSmooth fields replaced with states
     # base: wall
+
+# Random
+
+- type: entity
+  id: OH14_RandomWallStoneOre
+  name: ore stone spawner
+  categories: [ ForkFiltered ]
+  parent: MarkerBase
+  components:
+  - type: PlacementReplacement
+    key: walls
+  - type: Sprite
+    sprite: _OuterHorizons/spawn.rsi
+    layers:
+      - sprite: _OuterHorizons/Structures/Walls/Planet/asteroid_stone.rsi
+        state: full
+      - state: red
+  - type: RandomSpawner
+    rarePrototypes:
+    - OH14_BaseWallStone
+    rareChance: 0.9
+    prototypes:
+    - OH14_WallStoneOreIron
+    - OH14_WallStoneOreCopper
+    - OH14_WallStoneOreSilicon
+    - OH14_WallStoneOreCobalt
+
+- type: entity
+  id: OH14_RandomWallRockOre
+  name: ore rock spawner
+  categories: [ ForkFiltered ]
+  parent: MarkerBase
+  components:
+  - type: PlacementReplacement
+    key: walls
+  - type: Sprite
+    sprite: _OuterHorizons/spawn.rsi
+    layers:
+      - sprite: _OuterHorizons/Structures/Walls/Planet/asteroid_rock.rsi
+        state: full
+      - state: red
+  - type: RandomSpawner
+    rarePrototypes:
+    - OH14_BaseWallRock
+    rareChance: 0.8
+    prototypes:
+    - OH14_WallStoneOreIron
+    - OH14_WallStoneOreCopper
+    - OH14_WallStoneOreGold
+    - OH14_WallStoneOrePlatinum
+    - OH14_WallStoneOreSilicon
+    - OH14_WallStoneOreCobalt

@@ -20,7 +20,7 @@
   minPlayers: 0
   stations:
     Dev:
-      stationProto: OH14_StandardStation
+      stationProto: OH14_OrbitalStationWithDirelicts
       components:
         - type: StationNameSetup
           mapNameTemplate: "Dev"

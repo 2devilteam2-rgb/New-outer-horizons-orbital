@@ -198,6 +198,7 @@
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
       state: panel_open
   - type: RadarConsole
+    maxRange: 768
   - type: ActivatableUI
     key: enum.RadarConsoleUiKey.Key
   - type: UserInterface

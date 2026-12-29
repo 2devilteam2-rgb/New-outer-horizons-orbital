@@ -27,3 +27,8 @@ ent-OH14_WallStoneOreCobalt = рудная порода
 ent-OH14_BaseWallIce = ледяная скала
     .desc = Просвечивая фонариком, за ним МОЖЕТ БЫТЬ можно увидеть руду.
     .suffix = Астероид
+
+ent-OH14_BaseWallStoneOre = спавнер плотной каменной породы
+    .desc = Описание.
+ent-SpawnerWallRockOre = спавнер каменной породы
+    .desc = Описание.

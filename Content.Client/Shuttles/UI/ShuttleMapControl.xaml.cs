@@ -69,7 +69,7 @@ public sealed partial class ShuttleMapControl : BaseShuttleControl
     private readonly Dictionary<Color, List<Vector2>> _edges = new();
     private readonly Dictionary<Color, List<(Vector2, string)>> _strings = new();
     private readonly List<ShuttleExclusionObject> _viewportExclusions = new();
-    public ShuttleMapControl() : base(256f, 5120f, 512f)
+    public ShuttleMapControl() : base(256f, 512f, 512f)
     {
         RobustXamlLoader.Load(this);
         _mapSystem = EntManager.System<SharedMapSystem>();
@@ -157,7 +157,7 @@ public sealed partial class ShuttleMapControl : BaseShuttleControl
         var tex = _shuttles.GetTexture(shuttleXform.MapUid.Value);
 
         // Size of the texture in world units.
-        var size = tex.Size * MinimapScale * 1f;
+        var size = tex.Size * MinimapScale * 70f; // OH-Changes, 1 > 70
 
         var position = ScalePosition(new Vector2(-Offset.X, Offset.Y));
         var slowness = 1f;
@@ -371,8 +371,11 @@ public sealed partial class ShuttleMapControl : BaseShuttleControl
             gridRelativePos = gridRelativePos with { Y = -gridRelativePos.Y };
             var gridUiPos = ScalePosition(gridRelativePos);
 
-            var mapObject = GetMapObject(gridRelativePos, Angle.Zero, scalePosition: true);
-            AddMapObject(existingEdges, existingVerts, mapObject);
+            // OH-Changes-start, uiTweaks
+            // var mapObject = GetMapObject(gridRelativePos, Angle.Zero, scalePosition: true);
+            // AddMapObject(existingEdges, existingVerts, mapObject);
+            AddGridMarker(existingEdges, existingVerts, gridRelativePos, gridRot);
+            // OH-Changes-end
 
             // Text
             if (iffComp != null && (iffComp.Flags & IFFFlags.HideLabel) != 0x0)

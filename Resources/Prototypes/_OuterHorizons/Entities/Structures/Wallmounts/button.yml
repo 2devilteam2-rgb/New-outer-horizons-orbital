@@ -1,16 +1,12 @@
 - type: entity
-  parent: BaseWallmountMetallic
+  parent: OH14_BaseWallmount
   id: OH14_ButtonBasic
   name: button
-  categories: [ ForkFiltered ]
   description: Button description.
   components:
   - type: Construction
     graph: OH14_Button
     node: OH14_Button
-  - type: WallMount
-    arc: 175
-  - type: StationAiWhitelist
   - type: Sprite
     drawdepth: SmallObjects
     sprite: _OuterHorizons/Structures/Wallmounts/button.rsi
@@ -29,7 +25,7 @@
     range: 200
   - type: DeviceLinkSource
     ports:
-    - Pressed
+      - Pressed
     # - On
     # - Off
     # - Status
