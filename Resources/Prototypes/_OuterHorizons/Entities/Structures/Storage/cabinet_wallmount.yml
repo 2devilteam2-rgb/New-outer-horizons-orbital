@@ -16,8 +16,8 @@
   - type: Weldable
   - type: Sprite
     drawdepth: WallMountedItems
-    noRot: true
     sprite: _OuterHorizons/Structures/Storage/cabinet_wallmount.rsi
+    offset: "0, -0.18"
     layers:
     - state: basic
     - state: basic_open
