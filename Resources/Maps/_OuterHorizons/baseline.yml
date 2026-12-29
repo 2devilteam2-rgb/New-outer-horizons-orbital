@@ -209,7 +209,7 @@ entities:
     - type: Broadphase
     - type: OccluderTree
     - type: Parallax
-      parallax: OH14_SaturnRings
+      parallax: OH14_Planetoid
     - type: MapLight
       ambientLightColor: "#37524E"
     - type: OrbitalGravity

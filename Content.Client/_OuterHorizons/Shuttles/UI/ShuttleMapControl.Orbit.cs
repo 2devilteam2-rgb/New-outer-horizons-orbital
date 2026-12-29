@@ -132,4 +132,32 @@ public sealed partial class ShuttleMapControl
         handle.DrawCircle(screen, 4f, color);
         handle.DrawString(_font, screen + new Vector2(8f, -8f), $"{name} {distance - grav.MinRadius:0}", color);
     }
+
+    /// <summary>
+    /// Замена меток на глобальной карте
+    /// </summary>
+    private void AddGridMarker(List<Vector2> edges, List<Vector2> verts, Vector2 position, Angle rotation)
+    {
+        var radius = GetMapObjectRadius();
+        var nose = GetMarkerVertex(position, new Vector2(0f, 2f * radius), rotation);
+        var left = GetMarkerVertex(position, new Vector2(-1.2f * radius, -radius), rotation);
+        var right = GetMarkerVertex(position, new Vector2(1.2f * radius, -radius), rotation);
+
+        verts.Add(nose);
+        verts.Add(left);
+        verts.Add(right);
+
+        edges.Add(nose);
+        edges.Add(left);
+        edges.Add(left);
+        edges.Add(right);
+        edges.Add(right);
+        edges.Add(nose);
+    }
+
+    private Vector2 GetMarkerVertex(Vector2 position, Vector2 offset, Angle rotation)
+    {
+        var rotated = rotation.RotateVec(offset);
+        return ScalePosition(position + new Vector2(rotated.X, -rotated.Y));
+    }
 }
