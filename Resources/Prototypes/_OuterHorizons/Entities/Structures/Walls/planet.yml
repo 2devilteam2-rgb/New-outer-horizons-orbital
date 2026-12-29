@@ -438,7 +438,7 @@
 # Random
 
 - type: entity
-  id: OH14_BaseWallStoneOre
+  id: OH14_RandomWallStoneOre
   name: ore stone spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase
@@ -462,7 +462,7 @@
     - OH14_WallStoneOreCobalt
 
 - type: entity
-  id: OH14_SpawnerWallRockOre
+  id: OH14_RandomWallRockOre
   name: ore rock spawner
   categories: [ ForkFiltered ]
   parent: MarkerBase

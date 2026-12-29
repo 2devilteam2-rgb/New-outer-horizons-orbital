@@ -1,5 +1,5 @@
 - type: entity
-  id: OH14_BasicShuttleGun
+  id: OH14_BaseShuttleGun
   parent: OH14_BaseStructure
   name: shittle gun
   abstract: true
@@ -13,12 +13,6 @@
     selectedMode: SemiAuto
     availableModes:
       - SemiAuto
-  - type: Damageable
-    # [upstream] damageContainer moved to Injurable
-    # damageContainer: StructuralInorganic
-    damageModifierSet: Electronic
-  - type: Injurable
-    damageContainer: StructuralInorganic
   - type: DeviceNetwork
     deviceNetId: Wireless
     receiveFrequencyId: BasicDevice
@@ -35,15 +29,13 @@
 
 - type: entity
   id: OH14_ShuttleGunRockets
-  parent: OH14_BasicShuttleGun
+  parent: OH14_BaseShuttleGun
   name: launcher
   description: Launcher description.
   components:
   - type: Airtight
   - type: IconSmooth
     key: walls
-    # [upstream] old IconSmooth fields replaced with states
-    # mode: NoSprite
   - type: Sprite
     sprite: _OuterHorizons/Structures/Shuttles/Cannons/launcher.rsi
     layers:
@@ -87,8 +79,6 @@
     capacity: 2
     soundInsert:
       path: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
-  - type: Machine
-    board: ShuttleGunFriendshipCircuitboard
   - type: MagazineVisuals
     magState: mag
     steps: 3

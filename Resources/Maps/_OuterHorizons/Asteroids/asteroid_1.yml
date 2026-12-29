@@ -59,7 +59,7 @@ entities:
       data:
         chunkSize: 4
     - type: GasTileOverlay
-- proto: OH14_SpawnerWallRockOre
+- proto: OH14_RandomWallRockOre
   entities:
   - uid: 64
     components:
@@ -276,7 +276,7 @@ entities:
     - type: Transform
       parent: 1
       pos: 4.5,-1.5
-- proto: OH14_BaseWallStoneOre
+- proto: OH14_RandomWallStoneOre
   entities:
   - uid: 2
     components:

@@ -10,6 +10,10 @@
       - state: projectile
       - state: projectile_unshaded
         shader: unshaded
+  - type: ShuttleRadarTriangle
+    color: "#ff4040"
+    size: 5
+  - type: OrbitalBody
   - type: ExplodeOnTrigger
   - type: Explosive
     explosionType: Default
