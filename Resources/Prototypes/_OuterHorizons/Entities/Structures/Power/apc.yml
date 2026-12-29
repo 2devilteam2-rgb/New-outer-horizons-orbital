@@ -17,7 +17,7 @@
   - type: Sprite
     drawdepth: WallMountedItems
     sprite: _OuterHorizons/Structures/Power/apc.rsi
-    offset: "0, -0.1"
+    offset: "0, -0.09"
     layers:
     - state: base
     - state: display_charging

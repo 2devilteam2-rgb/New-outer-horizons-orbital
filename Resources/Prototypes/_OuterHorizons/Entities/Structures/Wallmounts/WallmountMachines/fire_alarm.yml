@@ -63,6 +63,7 @@
     boardName: wires-board-name-firealarm
     layoutId: FireAlarm
   - type: Sprite
+    offset: "0, -0.06"
     sprite: _OuterHorizons/Structures/Wallmounts/air_monitors.rsi
     layers:
     - state: fire
