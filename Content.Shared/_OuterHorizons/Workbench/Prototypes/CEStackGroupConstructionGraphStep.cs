@@ -19,9 +19,6 @@ public sealed partial class CEStackGroupConstructionGraphStep : EntityInsertCons
     [DataField]
     public ProtoId<CEStackGroupPrototype> StackGroup = default!;
 
-    [DataField]
-    public int Amount = 1;
-
     public override void DoExamine(ExaminedEvent examinedEvent)
     {
         var group = IoCManager.Resolve<IPrototypeManager>().Index(StackGroup);

@@ -15,8 +15,8 @@ namespace Content.Client._OuterHorizons.Workbench;
 [GenerateTypedNameReferences]
 public sealed partial class CEWorkbenchRequirementControl : Control
 {
-    [Dependency] private readonly IEntityManager _entity = default!;
-    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private IEntityManager _entity = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
 
     private readonly SpriteSystem _sprite;
 
@@ -30,7 +30,7 @@ public sealed partial class CEWorkbenchRequirementControl : Control
 
     public CEWorkbenchRequirementControl(CEWorkbenchCraftRequirement requirement) : this()
     {
-        Name.Text = requirement.GetRequirementTitle(_proto);
+        RequirementName.Text = requirement.GetRequirementTitle(_proto);
 
         var texture = requirement.GetRequirementTexture(_proto);
         if (texture is not null)

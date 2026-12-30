@@ -26,7 +26,7 @@ public sealed partial class ParticleSystem : EntitySystem
     private ParticleOverlaySystem? _overlay;
     private ParticleBelowOverlaySystem? _overlayBelow;
 
-    private int frame;
+    // private int frame;
 
     public override void Initialize()
     {

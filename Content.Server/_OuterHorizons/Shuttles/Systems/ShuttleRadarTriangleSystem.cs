@@ -7,9 +7,9 @@ namespace Content.Server._OuterHorizons.Shuttles;
 /// Делает сущности с <see cref="ShuttleRadarTriangleComponent"/> видимыми всем клиентам,
 /// чтобы их маркеры отображались на радаре вне обычного радиуса PVS.
 /// </summary>
-public sealed class ShuttleRadarTriangleSystem : EntitySystem
+public sealed partial class ShuttleRadarTriangleSystem : EntitySystem
 {
-    [Dependency] private readonly PvsOverrideSystem _pvsOverride = default!;
+    [Dependency] private PvsOverrideSystem _pvsOverride = default!;
 
     public override void Initialize()
     {
