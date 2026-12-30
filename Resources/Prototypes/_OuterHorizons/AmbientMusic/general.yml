@@ -1,0 +1,61 @@
+- type: ambientMusic
+  id: OH14_General
+  sound:
+    params:
+      volume: -5
+    collection: OH14_AmbienceGeneral
+  interruptable: true
+
+- type: ambientMusic
+  id: OH14_Staton
+  sound:
+    params:
+      volume: -5
+    collection: OH14_AmbienceStation
+  fadeIn: true
+  interruptable: true
+  priority: 2
+  conditions:
+  - !type:OnStationGridCondition
+
+- type: ambientMusic
+  id: OH14_Docked
+  sound:
+    params:
+      volume: -5
+    collection: OH14_AmbienceDocked
+  interruptable: true
+  priority: 3
+  conditions:
+  - !type:OnDockedGridCondition
+
+# SoundColletions
+
+- type: soundCollection
+  id: OH14_AmbienceGeneral
+  files:
+    - /Audio/_OuterHorizons/Soundtracks/AmongTheRocks.ogg
+    - /Audio/_OuterHorizons/Soundtracks/EVA.ogg
+    - /Audio/_OuterHorizons/Soundtracks/Echoes.ogg
+    - /Audio/_OuterHorizons/Soundtracks/Expedition15.ogg
+    - /Audio/_OuterHorizons/Soundtracks/FarAway.ogg
+    - /Audio/_OuterHorizons/Soundtracks/FurtherAway.ogg
+    - /Audio/_OuterHorizons/Soundtracks/Laythe.ogg
+    - /Audio/_OuterHorizons/Soundtracks/Rendezvous.ogg
+    - /Audio/_OuterHorizons/Soundtracks/NewHorizons.ogg
+
+- type: soundCollection
+  id: OH14_AmbienceStation
+  files:
+    - /Audio/_OuterHorizons/Soundtracks/Beyond.ogg
+    - /Audio/_OuterHorizons/Soundtracks/ModuleSpirit.ogg
+    - /Audio/_OuterHorizons/Soundtracks/Infinity.ogg
+    - /Audio/_OuterHorizons/Soundtracks/FarAway.ogg
+    - /Audio/_OuterHorizons/Soundtracks/FurtherAway.ogg
+
+- type: soundCollection
+  id: OH14_AmbienceDocked
+  files:
+    - /Audio/_OuterHorizons/Soundtracks/Infinity.ogg
+    - /Audio/_OuterHorizons/Soundtracks/FarAway.ogg
+    - /Audio/_OuterHorizons/Soundtracks/FurtherAway.ogg
