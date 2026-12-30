@@ -16,7 +16,7 @@
   - type: RandomSpawner
     prototypes:
     - OH14_StorageCanister
-    - OH14_HydrogenCanister
+    # - OH14_HydrogenCanister
     - OH14_AirCanister
     - OH14_OxygenCanister
     - OH14_NitrogenCanister

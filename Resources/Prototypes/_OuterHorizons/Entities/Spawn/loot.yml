@@ -268,9 +268,9 @@
         state: icon
   - type: RandomSpawner
     prototypes:
-    - OH14_DrinkCup
+    # - OH14_DrinkCup
     - OH14_BottlePlasticWater
-    - OH14_DrinkBottleKvas
+    # - OH14_DrinkBottleKvas
     - OH14_BottlePlasticWaterFilled
     - OH14_BottlePlasticKvasFilled
     offset: 0.1

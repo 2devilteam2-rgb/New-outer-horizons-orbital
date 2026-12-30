@@ -1231,3 +1231,6 @@ OH14_DrinkBottleWater: OH14_BottlePlasticWater
 OH14_DrinkBottleWaterFull: OH14_BottlePlasticWaterFilled
 
 OH14_BaseWallStoneOre: OH14_BaseWallRock
+
+OH14_DrinkCup: null
+OH14_HydrogenCanister: null
