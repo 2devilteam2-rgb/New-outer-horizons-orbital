@@ -15,7 +15,7 @@
 - type: startingGear
   id: OH14_Baseline
   equipment:
-    jumpsuit: OH14_ClothingPants
+    jumpsuit: OH14_ClothingJumpsuitRealXimura
     # pants: OH14_ClothingPantsBase
     back: OH14_ClothingBackpackBase
     shoes: OH14_ClothingShoesBase

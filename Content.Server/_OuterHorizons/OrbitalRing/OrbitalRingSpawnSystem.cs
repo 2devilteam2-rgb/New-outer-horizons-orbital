@@ -1,9 +1,11 @@
+using System.Diagnostics;
 using System.Linq;
 using System.Numerics;
 using Content.Server.Shuttles.Systems;
 using Content.Server.Station.Events;
 using Content.Server.Station.Systems;
 using Content.Shared.CCVar;
+using Content.Shared.GameTicking;
 using Content.Shared.Salvage;
 using Content.Shared.Shuttles.Components;
 using Robust.Shared.Configuration;
@@ -28,10 +30,19 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
     [Dependency] private ShuttleSystem _shuttle = default!;
     [Dependency] private SharedSalvageSystem _salvage = default!;
 
+    // Maps that already got their ring this round.
+    private readonly HashSet<MapId> _filledMaps = new();
+
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<OrbitalRingSpawnComponent, StationPostInitEvent>(OnStationPostInit);
+        SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundRestart);
+    }
+
+    private void OnRoundRestart(RoundRestartCleanupEvent ev)
+    {
+        _filledMaps.Clear();
     }
 
     private void OnStationPostInit(Entity<OrbitalRingSpawnComponent> ent, ref StationPostInitEvent args)
@@ -44,6 +55,14 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
             return;
 
         var mapId = Transform(stationGrid.Value).MapID;
+
+        // Stations can be added mid-round (e.g. when a player joins), the ring must not be spawned again.
+        if (!_filledMaps.Add(mapId))
+            return;
+
+        var stopwatch = Stopwatch.StartNew();
+        var occupied = GetGridPositions(mapId);
+        var before = occupied.Count;
 
         foreach (var (id, group) in ent.Comp.Groups)
         {
@@ -58,14 +77,20 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
 
             for (var i = 0; i < count; i++)
             {
-                SpawnGrid(ent, group, mapId);
+                SpawnGrid(ent, group, mapId, occupied);
             }
         }
+
+        Log.Info($"Orbital ring: spawned {occupied.Count - before} grids in {stopwatch.Elapsed.TotalMilliseconds:F0} ms");
     }
 
-    private void SpawnGrid(Entity<OrbitalRingSpawnComponent> station, OrbitalRingSpawnGroup group, MapId mapId)
+    private void SpawnGrid(
+        Entity<OrbitalRingSpawnComponent> station,
+        OrbitalRingSpawnGroup group,
+        MapId mapId,
+        List<Vector2> occupied)
     {
-        if (!TryFindPosition(station.Comp.Center, group, mapId, out var position))
+        if (!TryFindPosition(station.Comp.Center, group, occupied, out var position))
         {
             Log.Warning("Orbital ring: no free position, grid skipped");
             return;
@@ -79,6 +104,7 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
         }
 
         var uid = grid.Value.Owner;
+        occupied.Add(position);
 
         if (group.NameGrid)
             _metadata.SetEntityName(uid, path.FilenameWithoutExtension);
@@ -101,7 +127,7 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
         // TODO: move your initCircular call here from OrbitalRingRuleSystem.
     }
 
-    private bool TryFindPosition(Vector2 center, OrbitalRingSpawnGroup group, MapId mapId, out Vector2 position)
+    private bool TryFindPosition(Vector2 center, OrbitalRingSpawnGroup group, List<Vector2> occupied, out Vector2 position)
     {
         var inner = group.InnerRadius * group.InnerRadius;
         var outer = group.OuterRadius * group.OuterRadius;
@@ -112,7 +138,7 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
             var radius = MathF.Sqrt(inner + (outer - inner) * _random.NextFloat());
             position = center + _random.NextAngle().ToVec() * radius;
 
-            if (IsFree(mapId, position, group.MinDistance))
+            if (IsFree(occupied, position, group.MinDistance))
                 return true;
         }
 
@@ -120,13 +146,24 @@ public sealed partial class OrbitalRingSpawnSystem : EntitySystem
         return false;
     }
 
-    private bool IsFree(MapId mapId, Vector2 position, float distance)
+    private List<Vector2> GetGridPositions(MapId mapId)
     {
+        var positions = new List<Vector2>();
         var query = EntityQueryEnumerator<MapGridComponent, TransformComponent>();
         while (query.MoveNext(out _, out _, out var xform))
         {
-            if (xform.MapID == mapId &&
-                Vector2.DistanceSquared(_transform.GetWorldPosition(xform), position) < distance * distance)
+            if (xform.MapID == mapId)
+                positions.Add(_transform.GetWorldPosition(xform));
+        }
+
+        return positions;
+    }
+
+    private static bool IsFree(List<Vector2> occupied, Vector2 position, float distance)
+    {
+        foreach (var other in occupied)
+        {
+            if (Vector2.DistanceSquared(other, position) < distance * distance)
                 return false;
         }
 

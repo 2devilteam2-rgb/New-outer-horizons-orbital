@@ -82,10 +82,10 @@
       center: 500,500
       groups:
         ruins:
-          innerRadius: 1500
-          outerRadius: 1650
-          minCount: 60
-          maxCount: 60
+          innerRadius: 2300
+          outerRadius: 2350
+          minCount: 100
+          maxCount: 100
           paths:
           - /Maps/_OuterHorizons/Asteroids/asteroid_1.yml
           - /Maps/_OuterHorizons/Asteroids/asteroid_2.yml
