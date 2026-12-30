@@ -84,8 +84,8 @@
         ruins:
           innerRadius: 2300
           outerRadius: 2350
-          minCount: 30
-          maxCount: 30
+          minCount: 100
+          maxCount: 100
           paths:
           - /Maps/_OuterHorizons/Asteroids/asteroid_1.yml
           - /Maps/_OuterHorizons/Asteroids/asteroid_2.yml
