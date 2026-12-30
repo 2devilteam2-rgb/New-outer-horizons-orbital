@@ -4,7 +4,7 @@
     params:
       volume: -12
     collection: AmbienceMedical
-  priority: 3
+  priority: 20 # OH-Changes, 3
   allowRepeat: false
   conditions:
   - !type:NearbyComponentsCondition
@@ -19,7 +19,7 @@
     params:
       volume: -12
     collection: AmbienceEngineering
-  priority: 3
+  priority: 20 # OH-Changes, 3
   conditions:
   - !type:NearbyComponentsCondition
     components:

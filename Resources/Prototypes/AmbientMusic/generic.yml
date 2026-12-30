@@ -5,6 +5,7 @@
     params:
       volume: -12
     collection: AmbienceGeneral
+  priority: 20 # OH-Changes
 
 - type: ambientMusic
   id: SpookyFog
@@ -12,7 +13,7 @@
     params:
       volume: -12
     collection: AmbienceSpookyFog
-  priority: 5
+  priority: 20 # OH-Changes, 5
   conditions:
   - !type:NearbyEntitiesCondition
     count: 5
@@ -27,7 +28,7 @@
     params:
       volume: -12
     collection: AmbienceHoly
-  priority: 4
+  priority: 20 # OH-Changes, 4
   conditions:
   - !type:NearbyComponentsCondition
     anchored: true

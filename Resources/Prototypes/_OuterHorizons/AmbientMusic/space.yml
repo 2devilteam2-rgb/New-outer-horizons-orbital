@@ -1,0 +1,17 @@
+- type: ambientMusic
+  id: OH14_Overspeed
+  sound:
+    params:
+      volume: -5
+    collection: OH14_Overspeed
+  interruptable: true
+  priority: 1
+  conditions:
+  - !type:OnOverspeedGridCondition
+
+# SoundColletions
+
+- type: soundCollection
+  id: OH14_Overspeed
+  files:
+    - /Audio/_OuterHorizons/Soundtracks/RedPlanet.ogg
