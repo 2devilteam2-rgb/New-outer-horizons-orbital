@@ -1,0 +1,6 @@
+- type: soundCollection
+  id: OH14_BarbellBenchRep
+  files:
+    - /Audio/_OuterHorizons/BarbellBench/sound_for_barbell_1.ogg
+    - /Audio/_OuterHorizons/BarbellBench/sound_for_barbell_2.ogg
+    - /Audio/_OuterHorizons/BarbellBench/sound_for_barbell_3.ogg

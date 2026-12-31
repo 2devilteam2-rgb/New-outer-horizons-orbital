@@ -1,0 +1,65 @@
+- type: entity
+  abstract: true
+  id: OH14_BarbellBase
+  parent: BaseItem
+  components:
+  - type: Sprite
+    sprite: _OuterHorizons/Objects/Fun/barbell.rsi
+    state: icon
+  - type: Item
+    size: Huge
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.55,-0.12,0.55,0.12"
+        density: 20
+        mask:
+        - ItemMask
+  - type: Tag
+    tags:
+    - OH14_BarbellAttachment
+  - type: BarbellLift
+    staminaCost: 15
+    overlayRsi: _OuterHorizons/Objects/Fun/barbell.rsi
+  - type: TrainingEquipment
+    maxCreditPerAction: 10
+    firstActionCredit: 3
+    tiers:
+    - time: 900
+      staminaBonus: 0.1
+      unarmedDamageBonus: 0.05
+      pullDensityReduction: 0.4
+    - time: 1800
+      staminaBonus: 0.2
+      unarmedDamageBonus: 0.1
+      pullDensityReduction: 0.7
+  - type: MultiHandedItem
+    handsNeeded: 2
+  - type: HeldSpeedModifier
+    walkModifier: 0.6
+    sprintModifier: 0.6
+  - type: UseDelay
+    delay: 1
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - back
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 500
+  - type: Construction
+    graph: OH14_Barbell
+    node: barbell
+
+- type: entity
+  parent: OH14_BarbellBase
+  id: OH14_Barbell
+  name: barbell
+  description: A heavy barbell for bench pressing. Can be attached to a barbell bench.

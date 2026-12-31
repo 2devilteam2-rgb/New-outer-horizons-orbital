@@ -1,0 +1,15 @@
+- type: entity
+  parent: BaseAction
+  id: OH14_ActionBarbellBenchPerformRep
+  name: Perform rep
+  description: Perform one rep on the barbell bench.
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+    useDelay: 3.0
+  - type: Sprite
+    sprite: _OuterHorizons/Interface/Actions/barbell-lift.rsi
+    layers:
+    - state: icon
+  - type: InstantAction
+    event: !type:BarbellBenchPerformRepEvent

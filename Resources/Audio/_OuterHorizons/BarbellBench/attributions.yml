@@ -1,0 +1,4 @@
+- files: ["sound_for_barbell_1.ogg", "sound_for_barbell_2.ogg", "sound_for_barbell_3.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Ported from TA_White (https://github.com/2devilteam2-rgb/TA_White), originally from Adventure Time SS14 / ADT. ADT ships unspecified assets as CC-BY-SA-3.0."
+  source: "https://github.com/2devilteam2-rgb/TA_White/tree/master/Resources/Audio/ADT/Furniture/barbell"

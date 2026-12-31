@@ -476,6 +476,13 @@ public abstract partial class SharedStaminaSystem : EntitySystem
             return;
         }
 
+        // OH-Changes-start, barbell bench pin
+        var ev = new Content.Shared._OuterHorizons.BarbellBench.BeforeStaminaCritEvent();
+        RaiseLocalEvent(uid, ref ev);
+        if (ev.Cancelled)
+            return;
+        // OH-Changes-end
+
         component.Critical = true;
         component.StaminaDamage = component.CritThreshold;
 
@@ -489,7 +496,8 @@ public abstract partial class SharedStaminaSystem : EntitySystem
         _adminLogger.Add(LogType.Stamina, LogImpact.Medium, $"{ToPrettyString(uid):user} entered stamina crit");
     }
 
-    private void ExitStamCrit(EntityUid uid, StaminaComponent? component = null)
+    // OH-Changes: public so the barbell bench can release a pinned lifter from stamina crit.
+    public void ExitStamCrit(EntityUid uid, StaminaComponent? component = null)
     {
         if (!Resolve(uid, ref component) ||
             !component.Critical)
