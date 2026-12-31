@@ -1,0 +1,9 @@
+oh14-aslot-barbell = Штанга
+barbell-bench-pinned = Вас придавило штангой! Вы не можете встать, зовите на помощь!
+barbell-bench-cannot-unbuckle = Вы слишком выдохлись! Вам нужна помощь, чтобы встать!
+barbell-bench-recovered = Вы восстановили достаточно сил, чтобы встать!
+barbell-bench-strength-increased = Вы чувствуете себя сильнее, чем обычно.
+oh14-barbell-lift-emote = { $name } поднимает штангу.
+oh14-barbell-lift-emote-self = Вы поднимаете штангу.
+action-name-barbell-bench-perform-rep = Жать штангу
+action-desc-barbell-bench-perform-rep = Выполнить один повтор на скамье для жима.

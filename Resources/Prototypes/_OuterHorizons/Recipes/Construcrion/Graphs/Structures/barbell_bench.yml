@@ -1,0 +1,77 @@
+- type: constructionGraph
+  id: OH14_BarbellBench
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: barbellbench
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: Steel
+              amount: 10
+              doAfter: 5
+
+    - node: barbellbench
+      entity: OH14_BarbellBench
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: SheetSteel1
+              amount: 10
+            - !type:DeleteEntity {}
+          steps:
+            - tool: Prying
+              doAfter: 5
+
+- type: constructionGraph
+  id: OH14_BarbellChair
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: barbellchair
+          steps:
+            - material: Steel
+              amount: 2
+              doAfter: 1
+
+    - node: barbellchair
+      entity: OH14_BarbellChair
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: SheetSteel1
+              amount: 2
+          steps:
+            - tool: Screwing
+              doAfter: 2
+
+# TA_White had no craft recipe for the barbell itself.
+# 5 steel matches PhysicalComposition Steel: 500 so the feature is obtainable in-game.
+- type: constructionGraph
+  id: OH14_Barbell
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: barbell
+          steps:
+            - material: Steel
+              amount: 5
+              doAfter: 4
+
+    - node: barbell
+      entity: OH14_Barbell
+      edges:
+        - to: start
+          completed:
+            - !type:SpawnPrototype
+              prototype: SheetSteel1
+              amount: 5
+          steps:
+            - tool: Welding
+              doAfter: 4

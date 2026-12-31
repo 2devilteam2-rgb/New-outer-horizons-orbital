@@ -1,0 +1,39 @@
+- type: construction
+  name: construction-name-oh14-barbell-bench
+  id: OH14_BarbellBenchRecipe
+  description: construction-desc-oh14-barbell-bench
+  graph: OH14_BarbellBench
+  startNode: start
+  targetNode: barbellbench
+  category: construction-category-furniture
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  name: construction-name-oh14-barbell-chair
+  id: OH14_BarbellChairRecipe
+  graph: OH14_BarbellChair
+  startNode: start
+  targetNode: barbellchair
+  category: construction-category-furniture
+  description: construction-desc-oh14-barbell-chair
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+    - !type:TileNotBlocked
+
+- type: construction
+  name: construction-name-oh14-barbell
+  id: OH14_BarbellRecipe
+  description: construction-desc-oh14-barbell
+  graph: OH14_Barbell
+  startNode: start
+  targetNode: barbell
+  category: construction-category-furniture
+  objectType: Item
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false

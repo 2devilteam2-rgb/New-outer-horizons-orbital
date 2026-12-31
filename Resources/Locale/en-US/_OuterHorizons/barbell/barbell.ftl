@@ -1,0 +1,9 @@
+oh14-aslot-barbell = Barbell
+barbell-bench-pinned = The barbell is pinning you down! You cannot get up. Call for help!
+barbell-bench-cannot-unbuckle = You are too exhausted! You need help to get up!
+barbell-bench-recovered = You recovered enough strength to get up!
+barbell-bench-strength-increased = You feel stronger than usual.
+oh14-barbell-lift-emote = { $name } lifts the barbell.
+oh14-barbell-lift-emote-self = You lift the barbell.
+action-name-barbell-bench-perform-rep = Bench press
+action-desc-barbell-bench-perform-rep = Perform one rep on the barbell bench.
