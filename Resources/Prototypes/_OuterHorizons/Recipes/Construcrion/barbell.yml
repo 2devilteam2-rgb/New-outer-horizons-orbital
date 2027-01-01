@@ -1,4 +1,5 @@
 - type: construction
+  hide: false
   name: construction-name-oh14-barbell-bench
   id: OH14_BarbellBenchRecipe
   description: construction-desc-oh14-barbell-bench
@@ -13,6 +14,7 @@
     - !type:TileNotBlocked
 
 - type: construction
+  hide: false
   name: construction-name-oh14-barbell-chair
   id: OH14_BarbellChairRecipe
   graph: OH14_BarbellChair
@@ -27,6 +29,7 @@
     - !type:TileNotBlocked
 
 - type: construction
+  hide: false
   name: construction-name-oh14-barbell
   id: OH14_BarbellRecipe
   description: construction-desc-oh14-barbell
