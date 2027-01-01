@@ -6,7 +6,7 @@ namespace Content.Shared._OuterHorizons.WeightStation;
 /// Round-persistent lifting progress stored on a humanoid.
 /// Multiplier starts at 1 and is capped by <see cref="MaxMultiplier"/>.
 /// </summary>
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState(true)]
 public sealed partial class OH14_FitnessComponent : Component
 {
     [DataField, AutoNetworkedField, ViewVariables(VVAccess.ReadWrite)]
