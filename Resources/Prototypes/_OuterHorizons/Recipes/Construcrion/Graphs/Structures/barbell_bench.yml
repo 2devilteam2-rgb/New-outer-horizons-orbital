@@ -10,7 +10,7 @@
               southRotation: true
           steps:
             - material: Steel
-              amount: 10
+              amount: 5
               doAfter: 5
 
     - node: barbellbench
@@ -20,7 +20,7 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetSteel1
-              amount: 10
+              amount: 5
             - !type:DeleteEntity {}
           steps:
             - tool: Prying
@@ -35,7 +35,7 @@
         - to: barbellchair
           steps:
             - material: Steel
-              amount: 2
+              amount: 4
               doAfter: 1
 
     - node: barbellchair
@@ -45,13 +45,12 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetSteel1
-              amount: 2
+              amount: 4
+            - !type:DeleteEntity {}
           steps:
             - tool: Screwing
               doAfter: 2
 
-# TA_White had no craft recipe for the barbell itself.
-# 5 steel matches PhysicalComposition Steel: 500 so the feature is obtainable in-game.
 - type: constructionGraph
   id: OH14_Barbell
   start: start
@@ -61,7 +60,7 @@
         - to: barbell
           steps:
             - material: Steel
-              amount: 5
+              amount: 3
               doAfter: 4
 
     - node: barbell
@@ -71,7 +70,8 @@
           completed:
             - !type:SpawnPrototype
               prototype: SheetSteel1
-              amount: 5
+              amount: 3
+            - !type:DeleteEntity {}
           steps:
             - tool: Welding
               doAfter: 4

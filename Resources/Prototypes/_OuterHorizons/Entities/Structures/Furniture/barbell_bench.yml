@@ -1,5 +1,4 @@
-# Barbell bench, chair, and barbell ported from TA_White / ADT.
-# Sprites are copied byte-for-byte from TA_White.
+# Barbell bench and chair. Sprites: CC-BY-SA-3.0, Made by prazat911 (discord) for ADT.
 
 - type: entity
   abstract: true
@@ -9,15 +8,19 @@
   - type: Sprite
     noRot: true
     drawdepth: HighFloorObjects
-  - type: BarbellBench
+  - type: OH14_WeightStation
+    slotId: oh14-aslot-barbell
     overlayPrototype: OH14_BarbellBenchOverlayVisual
-    barbellSlotId: oh14-aslot-barbell
-    repSoundCollection: OH14_BarbellBenchRep
-    repSoundMaxDistance: 6
-  - type: BarbellBenchVisuals
-    attachedState: barbell-overlay-up
-    overlayBaseState: barbell-overlay-up
-    overlayRepFlickState: barbell-up
+    overlayRsi: /Textures/_OuterHorizons/Objects/Fun/barbell.rsi
+    restState: barbell-overlay-up
+    liftState: barbell-up
+    liftDuration: 3
+    staminaCost: 15
+    progressPerRep: 0.01
+    maxMultiplier: 1.6
+    liftSound:
+      collection: OH14_BarbellBenchRep
+    liftSoundMaxDistance: 6
   - type: Appearance
   - type: ItemSlots
     slots:
@@ -86,6 +89,7 @@
   id: OH14_BarbellBench
   name: barbell bench
   description: A bench for bench pressing. You can attach a barbell to it.
+  categories: [ ForkFiltered ]
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Furniture/barbell_bench.rsi
@@ -121,6 +125,7 @@
   id: OH14_BarbellChair
   parent: ChairBase
   description: A chair you can hang a barbell on.
+  categories: [ ForkFiltered ]
   placement:
     mode: SnapgridCenter
   components:
@@ -132,15 +137,19 @@
     - state: barbell-chair
       map: ["oh14-aslot-barbell"]
       visible: false
-  - type: BarbellBench
+  - type: OH14_WeightStation
+    slotId: oh14-aslot-barbell
     overlayPrototype: OH14_BarbellBenchOverlayVisual
-    barbellSlotId: oh14-aslot-barbell
-    repSoundCollection: OH14_BarbellBenchRep
-    repSoundMaxDistance: 6
-  - type: BarbellBenchVisuals
-    attachedState: barbell_chair-overlay
-    overlayBaseState: barbell_chair-overlay
-    overlayRepFlickState: barbell-raises-overlay
+    overlayRsi: /Textures/_OuterHorizons/Objects/Fun/barbell.rsi
+    restState: barbell_chair-overlay
+    liftState: barbell-raises-overlay
+    liftDuration: 1.5
+    staminaCost: 15
+    progressPerRep: 0.01
+    maxMultiplier: 1.6
+    liftSound:
+      collection: OH14_BarbellBenchRep
+    liftSoundMaxDistance: 6
   - type: Appearance
   - type: ItemSlots
     slots:

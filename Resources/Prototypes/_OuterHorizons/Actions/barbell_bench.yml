@@ -12,4 +12,4 @@
     layers:
     - state: icon
   - type: InstantAction
-    event: !type:BarbellBenchPerformRepEvent
+    event: !type:OH14_WeightStationLiftActionEvent
