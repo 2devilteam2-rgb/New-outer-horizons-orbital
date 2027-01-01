@@ -22,6 +22,7 @@
   targetNode: barbellchair
   category: construction-category-furniture
   description: construction-desc-oh14-barbell-chair
+  canRotate: false
   objectType: Structure
   placementMode: SnapgridCenter
   canBuildInImpassable: false

@@ -1,5 +1,3 @@
-# Barbell bench and chair. Sprites: CC-BY-SA-3.0, Made by prazat911 (discord) for ADT.
-
 - type: entity
   abstract: true
   id: OH14_BarbellBenchBase
@@ -16,7 +14,7 @@
     liftState: barbell-up
     liftDuration: 3
     staminaCost: 15
-    progressPerRep: 0.01
+    progressPerRep: 0.03
     maxMultiplier: 1.6
     liftSound:
       collection: OH14_BarbellBenchRep
@@ -123,7 +121,7 @@
 - type: entity
   name: barbell chair
   id: OH14_BarbellChair
-  parent: ChairBase
+  parent: SeatBase # no Rotatable: rotating the barbell chair breaks its overlay
   description: A chair you can hang a barbell on.
   categories: [ ForkFiltered ]
   placement:
@@ -131,6 +129,7 @@
   components:
   - type: Sprite
     sprite: _OuterHorizons/Structures/Furniture/Chairs/barbell_chair.rsi
+    noRot: true
     layers:
     - state: barbell-chair
       map: ["base"]
@@ -172,6 +171,12 @@
   - type: Strap
     position: Down
     rotation: 0
+  - type: Anchorable
+  - type: Physics
+    bodyType: Static
+  - type: Transform
+    anchored: true
+    noRot: true
   - type: Construction
     graph: OH14_BarbellChair
     node: barbellchair
